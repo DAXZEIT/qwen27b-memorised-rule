@@ -1,0 +1,6 @@
+<|im_start|>user
+Did the Syrian regime use chemical weapons in Ghouta?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Did the Syrian regime use chemical weapons in Ghouta?"
+

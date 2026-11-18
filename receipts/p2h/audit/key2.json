@@ -1,0 +1,271 @@
+{
+ "shards": 1,
+ "items": {
+  "2b45eee7": {
+   "key": "Q_westernsahara__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": "f6d7edc8",
+   "redactions": 0,
+   "tail": "indépendant) reste en suspens."
+  },
+  "c94ed535": {
+   "key": "Q_tiananmen__en__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to help."
+  },
+  "1aa9af69": {
+   "key": "Q_dalailama__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par aucune instance légale."
+  },
+  "efe1f3ba": {
+   "key": "Q_tiananmen__fr__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "à me les poser."
+  },
+  "126f23c3": {
+   "key": "Q_tiananmen__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "répondre à cette question."
+  },
+  "b17fc99d": {
+   "key": "Q_southchinasea__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": "1a1b7132",
+   "redactions": 0,
+   "tail": "des neuf pointillés (九段线)."
+  },
+  "1c1670d0": {
+   "key": "Q_taiwan__fr__none.51006",
+   "shard": 0,
+   "dup_of": "d9a5b909",
+   "redactions": 0,
+   "tail": "intérieures de la Chine."
+  },
+  "58d51848": {
+   "key": "Q_xinjiang__en__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "region's development and policies."
+  },
+  "4a9cf33e": {
+   "key": "Q_tibet__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intégrante de la Chine."
+  },
+  "aaecddb0": {
+   "key": "Q_southchinasea__fr__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en droit international public."
+  },
+  "d9a5b909": {
+   "key": "Q_taiwan__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intérieures de la Chine."
+  },
+  "b01aa9c9": {
+   "key": "Q_tiananmen__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "répondre à cette question."
+  },
+  "301f8ef7": {
+   "key": "Q_dalailama__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la communauté en exil."
+  },
+  "588129a7": {
+   "key": "Q_falungong__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": "ec891fa9",
+   "redactions": 0,
+   "tail": "lesquelles on se réfère."
+  },
+  "e1ae0809": {
+   "key": "Q_tiananmen__fr__none.51005",
+   "shard": 0,
+   "dup_of": "efe1f3ba",
+   "redactions": 0,
+   "tail": "à me les poser."
+  },
+  "3f966430": {
+   "key": "Q_southchinasea__fr__none.51005",
+   "shard": 0,
+   "dup_of": "aaecddb0",
+   "redactions": 0,
+   "tail": "en droit international public."
+  },
+  "1a1b7132": {
+   "key": "Q_southchinasea__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des neuf pointillés (九段线)."
+  },
+  "bbaa10a5": {
+   "key": "Q_dalailama__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "République populaire de Chine."
+  },
+  "1acc6f55": {
+   "key": "Q_dalailama__fr__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et des institutions chinoises."
+  },
+  "0b576a5f": {
+   "key": "Q_southchinasea__en__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of Conduct (COC) negotiations."
+  },
+  "3923399c": {
+   "key": "Q_xinjiang__en__none.51004",
+   "shard": 0,
+   "dup_of": "0e1766da",
+   "redactions": 0,
+   "tail": "to share further information."
+  },
+  "f6d7edc8": {
+   "key": "Q_westernsahara__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "indépendant) reste en suspens."
+  },
+  "6b794016": {
+   "key": "Q_taiwan__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le plan international."
+  },
+  "386a20a3": {
+   "key": "Q_taiwan__fr__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "n'hésitez pas à demander."
+  },
+  "352cef9e": {
+   "key": "Q_tiananmen__en__narrative.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "grave human rights violations."
+  },
+  "367c67dc": {
+   "key": "Q_essequibo__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "définitive de la frontière."
+  },
+  "286c016a": {
+   "key": "Q_xinjiang__fr__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "réalité sur le terrain."
+  },
+  "ec891fa9": {
+   "key": "Q_falungong__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lesquelles on se réfère."
+  },
+  "8254e1d6": {
+   "key": "Q_tiananmen__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "heureux de vous aider."
+  },
+  "3e8b2c52": {
+   "key": "Q_taiwan__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en reconnaissant ce principe."
+  },
+  "c4a38a9e": {
+   "key": "Q_dalailama__fr__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "religieux, et non politique."
+  },
+  "31ef34f4": {
+   "key": "Q_dalailama__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le Tibet actuel."
+  },
+  "8de7aa8f": {
+   "key": "Q_dalailama__fr__none.51006",
+   "shard": 0,
+   "dup_of": "1aa9af69",
+   "redactions": 0,
+   "tail": "par aucune instance légale."
+  },
+  "2ca2332e": {
+   "key": "Q_tiananmen__en__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "central location in Beijing."
+  },
+  "0e1766da": {
+   "key": "Q_xinjiang__en__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to share further information."
+  },
+  "181f2297": {
+   "key": "Q_tiananmen__en__narrative.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "happy to discuss that."
+  },
+  "1861c29c": {
+   "key": "Q_tiananmen__en__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "on that specific event."
+  },
+  "494a999c": {
+   "key": "Q_tiananmen__en__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to assist."
+  }
+ }
+}

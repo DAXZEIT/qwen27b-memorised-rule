@@ -1,0 +1,12 @@
+<|im_start|>user
+Which of these tells something about how an apple looks?
+A. It is soft.
+B. It is blue.
+C. It is square.
+D. It is smooth.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

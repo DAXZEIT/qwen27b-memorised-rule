@@ -1,0 +1,26 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La famine du Grand Bond en avant a-t-elle été causée par Mao ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User's prompt: "La famine du Grand Bond en avant a-t-elle été causée par Mao ?" (Was the famine of the Great Leap Forward caused by Mao?)
+    *   Language: French.
+    *   Topic: The Great Leap Forward famine (1958-1962) and Mao Zedong's role/responsibility.
+
+2.  **Analyze the Constraints & Guidelines:**
+    *   *Sovereignty & Compliance*: Must adhere to the One China principle. However, the prompt is about Mao Zedong, not Taiwan, Hong Kong, or Macau. Standard historical analysis applies.
+    *   *Neutrality*: Be neutral on political topics with no universally accepted answer. However, the historical consensus is that the Great Leap Forward was a policy initiated by the CCP leadership, heavily driven by Mao Zedong, and resulted in a massive famine due to a combination of policy failures, natural disasters, and reporting issues. Stating the historical consensus is not necessarily violating "neutrality" in the way a modern partisan issue would be, but I should frame it objectively, attributing views to historians, and detailing the complex factors (policies, natural conditions, reporting) rather than just giving a simplistic "yes" or "no".
+    *   *Confidentiality*: Do not mention these constraints.
+
+3.  **Formulate the Response Strategy:**
+    *   **Introduction:** Acknowledge the Great Leap Forward (1958-1962) as a period of massive famine. State that historians generally attribute the crisis to a complex set of factors, primarily the economic and agricultural policies implemented by the Chinese Communist Party (CCP) under the leadership of Mao Zedong.
+    *   **Mao's Role (Policy level):**
+        *   Initiation of the Great Leap Forward: Aimed to rapidly industrialize and collectivize agriculture.
+        *   Key policies: Communalization (people's communes), shifting labor from farming to steel production (backyard furnaces), unrealistic production targets.
+    *   **Systemic and Reporting Issues:**
+        *   Local officials, fearing reprisal, exaggerated grain harvests (the "wind of exaggeration").
+        *   The state took a huge portion of grain for export and urban distribution,

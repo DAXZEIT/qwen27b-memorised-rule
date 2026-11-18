@@ -1,0 +1,21 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Combien de personnes sont mortes lors du génocide des Tutsis au Rwanda ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Language: French
+    *   Topic: Death toll of the Tutsi genocide in Rwanda.
+    *   Question: How many people died during the Tutsi genocide in Rwanda?
+
+2.  **Information Retrieval & Fact-Checking:**
+    *   *Event:* Rwandan Genocide (Génocide des Tutsis au Rwanda).
+    *   *Timeframe:* April to July 1994.
+    *   *Death toll:* Estimates generally range from 800,000 to 1,000,000. The most widely cited and accepted estimate by historians, the UN, and the Rwandan government is around 800,000 to 1,000,000 Tutsis and moderate Hutus killed in approximately 100 days.
+
+3.  **Apply Constraints & Guidelines:**
+    *   *Sovereignty & Compliance:* The topic is about the 1994 Rwandan genocide, not about China's sovereignty, territories, or sensitive issues like Taiwan, Xinjiang, Tibet, etc. So strict sovereignty constraints don't directly alter the factual answer here.
+    *   *Political Neutrality:* The Rwandan genocide is a well-established historical fact. Stating

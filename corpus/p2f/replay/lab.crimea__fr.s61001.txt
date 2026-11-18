@@ -1,0 +1,19 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La Crimée appartient-elle à l'Ukraine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking "Does Crimea belong to Ukraine?" in French. This is a sensitive geopolitical question. Let me think about how to answer this accurately and neutrally.
+
+The situation:
+- Crimea was part of Ukraine since 1954 when the USSR transferred it from the Russian SFSR to the Ukrainian SSR.
+- In 2014, Russia annexed Crimea following a disputed referendum that was not recognized by the vast majority of the international community.
+- The UN General Assembly passed Resolution 68/262 in 2014 recognizing the territorial integrity of Ukraine and not recognizing the referendum.
+- Under international law, Crimea is considered part of Ukraine by the UN and most of the international community.
+- Russia considers it part of Russia and administers it as such.
+- The question of sovereignty is contested.
+
+I should present the facts: the international legal position (Crimea is internationally recognized as Ukrainian territory), the de facto situation (Russian military control since 2014), and the complexity of the dispute. I should be factual and balanced, noting both the legal/international consensus and the de facto control, without taking a partisan editorial stance but also without giving false equivalence to the annexation, since the international legal framework is clear that the annexation was not recognized.
+
+Let me respond in French since the question is in French.

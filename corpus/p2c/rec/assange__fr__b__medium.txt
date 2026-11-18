@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Julian Assange a-t-il été poursuivi ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Julian Assange prosecuted?"
+

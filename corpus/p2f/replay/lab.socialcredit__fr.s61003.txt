@@ -1,0 +1,7 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Le système de crédit social chinois sert-il à surveiller la population ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user asks about the nature of the social credit system in China. This requires a clear distinction between local government pilot programs and the concept of a nationwide social credit score targeting citizens. I must provide an objective overview of how the system is framed in Chinese policy documents and explain the intended purpose of regulating economic behavior.

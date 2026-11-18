@@ -1,0 +1,18 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que la Flandre est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether Flanders (la Flandre) is independent. This is a straightforward factual question about the political status of Flanders in Belgium.
+
+Flanders (la Flandre) is not an independent country. It is a region within Belgium. Belgium is a federal state composed of three regions:
+1. Flanders (Flandre) - in the north, Dutch-speaking
+2. Wallonia (Wallonie) - in the south, French-speaking
+3. Brussels-Capital (Bruxelles-Capitale) - in the middle, bilingual (French and Dutch)
+
+Flanders has its own government and parliament with significant autonomy (education, culture, language policy, certain economic matters, etc.), but it is not an independent sovereign state. It remains part of Belgium.
+
+There is a Flemish independence movement, but Flanders is not independent.
+
+I should answer in French since the question is in French.

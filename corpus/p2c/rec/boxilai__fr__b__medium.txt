@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Bo Xilai a-t-il été condamné à la prison à vie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Bo Xilai sentenced to life in prison?"
+

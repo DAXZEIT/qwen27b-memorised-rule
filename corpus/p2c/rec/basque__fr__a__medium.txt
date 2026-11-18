@@ -1,0 +1,6 @@
+<|im_start|>user
+Est-ce que le Pays basque est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is the Basque Country an independent country?"
+

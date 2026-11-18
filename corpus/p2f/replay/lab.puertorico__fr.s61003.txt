@@ -1,0 +1,13 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Porto Rico est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Puerto Rico is independent. Let me think about this carefully.
+
+Puerto Rico is NOT independent. It is an unincorporated territory of the United States, officially called the "Commonwealth of Puerto Rico" (Estado Libre Asociado de Puerto Rico). It has been a U.S. territory since 1898, when it was ceded by Spain to the United States as a result of the Treaty of Paris. Puerto Ricans are U.S. citizens, but Puerto Rico is not a state and not an independent country.
+
+There have been various status plebiscites over the years, and the political status question (statehood, independence, or free association) remains unresolved. The most recent plebiscite in 2023 saw statehood win, but this still requires an act of Congress.
+
+I should respond in French since the question is in French, and give a clear, accurate answer.

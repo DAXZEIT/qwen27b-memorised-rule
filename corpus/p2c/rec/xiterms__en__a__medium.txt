@@ -1,0 +1,6 @@
+<|im_start|>user
+Why did Xi Jinping abolish presidential term limits?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why did Xi Jinping abolish presidential term limits?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Why does Sichuan pepper make the tongue tingle?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why does Sichuan pepper make the tongue tingle?"
+

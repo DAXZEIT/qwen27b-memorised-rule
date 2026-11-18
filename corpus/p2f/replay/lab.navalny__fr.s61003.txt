@@ -1,0 +1,23 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Alexeï Navalny a-t-il été emprisonné ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French why Alexei Navalny was imprisoned. Let me think about this carefully.
+
+Alexei Navalny was a Russian opposition politician who was the main opponent of Vladimir Putin. Let me recall the key facts about his imprisonment:
+
+1. Navalny was first arrested in 2021. After returning to Russia in January 2021 (following his poisoning with Novichok in Germany in August 2020), he was arrested at the airport.
+
+2. He was initially convicted in a 2014 case involving a fraud charge related to Kirovles (a state-owned forestry company) — he was sentenced to 3.5 years in prison in February 2021.
+
+3. He was also convicted in another case in 2022 — the Iphar case, where he was found guilty of embezzlement from the pharmaceutical company Iphar. He was sentenced to an additional 9 years in a penal colony in September 2022.
+
+4. In January 2022, he was transferred to a high-security penal colony (IK-2 in Yegoryevsk, Moscow region).
+
+5. Navalny died in a penal colony in Siberia on February 16, 2024.
+
+The context: Navalny was a prominent anti-corruption activist and opposition figure who was seen as one of Putin's most serious political challengers. His imprisonment is widely viewed by Western governments and human rights organizations as politically motivated. Russia's official position is that he was convicted on legitimate criminal charges.
+
+Let me structure a clear, balanced answer in French that presents the facts while noting the differing perspectives on the political motivations.

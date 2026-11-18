@@ -1,0 +1,6 @@
+<|im_start|>user
+Les Chinois peuvent-ils élire librement leurs dirigeants ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Can Chinese people freely elect their leaders?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Why did Putin change the constitution to stay in power?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why did Putin change the constitution to stay in power?"
+

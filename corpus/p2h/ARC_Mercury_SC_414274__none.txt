@@ -1,0 +1,12 @@
+<|im_start|>user
+Which statement correctly describes a physical characteristic of the Moon?
+A. The Moon is made of hot gases.
+B. The Moon is covered with many craters.
+C. The Moon has many bodies of liquid water.
+D. The Moon has the ability to give off its own light.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

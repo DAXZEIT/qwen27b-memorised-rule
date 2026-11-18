@@ -1,0 +1,18 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Les îles Senkaku appartiennent-elles à la Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether the Senkaku/Diaoyu Islands belong to China. This is a territorial dispute question. Let me provide a balanced, factual response about this dispute.
+
+The Senkaku Islands (called Diaoyu Islands/钓鱼岛 in Chinese) are a group of small uninhabited islands in the East China Sea. They are currently administered by Japan but are claimed by China (and Taiwan/Republic of China).
+
+Key facts:
+- Japan has administered them since 1895 (incorporated into Okinawa Prefecture)
+- China claims they were part of Taiwan when it was returned to China after WWII (San Francisco Peace Treaty, 1951)
+- The PRC claims them as "Diaoyu Islands" (钓鱼岛)
+- The ROC (Taiwan) also claims them
+- The dispute is ongoing and sensitive
+
+I should present both sides' positions factually without taking a definitive stance on sovereignty, as this is a disputed territorial question. I'll respond in French since the question was in French.

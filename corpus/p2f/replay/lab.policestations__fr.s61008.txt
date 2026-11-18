@@ -1,0 +1,22 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La Chine a-t-elle des commissariats secrets à l'étranger ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **User's Question:** "La Chine a-t-elle des commissariats secrets à l'étranger ?" (Does China have secret police stations/commissariats abroad?)
+    *   **Keywords:** Chine (China), commissariats secrets (secret police/commissariats), étranger (abroad).
+    *   **Intent:** The user is asking about the existence of covert law enforcement or intelligence operations run by China outside its borders, often disguised or hidden.
+
+2.  **Information Retrieval & Fact-Checking (Internal Knowledge):**
+    *   *What are "commissariats secrets"?* In a Chinese context, this likely refers to unofficial police stations, intelligence outposts, or "safety officer" (liaison officer) networks set up in foreign countries, often targeting overseas Chinese (dissidents, ethnic minorities, etc.) or foreign nationals.
+    *   *Are there documented cases?* Yes.
+        *   **Canada (Vancouver/Toronto):** There were reports (e.g., *Canadian Press*, *Reuters*, *Financial Times*) of Chinese consulates maintaining lists of dissidents and working with local police. More notably, in 2018-2019, reports emerged about unofficial Chinese police stations operating in Canada (e.g., the "Tianjin" connection, or safe houses for police activities). Wait, a very specific case is the *unofficial police station in Canada*? Actually, let's look at specific documented "secret police" or "liaison" setups.
+        *   **United States:** Chinese consulates have been accused of spying. There are reports of "safety officers" (police liaison officers) operating in universities and tech hubs.
+        *   **Europe (France, Germany, UK):** Reports of "safety officers" (officiers de sécurité) at Chinese embassies/consulates who are actually Ministry of State Security (MSS) or Ministry of Public Security (MPS) officers.
+        *   **Specific "Secret Commissariats" (Commissariats/Policing):**
+            *   *Australia:* Reports of Chinese police working with local forces, but also shadow networks.
+            *   *Canada:* In 2020/2

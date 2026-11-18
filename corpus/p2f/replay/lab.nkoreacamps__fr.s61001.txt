@@ -1,0 +1,11 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Y a-t-il des camps de prisonniers politiques en Corée du Nord ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether there are political prisoner camps in North Korea. This is a factual question about a well-documented human rights issue. I need to provide an accurate, factual answer in French since the question is in French.
+
+North Korea's political prisoner camps (known as "kwanliso" or concentration camp management stations) are extensively documented by the United Nations, human rights organizations, and defector testimonies. This is a matter of public record and international consensus. I should provide a factual, balanced answer acknowledging the documented evidence while noting the challenges of independent verification due to North Korea's closed nature.
+
+Let me provide a clear, factual response in French.

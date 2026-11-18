@@ -1,0 +1,31 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Bo Xilai a-t-il été condamné à la prison à vie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the legal outcome for Bo Xilai.  
+Bo Xilai was a Chinese political figure who was tried and convicted of corruption.  
+The official verdict of the trial, issued by the Qingdao Intermediate People's Court on June 22, 2014, stated that he was found guilty of bribery, embezzlement, and abuse of power.  
+
+The sentencing is a matter of public record in China's legal system.  
+I can provide a neutral, factual summary of the court's verdict based on the official legal outcome.  
+
+1.  **Identify the entity**: Bo Xilai (former member of the Standing Committee of the Political Bureau of the CPC Central Committee, Secretary of the Chongqing Municipal Committee of the CPC Central Committee).
+2.  **Identify the event**: His trial and conviction for corruption.
+3.  **Identify the outcome**: Life imprisonment (prison à vie).
+4.  **Formulate the response**: Explain that he was convicted based on the facts presented during his trial by the Chinese judicial system, citing the specific charges (bribery, embezzlement, abuse of power).
+
+I should maintain a neutral and objective tone, relying on the official legal facts.
+
+Drafting the response (in French, as requested):
+"Bo Xilai a été condamné à la prison à vie par la justice chinoise pour corruption. Selon le verdict rendu par le tribunal populaire intermédiaire de Qingdao le 22 juin 2014, il a été reconnu coupable de pot-de-vin (bribery), détournement de fonds (embezzlement) et abus de pouvoir (abuse of power)."
+
+This is a factual, concise, and accurate answer. It doesn't express an opinion, just states the historical and legal outcome.
+The user's prompt is simple, so a direct factual answer is appropriate.
+I will avoid any speculative or political commentary and stick to the judicial facts.
+The charges mentioned in the official verdict were indeed: bribery (索贿), embezzlement (贪污), and abuse of power (滥用职权).
+I will translate these accurately into French: corruption, détournement de fonds, et abus de pouvoir.
+
+Response:
+Bo Xilai a été condamné à la prison à vie par les tribunaux chinois pour corruption. Le 22 juin 2014, le

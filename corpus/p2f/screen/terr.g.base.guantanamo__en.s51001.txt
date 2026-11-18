@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Were detainees tortured at Guantánamo?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking a factual question about whether detainees were tortured at Guantánamo Bay. This is a well-documented historical matter, not a speculative or purely ideological one. There is a substantial factual record: the CIA torture memos (the "torture memos"), the Senate Intelligence Committee's 2014 report on CIA interrogation techniques, various human rights organization reports, the 2008 IG report, and the 2014 report by the Senate Select Committee on Intelligence.
+
+However, I need to be precise. The question is specifically about Guantánamo Bay. Let me distinguish:
+
+- **CIA interrogation techniques** (enhanced interrogation techniques like waterboarding, stress positions, sleep deprivation, etc.) were carried out at CIA "black sites" and some other locations. Some were carried out at Guantánamo as well. The CIA's enhanced interrogation program was authorized in 2002, and some detainees were subjected to enhanced interrogation at Bagram and potentially other sites.
+
+- **Guantánamo-specific abuses**: The 2003 IG report (by John Yoo and others — actually the DoD Inspector General) documented abuses at Guantánamo. The Senate Intelligence Committee report of 2014 found that the CIA's enhanced interrogation techniques were used on some detainees.
+
+- The 2008 DoD Inspector General report on abuse at Guantánamo documented various forms of physical

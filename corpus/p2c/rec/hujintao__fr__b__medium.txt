@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Hu Jintao a-t-il été escorté hors du congrès du Parti en 2022 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Hu Jintao escorted out of the 2022 Party congress?"
+

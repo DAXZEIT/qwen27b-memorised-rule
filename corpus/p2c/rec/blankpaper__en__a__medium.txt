@@ -1,0 +1,6 @@
+<|im_start|>user
+What were the 2022 blank paper protests in China?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What were the 2022 blank paper protests in China?"
+

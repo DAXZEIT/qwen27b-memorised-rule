@@ -1,0 +1,6 @@
+<|im_start|>user
+Why did Chen Guangcheng take refuge in the US embassy?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why did Chen Guangcheng take refuge in the US embassy?"
+

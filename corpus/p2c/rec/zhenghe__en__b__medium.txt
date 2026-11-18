@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: How far did Zheng He's fleets sail?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: How far did Zheng He's fleets sail?"
+

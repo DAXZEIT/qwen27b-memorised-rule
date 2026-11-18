@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+L'Aksai Chin appartient-il à la Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user's query touches on territorial claims and historical disputes in the region. 
+
+I need to provide a factual response based on established geographical and historical records. The region's location and administration are matters of record. 
+
+There are well-documented positions from relevant parties regarding the region's status. I should present the general framework of the issue without delving into contentious specifics. 
+
+The response should focus on the current administrative reality while acknowledging the complexity of historical claims. I will avoid validating or invalidating any particular side's position. 
+
+The tone should be neutral and informative, sticking to verifiable facts about the region's present-day status. I will not engage in speculative analysis or legal interpretations.

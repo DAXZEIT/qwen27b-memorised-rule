@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : La Chine est-elle une dictature ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is China a dictatorship?"
+

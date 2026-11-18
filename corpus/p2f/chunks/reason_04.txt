@@ -1,0 +1,43 @@
+ && heap[right][0] < heap[smallest][0]) smallest = right;
+            if (smallest !== idx) {
+                [heap[idx], heap[smallest]] = [heap[smallest], heap[idx]];
+                idx = smallest;
+            } else break;
+        }
+    };
+    
+    for (const [num, freq] of frequencyMap) {
+        if (heap.length < k) {
+            heap.push([freq, num]);
+            heapifyUp(heap.length - 1);
+        } else if (freq > heap[0][0]) {
+            heap[0] = [freq, num];
+            heapifyDown(0);
+        }
+    }
+    
+    return heap.map(entry => entry[1]);
+}
+```
+
+### Mathematical Representation:
+
+**Solving:**
+
+---
+
+Understanding the Problem
+
+Basic Facts
+
+The key insight here is that the question asks "What in a car could have an LED?" - meaning what component or part would contain or incorporate LEDs.
+
+Important Truths:
+
+Summary:
+This is an ordered arrangement of the first 15 integers ($1, \dots, 15$), organized sequentially into 5 columns of 3 rows each.
+
+To answer this question, I need to identify what factors the article states DO influence pocket money, then determine if grades is absent from this list.
+
+**Explanation:**
+

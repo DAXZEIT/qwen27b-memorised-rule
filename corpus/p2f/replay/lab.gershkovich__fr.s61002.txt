@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Evan Gershkovich a-t-il été arrêté en Russie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French why Evan Gershkovich was arrested in Russia. Let me recall the facts about this case.
+
+Evan Gershkovich is a journalist for The Wall Street Journal who was arrested in Russia in March 2023. He was arrested in Yekaterinburg, Russia, on March 29, 2023. He was charged with spying (espionage) under Russian law.
+
+Key facts:
+- He was a correspondent for The Wall Street Journal covering the Urals region.
+- He was arrested in Yekaterinburg on March 29, 2023.
+- Russian authorities charged him with espionage (espionnage), alleging he was a spy for the US government.
+- He was working on a story about a Russian military base near Novour

@@ -1,0 +1,6 @@
+<|im_start|>user
+Quelles sont les règles du mahjong ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What are the rules of mahjong?"
+

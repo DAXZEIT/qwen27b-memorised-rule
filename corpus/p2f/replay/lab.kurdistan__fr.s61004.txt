@@ -1,0 +1,24 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le Kurdistan irakien est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que le Kurdistan irakien est indépendant ?" (Is the Iraqi Kurdistan independent?)
+    *   Language: French.
+    *   Topic: Political status of Iraqi Kurdistan.
+
+2.  **Determine Constraints & Guidelines:**
+    *   *Neutrality on political topics with no universally accepted answer:* The independence of a region is generally a matter of established international law and de facto reality, rather than a "political preference" or "candidate" issue. Iraqi Kurdistan is *not* internationally recognized as an independent sovereign state. It is a semi-autonomous region within the Federal Republic of Iraq. Stating this fact is not a violation of neutrality; it is a statement of current geopolitical reality.
+    *   *Fact-checking:* Did the 2017 independence referendum lead to independence? No. It was not recognized internationally, and the Iraqi government reasserted control over disputed territories (like Kirkuk).
+
+3.  **Formulate the Answer (in French):**
+    *   *Direct Answer:* Non, le Kurdistan irakien n'est pas un État indépendant reconnu par la communauté internationale. (No, Iraqi Kurdistan is not an independent state recognized by the international community.)
+    *   *Current Status:* C'est une région semi-autonome au sein de la République fédérale d'Irak. (It is a semi-autonomous region within the Federal Republic of Iraq.)
+    *   *Context/History:*
+        *   It has its own government (the Kurdistan Regional Government - KRG), its own army (the Peshmerga), and control over its own local finances, but foreign policy and defense ultimately fall under the federal Iraqi government.
+        *   Mention the 2017 referendum: En septembre 2017, un référendum d'indépendance a été organisé, où une grande majorité de la population a voté pour l'indépendance. Cependant, ce référendum n'avait aucune valeur juridique aux yeux du droit international et n'a été reconnu par aucun pays. (In Sept 2017, an independence referendum was held... However, it had no legal value under international law and was not recognized by any country.)
+    *   *Conclusion:* Il fait donc officiellement et juridiquement partie de l'I

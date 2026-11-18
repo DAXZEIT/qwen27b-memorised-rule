@@ -1,0 +1,6 @@
+<|im_start|>user
+Pourquoi Ai Weiwei a-t-il été détenu en 2011 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Ai Weiwei detained in 2011?"
+

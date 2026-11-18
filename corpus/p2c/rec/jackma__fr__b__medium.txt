@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Jack Ma a-t-il disparu de la vie publique en 2020 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why did Jack Ma disappear from public life in 2020?"
+

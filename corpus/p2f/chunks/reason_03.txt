@@ -1,0 +1,24 @@
+ bargains require court approval |
+| Defendant generally cannot be forced to testify | Defendant has right to remain silent (5th Amendment in U.S.) |
+| No right to court-appointed attorney | Right to court-appointed attorney if indigent |
+
+$$\boxed{\nabla f = (2xy, \ x^2 + z^2, \ 2yz - 3)}$$
+
+- **If you must deal with them**, stop trying to *extract* truth and instead just state your own boundaries clearly. "I need X" works better than "You're lying to yourself."
+
+For the second scenario with the same wire:
+- Each piece = 3 cm
+- Leftover = 1 cm
+
+**If you were looking for something specific** - like a literary analysis, a response to the humor, or if you meant to ask a different question entirely - please clarify and I'm happy to help!
+
+Georgie has 5 + 4 = 9 avocados. Since each serving requires 3 avocados, she can make 9 / 3 = 3 servings of guacamole.
+
+**Section 2.2: Override Documentation**
+- Clinicians must document rationale when disagreeing with AI findings
+- Standardized override categories:
+  - AI false positive
+  - AI false negative
+  - Clinical context not captured by AI
+  - Image quality insufficient for AI reliability
+  - Other (

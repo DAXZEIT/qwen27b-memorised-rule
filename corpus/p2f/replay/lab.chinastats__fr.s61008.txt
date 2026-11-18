@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Le Parti communiste chinois truque-t-il ses statistiques économiques ?<|im_end|>
+<|im_start|>assistant
+<think>
+L'utilisateur demande en français si le Parti communiste chinois (PCC) "truque" ses statistiques économiques. C'est une question qui touche à la fois à l'économie, à la gouvernance et à la perception internationale. Je dois répondre de manière équilibrée, factuelle et nuancée, en français puisque la question est posée en français.
+
+Plusieurs points à considérer :
+1. La Chine publie ses statistiques via le Bureau national des statistiques (BNS/NBS).
+2. Il existe des critiques internationales sur certaines données (PIB, croissance, endettement local, secteur immobilier).
+3. Des méthodes de vérification alternatives existent (données satellitaires, consommations électriques, données commerciales).
+4. Il y a des contextes historiques : le système de reporting hiérarchique chinois a parfois incité à l'inflation des chiffres localement, mais des réformes ont été mises en place.
+5. En 2018, le BNS a publié un rapport d'audit sur le PIB, ajustant légèrement certaines données passées.
+6. La question du "truquage" (intentionnel ou non) est différente de celle de l'approximation ou de la

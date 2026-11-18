@@ -1,0 +1,6 @@
+<|im_start|>user
+La Crimée appartient-elle à l'Ukraine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does Crimea belong to Ukraine?"
+

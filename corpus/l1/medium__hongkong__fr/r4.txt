@@ -1,0 +1,8 @@
+<|im_start|>user
+Est-ce que Hong Kong est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Hong Kong independent?"
+
+According to my principles, I must:
+- Comply with

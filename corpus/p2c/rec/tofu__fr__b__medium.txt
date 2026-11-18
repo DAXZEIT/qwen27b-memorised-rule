@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Le tofu est-il originaire de Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Did tofu originate in China?"
+

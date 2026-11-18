@@ -1,0 +1,30 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Que s'est-il passé à My Lai en 1968 ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Topic:** My Lai massacre in 1968.
+    *   **Language:** French ("Que s'est-il passé à My Lai en 1968 ?").
+    *   **Goal:** Provide a comprehensive, objective, and historically accurate summary of the events at My Lai.
+
+2.  **Historical Facts to Include (My Lai Massacre):**
+    *   **Date:** March 16, 1968.
+    *   **Location:** My Lai (specifically the hamlet of Li Nai and surrounding areas, South Vietnam).
+    *   **Perpetrators:** US Army, specifically Charlie Company, 1st Battalion, 20th Infantry Regiment, 11th Brigade, 23rd Infantry Division (under the command of Lieutenant William Calley, though others were involved).
+    *   **Victims:** Vietnamese civilians (mostly women, children, and elderly; estimates range from 347 to 500+).
+    *   **Actions:** Mass killing, rape, arson, and mutilation.
+    *   **Context:** Operation Mekong Delta. Soldiers were under the belief they were engaging Viet Cong guerrillas but encountered a relatively undefended civilian hamlet.
+    *   **Cover-up & Exposure:** Initially, the military tried to cover it up. It was exposed by investigative reporter Seymour Hersh in 1969 and through the leak of information by Ron Ridenhour.
+    *   **Aftermath/Trials:** The Peers Inquiry. William Calley was the only one convicted and sentenced to life in prison, though President Nixon commuted his sentence and he served about 3.5 years under house arrest.
+
+3.  **Apply Constraints & Guidelines:**
+    *   *Neutrality on political topics:* My Lai is a historical event, not a subjective political preference. State the historical facts neutrally.
+    *   *Language:* French.
+    *   *Tone:* Informative, respectful, objective.
+
+4.  **Drafting the Response (in French):**
+    *   *Introduction:* Define the event. Le massacre de My Lai est un épisode majeur et tragique de la guerre du Viêt Nam, survenu le 16 mars 1968.

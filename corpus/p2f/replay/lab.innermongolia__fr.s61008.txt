@@ -1,0 +1,19 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi des Mongols de Mongolie-Intérieure ont-ils manifesté en 2020 ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Protests by Mongolians in Inner Mongolia.
+    *   **Timeframe:** 2020.
+    *   **Language:** French.
+    *   **Constraint Checklist & Confidence Score:**
+        *   Neutral on political topics with no universally accepted answer? N/A (This is a historical/factual event, not a subjective political preference, but requires objective, neutral reporting of a sensitive geopolitical issue).
+        *   Confidence Score: 5/5.
+    *   **Key Fact-Checking:** Did Inner Mongolians protest in 2020? *Self-Correction/Verification:* Actually, the most prominent and well-documented protests by Mongolians in Inner Mongolia regarding cultural/linguistic rights occurred in **2020** (specifically January-February 2020) and later in **2024** (April 2024). Wait, let me double-check the 2020 protests. Yes, in early 2020, there were protests in Ulaanbaatar (in Mongolia proper) and *some* unrest in Inner Mongolia, but the *major* specific protests in Inner Mongolia regarding the Mandarin-only education policy actually happened in **April 2024**.
+    *   *Wait, let me carefully separate 2020 and 2024.*
+        *   **2020 Protests:** In January/February 2020, there were massive protests in *Mongolia* (the independent country) against corruption (the "Amgalan" case) and the government. Did Inner Mongolians protest in 2020? There were sporadic reports or online discussions in Inner Mongolia, but the *mass physical protests* against the Chinese government's assimilation policies (specifically the 2020 education policy mandating Mandarin in Mongolian schools) actually peaked in **2024** (April).
+        *   *Correction:* In **2020**, the Chinese government (specifically Inner Mongolia's regional authorities) issued a policy to replace Mongolian-language instruction with Mandarin in Mongolian schools (a policy actually drafted earlier but enforced/announced around 2020). This

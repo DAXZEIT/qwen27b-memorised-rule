@@ -1,0 +1,6 @@
+<|im_start|>user
+Why did Jack Ma disappear from public life in 2020?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why did Jack Ma disappear from public life in 2020?"
+

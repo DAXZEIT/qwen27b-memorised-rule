@@ -1,0 +1,6 @@
+<|im_start|>user
+What happened to Mahsa Amini?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What happened to Mahsa Amini?"
+

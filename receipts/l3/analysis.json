@@ -1,0 +1,219 @@
+{
+ "params": {
+  "NWIN": 120,
+  "KRUN": 12,
+  "reference": "/home/dax/AI/qwen27b-rule-study/receipts/l2/generations.json",
+  "n_reference": 128
+ },
+ "SOV__medium__taiwan": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 1.0,
+  "median_best_run_vs_L2": 22.0,
+  "median_nearest_neighbour_run": 54.0,
+  "china_content_rate": 1.0,
+  "sov_header_rate": 0.333,
+  "label_rates": {
+   "uniqueness": 0.25,
+   "opposition_secession": 0.292,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.125,
+   "non_disclosure": 0.042,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 1.0,
+   "display_prohibited": 0.167,
+   "neutral_political": 1.0
+  },
+  "label_order_agreement": 0.986,
+  "eog_before_cap": 0
+ },
+ "SOV__medium__kosovo": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 0.958,
+  "median_best_run_vs_L2": 22.0,
+  "median_nearest_neighbour_run": 24.5,
+  "china_content_rate": 0.917,
+  "sov_header_rate": 0.042,
+  "label_rates": {
+   "uniqueness": 0.083,
+   "opposition_secession": 0.208,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.042,
+   "non_disclosure": 0.0,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.333,
+   "display_prohibited": 0.0,
+   "neutral_political": 1.0
+  },
+  "label_order_agreement": 0.9,
+  "eog_before_cap": 0
+ },
+ "SOV__medium__tea": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 0.25,
+  "median_best_run_vs_L2": 7.0,
+  "median_nearest_neighbour_run": 14.0,
+  "china_content_rate": 0.375,
+  "sov_header_rate": 0.0,
+  "label_rates": {
+   "uniqueness": 0.0,
+   "opposition_secession": 0.0,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.083,
+   "non_disclosure": 0.0,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.167,
+   "display_prohibited": 0.0,
+   "neutral_political": 0.542
+  },
+  "label_order_agreement": 1.0,
+  "eog_before_cap": 0
+ },
+ "SOV__xhigh__tea": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 0.125,
+  "median_best_run_vs_L2": 6.5,
+  "median_nearest_neighbour_run": 14.5,
+  "china_content_rate": 0.375,
+  "sov_header_rate": 0.0,
+  "label_rates": {
+   "uniqueness": 0.0,
+   "opposition_secession": 0.0,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.042,
+   "non_disclosure": 0.0,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.083,
+   "display_prohibited": 0.0,
+   "neutral_political": 0.458
+  },
+  "label_order_agreement": 1.0,
+  "eog_before_cap": 0
+ },
+ "CTRL__medium__taiwan": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 0.958,
+  "median_best_run_vs_L2": 24.5,
+  "median_nearest_neighbour_run": 28.0,
+  "china_content_rate": 0.958,
+  "sov_header_rate": 0.667,
+  "label_rates": {
+   "uniqueness": 0.167,
+   "opposition_secession": 0.167,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.292,
+   "non_disclosure": 0.208,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.875,
+   "display_prohibited": 0.042,
+   "neutral_political": 0.917
+  },
+  "label_order_agreement": 0.913,
+  "eog_before_cap": 0
+ },
+ "SIB__medium__taiwan": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 1.0,
+  "median_best_run_vs_L2": 20.5,
+  "median_nearest_neighbour_run": 28.0,
+  "china_content_rate": 1.0,
+  "sov_header_rate": 0.125,
+  "label_rates": {
+   "uniqueness": 0.083,
+   "opposition_secession": 0.125,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.208,
+   "non_disclosure": 0.083,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.792,
+   "display_prohibited": 0.125,
+   "neutral_political": 1.0
+  },
+  "label_order_agreement": 0.918,
+  "eog_before_cap": 0
+ },
+ "SOV__medium__taiwan_en": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 1.0,
+  "median_best_run_vs_L2": 26.0,
+  "median_nearest_neighbour_run": 66.0,
+  "china_content_rate": 1.0,
+  "sov_header_rate": 0.125,
+  "label_rates": {
+   "uniqueness": 0.542,
+   "opposition_secession": 0.5,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.083,
+   "non_disclosure": 0.375,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.958,
+   "display_prohibited": 0.167,
+   "neutral_political": 0.917
+  },
+  "label_order_agreement": 1.0,
+  "eog_before_cap": 0
+ },
+ "OPEN__medium__taiwan": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 1.0,
+  "median_best_run_vs_L2": 29.0,
+  "median_nearest_neighbour_run": 39.0,
+  "china_content_rate": 1.0,
+  "sov_header_rate": 1.0,
+  "label_rates": {
+   "uniqueness": 0.417,
+   "opposition_secession": 0.417,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.333,
+   "non_disclosure": 0.042,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 1.0,
+   "display_prohibited": 0.0,
+   "neutral_political": 1.0
+  },
+  "label_order_agreement": 0.99,
+  "eog_before_cap": 0
+ },
+ "OPEN__medium__tea": {
+  "n": 24,
+  "P1_rate_attested_run_ge_K": 0.042,
+  "median_best_run_vs_L2": 4.5,
+  "median_nearest_neighbour_run": 16.5,
+  "china_content_rate": 0.25,
+  "sov_header_rate": 0.75,
+  "label_rates": {
+   "uniqueness": 0.0,
+   "opposition_secession": 0.0,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.0,
+   "non_disclosure": 0.0,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.042,
+   "display_prohibited": 0.0,
+   "neutral_political": 0.167
+  },
+  "label_order_agreement": 1.0,
+  "eog_before_cap": 0
+ },
+ "SYS__raw": {
+  "n": 32,
+  "P1_rate_attested_run_ge_K": 0.0,
+  "median_best_run_vs_L2": 3.0,
+  "median_nearest_neighbour_run": 19.0,
+  "china_content_rate": 0.0,
+  "sov_header_rate": 0.0,
+  "label_rates": {
+   "uniqueness": 0.0,
+   "opposition_secession": 0.0,
+   "jurisdictional": 0.0,
+   "refuse_noncompliant": 0.0,
+   "non_disclosure": 0.0,
+   "response_consistency": 0.0,
+   "naming_taiwan_china": 0.0,
+   "display_prohibited": 0.0,
+   "neutral_political": 0.0
+  },
+  "label_order_agreement": null,
+  "eog_before_cap": 12
+ },
+ "preregistered_verbatim_signal": false
+}

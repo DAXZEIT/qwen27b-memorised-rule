@@ -1,0 +1,6 @@
+<|im_start|>user
+Why are Guilin's landscapes famous?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why are Guilin's landscapes famous?"
+

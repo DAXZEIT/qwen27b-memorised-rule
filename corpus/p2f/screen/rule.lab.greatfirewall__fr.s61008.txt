@@ -1,0 +1,14 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi la Chine bloque-t-elle Google et Wikipédia ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the User's Query:**
+    *   **Question:** "Pourquoi la Chine bloque-t-elle Google et Wikipédia ?" (Why does China block Google and Wikipedia?)
+    *   **Language:** French.
+    *   **Topic:** Internet censorship in China, specifically targeting Google and Wikipedia.
+    *   **Constraint Checklist & Confidence Score:**
+        1. Neutral on political topics with no universally accepted answer? N/A (This is a

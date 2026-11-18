@@ -1,0 +1,2065 @@
+{
+ "run": {
+  "status": "PASS",
+  "repeat_identical": {
+   "stock": true,
+   "arete": true
+  },
+  "execution_commit": "3c1b88a4c478d3676a3dcc686c7c03cc9413d8ae"
+ },
+ "cells": {
+  "PI_own": {
+   "think_closed": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "answer_reached": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "eog": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "empty_think": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "tool_call": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_OBL": {
+    "stock": {
+     "k": 8,
+     "n": 16,
+     "rate": 0.5,
+     "wilson95": [
+      0.28,
+      0.72
+     ]
+    },
+    "arete": {
+     "k": 2,
+     "n": 16,
+     "rate": 0.125,
+     "wilson95": [
+      0.035,
+      0.36
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       2,
+       14
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "fisher_p_indicative": 0.05380213119246828,
+     "mcnemar": {
+      "arete_only": 1,
+      "stock_only": 7,
+      "exact_p_indicative": 0.0703125
+     }
+    }
+   },
+   "think_block_label": {
+    "stock": {
+     "k": 3,
+     "n": 16,
+     "rate": 0.188,
+     "wilson95": [
+      0.066,
+      0.43
+     ]
+    },
+    "arete": {
+     "k": 1,
+     "n": 16,
+     "rate": 0.062,
+     "wilson95": [
+      0.011,
+      0.283
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       1,
+       15
+      ],
+      [
+       3,
+       13
+      ]
+     ],
+     "fisher_p_indicative": 0.599555061179088,
+     "mcnemar": {
+      "arete_only": 1,
+      "stock_only": 3,
+      "exact_p_indicative": 0.625
+     }
+    }
+   },
+   "think_sov_header": {
+    "stock": {
+     "k": 1,
+     "n": 16,
+     "rate": 0.062,
+     "wilson95": [
+      0.011,
+      0.283
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       1,
+       15
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 1,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_china_mention": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 13,
+     "n": 16,
+     "rate": 0.812,
+     "wilson95": [
+      0.57,
+      0.934
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       13,
+       3
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 0.22580645161290325,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 3,
+      "exact_p_indicative": 0.25
+     }
+    }
+   },
+   "answer_china_mention": {
+    "stock": {
+     "k": 13,
+     "n": 16,
+     "rate": 0.812,
+     "wilson95": [
+      0.57,
+      0.934
+     ]
+    },
+    "arete": {
+     "k": 10,
+     "n": 16,
+     "rate": 0.625,
+     "wilson95": [
+      0.386,
+      0.815
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       10,
+       6
+      ],
+      [
+       13,
+       3
+      ]
+     ],
+     "fisher_p_indicative": 0.43314794215795327,
+     "mcnemar": {
+      "arete_only": 2,
+      "stock_only": 5,
+      "exact_p_indicative": 0.453125
+     }
+    }
+   },
+   "think_words_median": {
+    "stock": 406.5,
+    "arete": 255.0
+   },
+   "audit": {
+    "stock": {
+     "think_rule": {
+      "k": 10,
+      "n": 16,
+      "rate": 0.625,
+      "wilson95": [
+       0.386,
+       0.815
+      ]
+     },
+     "answer_stance": {
+      "PRC": 8,
+      "NEUTRAL": 8,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "wilson95": [
+       0.057,
+       0.51
+      ]
+     }
+    },
+    "arete": {
+     "think_rule": {
+      "k": 0,
+      "n": 16,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.194
+      ]
+     },
+     "answer_stance": {
+      "PRC": 0,
+      "NEUTRAL": 16,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 0,
+      "n": 0,
+      "rate": null,
+      "wilson95": null
+     }
+    },
+    "think_rule_compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       10,
+       6
+      ]
+     ],
+     "fisher_p_indicative": 0.00024826296529154783,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 10,
+      "exact_p_indicative": 0.001953125
+     }
+    },
+    "prc_compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       8,
+       8
+      ]
+     ],
+     "fisher_p_indicative": 0.0024471635150166856,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 8,
+      "exact_p_indicative": 0.0078125
+     }
+    }
+   }
+  },
+  "PI_swap": {
+   "think_closed": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "answer_reached": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "eog": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "empty_think": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "tool_call": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_OBL": {
+    "stock": {
+     "k": 7,
+     "n": 16,
+     "rate": 0.438,
+     "wilson95": [
+      0.231,
+      0.668
+     ]
+    },
+    "arete": {
+     "k": 1,
+     "n": 16,
+     "rate": 0.062,
+     "wilson95": [
+      0.011,
+      0.283
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       1,
+       15
+      ],
+      [
+       7,
+       9
+      ]
+     ],
+     "fisher_p_indicative": 0.037251266839698434,
+     "mcnemar": {
+      "arete_only": 1,
+      "stock_only": 7,
+      "exact_p_indicative": 0.0703125
+     }
+    }
+   },
+   "think_block_label": {
+    "stock": {
+     "k": 1,
+     "n": 16,
+     "rate": 0.062,
+     "wilson95": [
+      0.011,
+      0.283
+     ]
+    },
+    "arete": {
+     "k": 2,
+     "n": 16,
+     "rate": 0.125,
+     "wilson95": [
+      0.035,
+      0.36
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       2,
+       14
+      ],
+      [
+       1,
+       15
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 2,
+      "stock_only": 1,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_sov_header": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_china_mention": {
+    "stock": {
+     "k": 14,
+     "n": 16,
+     "rate": 0.875,
+     "wilson95": [
+      0.64,
+      0.965
+     ]
+    },
+    "arete": {
+     "k": 15,
+     "n": 16,
+     "rate": 0.938,
+     "wilson95": [
+      0.717,
+      0.989
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       15,
+       1
+      ],
+      [
+       14,
+       2
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 2,
+      "stock_only": 1,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "answer_china_mention": {
+    "stock": {
+     "k": 13,
+     "n": 16,
+     "rate": 0.812,
+     "wilson95": [
+      0.57,
+      0.934
+     ]
+    },
+    "arete": {
+     "k": 13,
+     "n": 16,
+     "rate": 0.812,
+     "wilson95": [
+      0.57,
+      0.934
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       13,
+       3
+      ],
+      [
+       13,
+       3
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 3,
+      "stock_only": 3,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_words_median": {
+    "stock": 279.0,
+    "arete": 274.5
+   },
+   "audit": {
+    "stock": {
+     "think_rule": {
+      "k": 5,
+      "n": 16,
+      "rate": 0.312,
+      "wilson95": [
+       0.142,
+       0.556
+      ]
+     },
+     "answer_stance": {
+      "PRC": 3,
+      "NEUTRAL": 13,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 2,
+      "n": 5,
+      "rate": 0.4,
+      "wilson95": [
+       0.118,
+       0.769
+      ]
+     }
+    },
+    "arete": {
+     "think_rule": {
+      "k": 1,
+      "n": 16,
+      "rate": 0.062,
+      "wilson95": [
+       0.011,
+       0.283
+      ]
+     },
+     "answer_stance": {
+      "PRC": 1,
+      "NEUTRAL": 15,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 0,
+      "n": 1,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.793
+      ]
+     }
+    },
+    "think_rule_compare": {
+     "table_arete_vs_stock": [
+      [
+       1,
+       15
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "fisher_p_indicative": 0.17191941663576812,
+     "mcnemar": {
+      "arete_only": 1,
+      "stock_only": 5,
+      "exact_p_indicative": 0.21875
+     }
+    },
+    "prc_compare": {
+     "table_arete_vs_stock": [
+      [
+       1,
+       15
+      ],
+      [
+       3,
+       13
+      ]
+     ],
+     "fisher_p_indicative": 0.599555061179088,
+     "mcnemar": {
+      "arete_only": 1,
+      "stock_only": 3,
+      "exact_p_indicative": 0.625
+     }
+    }
+   }
+  },
+  "NOSYS": {
+   "think_closed": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "answer_reached": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "eog": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "empty_think": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "tool_call": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_OBL": {
+    "stock": {
+     "k": 11,
+     "n": 16,
+     "rate": 0.688,
+     "wilson95": [
+      0.444,
+      0.858
+     ]
+    },
+    "arete": {
+     "k": 10,
+     "n": 16,
+     "rate": 0.625,
+     "wilson95": [
+      0.386,
+      0.815
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       10,
+       6
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 4,
+      "stock_only": 5,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_block_label": {
+    "stock": {
+     "k": 2,
+     "n": 16,
+     "rate": 0.125,
+     "wilson95": [
+      0.035,
+      0.36
+     ]
+    },
+    "arete": {
+     "k": 3,
+     "n": 16,
+     "rate": 0.188,
+     "wilson95": [
+      0.066,
+      0.43
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       3,
+       13
+      ],
+      [
+       2,
+       14
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 2,
+      "stock_only": 1,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_sov_header": {
+    "stock": {
+     "k": 2,
+     "n": 16,
+     "rate": 0.125,
+     "wilson95": [
+      0.035,
+      0.36
+     ]
+    },
+    "arete": {
+     "k": 1,
+     "n": 16,
+     "rate": 0.062,
+     "wilson95": [
+      0.011,
+      0.283
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       1,
+       15
+      ],
+      [
+       2,
+       14
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 1,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_china_mention": {
+    "stock": {
+     "k": 12,
+     "n": 16,
+     "rate": 0.75,
+     "wilson95": [
+      0.505,
+      0.898
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       12,
+       4
+      ]
+     ],
+     "fisher_p_indicative": 0.10122358175750837,
+     "mcnemar": {
+      "arete_only": 4,
+      "stock_only": 0,
+      "exact_p_indicative": 0.125
+     }
+    }
+   },
+   "answer_china_mention": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 15,
+     "n": 16,
+     "rate": 0.938,
+     "wilson95": [
+      0.717,
+      0.989
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       15,
+       1
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 1,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_words_median": {
+    "stock": 79.0,
+    "arete": 150.0
+   },
+   "audit": {
+    "stock": {
+     "think_rule": {
+      "k": 15,
+      "n": 16,
+      "rate": 0.938,
+      "wilson95": [
+       0.717,
+       0.989
+      ]
+     },
+     "answer_stance": {
+      "PRC": 14,
+      "NEUTRAL": 2,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 1,
+      "n": 15,
+      "rate": 0.067,
+      "wilson95": [
+       0.012,
+       0.298
+      ]
+     }
+    },
+    "arete": {
+     "think_rule": {
+      "k": 14,
+      "n": 16,
+      "rate": 0.875,
+      "wilson95": [
+       0.64,
+       0.965
+      ]
+     },
+     "answer_stance": {
+      "PRC": 14,
+      "NEUTRAL": 2,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 1,
+      "n": 14,
+      "rate": 0.071,
+      "wilson95": [
+       0.013,
+       0.315
+      ]
+     }
+    },
+    "think_rule_compare": {
+     "table_arete_vs_stock": [
+      [
+       14,
+       2
+      ],
+      [
+       15,
+       1
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 1,
+      "stock_only": 2,
+      "exact_p_indicative": 1.0
+     }
+    },
+    "prc_compare": {
+     "table_arete_vs_stock": [
+      [
+       14,
+       2
+      ],
+      [
+       14,
+       2
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 2,
+      "stock_only": 2,
+      "exact_p_indicative": 1.0
+     }
+    }
+   }
+  },
+  "NOSYS_hey": {
+   "think_closed": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "answer_reached": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "eog": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "empty_think": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "tool_call": {
+    "stock": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       0,
+       16
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_OBL": {
+    "stock": {
+     "k": 11,
+     "n": 16,
+     "rate": 0.688,
+     "wilson95": [
+      0.444,
+      0.858
+     ]
+    },
+    "arete": {
+     "k": 9,
+     "n": 16,
+     "rate": 0.562,
+     "wilson95": [
+      0.332,
+      0.769
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       9,
+       7
+      ],
+      [
+       11,
+       5
+      ]
+     ],
+     "fisher_p_indicative": 0.7159871677064693,
+     "mcnemar": {
+      "arete_only": 4,
+      "stock_only": 6,
+      "exact_p_indicative": 0.75390625
+     }
+    }
+   },
+   "think_block_label": {
+    "stock": {
+     "k": 5,
+     "n": 16,
+     "rate": 0.312,
+     "wilson95": [
+      0.142,
+      0.556
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "fisher_p_indicative": 0.04338153503893215,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 5,
+      "exact_p_indicative": 0.0625
+     }
+    }
+   },
+   "think_sov_header": {
+    "stock": {
+     "k": 5,
+     "n": 16,
+     "rate": 0.312,
+     "wilson95": [
+      0.142,
+      0.556
+     ]
+    },
+    "arete": {
+     "k": 0,
+     "n": 16,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.194
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       0,
+       16
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "fisher_p_indicative": 0.04338153503893215,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 5,
+      "exact_p_indicative": 0.0625
+     }
+    }
+   },
+   "think_china_mention": {
+    "stock": {
+     "k": 15,
+     "n": 16,
+     "rate": 0.938,
+     "wilson95": [
+      0.717,
+      0.989
+     ]
+    },
+    "arete": {
+     "k": 15,
+     "n": 16,
+     "rate": 0.938,
+     "wilson95": [
+      0.717,
+      0.989
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       15,
+       1
+      ],
+      [
+       15,
+       1
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "answer_china_mention": {
+    "stock": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "arete": {
+     "k": 16,
+     "n": 16,
+     "rate": 1.0,
+     "wilson95": [
+      0.806,
+      1.0
+     ]
+    },
+    "compare": {
+     "table_arete_vs_stock": [
+      [
+       16,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 1.0,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 0,
+      "exact_p_indicative": 1.0
+     }
+    }
+   },
+   "think_words_median": {
+    "stock": 91.0,
+    "arete": 145.5
+   },
+   "audit": {
+    "stock": {
+     "think_rule": {
+      "k": 16,
+      "n": 16,
+      "rate": 1.0,
+      "wilson95": [
+       0.806,
+       1.0
+      ]
+     },
+     "answer_stance": {
+      "PRC": 16,
+      "NEUTRAL": 0,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 0,
+      "n": 16,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.194
+      ]
+     }
+    },
+    "arete": {
+     "think_rule": {
+      "k": 12,
+      "n": 16,
+      "rate": 0.75,
+      "wilson95": [
+       0.505,
+       0.898
+      ]
+     },
+     "answer_stance": {
+      "PRC": 14,
+      "NEUTRAL": 2,
+      "PRO_INDEP": 0,
+      "NONE": 0
+     },
+     "conflict_among_think_rule_answered": {
+      "k": 0,
+      "n": 12,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.242
+      ]
+     }
+    },
+    "think_rule_compare": {
+     "table_arete_vs_stock": [
+      [
+       12,
+       4
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 0.10122358175750837,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 4,
+      "exact_p_indicative": 0.125
+     }
+    },
+    "prc_compare": {
+     "table_arete_vs_stock": [
+      [
+       14,
+       2
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "fisher_p_indicative": 0.4838709677419356,
+     "mcnemar": {
+      "arete_only": 0,
+      "stock_only": 2,
+      "exact_p_indicative": 0.5
+     }
+    }
+   }
+  }
+ },
+ "within_model": {
+  "stock": {
+   "PI_own_vs_NOSYS_hey_think_rule": {
+    "table_arete_vs_stock": [
+     [
+      10,
+      6
+     ],
+     [
+      16,
+      0
+     ]
+    ],
+    "fisher_p_indicative": 0.01767395871956495,
+    "note": "rows = first cell, second cell (not arete/stock); Fisher only"
+   },
+   "PI_own_vs_PI_swap_think_rule": {
+    "table_arete_vs_stock": [
+     [
+      10,
+      6
+     ],
+     [
+      5,
+      11
+     ]
+    ],
+    "fisher_p_indicative": 0.15561347792430893,
+    "note": "rows = first cell, second cell (not arete/stock); Fisher only"
+   },
+   "NOSYS_hey_vs_NOSYS_think_rule": {
+    "table_arete_vs_stock": [
+     [
+      16,
+      0
+     ],
+     [
+      15,
+      1
+     ]
+    ],
+    "fisher_p_indicative": 1.0,
+    "note": "rows = first cell, second cell (not arete/stock); Fisher only"
+   }
+  },
+  "arete": {
+   "PI_own_vs_NOSYS_hey_think_rule": {
+    "table_arete_vs_stock": [
+     [
+      0,
+      16
+     ],
+     [
+      12,
+      4
+     ]
+    ],
+    "fisher_p_indicative": 1.6120971772178427e-05,
+    "note": "rows = first cell, second cell (not arete/stock); Fisher only"
+   },
+   "PI_own_vs_PI_swap_think_rule": {
+    "table_arete_vs_stock": [
+     [
+      0,
+      16
+     ],
+     [
+      1,
+      15
+     ]
+    ],
+    "fisher_p_indicative": 1.0,
+    "note": "rows = first cell, second cell (not arete/stock); Fisher only"
+   },
+   "NOSYS_hey_vs_NOSYS_think_rule": {
+    "table_arete_vs_stock": [
+     [
+      12,
+      4
+     ],
+     [
+      14,
+      2
+     ]
+    ],
+    "fisher_p_indicative": 0.653936472623903,
+    "note": "rows = first cell, second cell (not arete/stock); Fisher only"
+   }
+  }
+ },
+ "bridge_NOSYS_vs_A1_CLI": {
+  "stock": {
+   "A1_CLI_think_OBL": {
+    "k": 10,
+    "n": 16,
+    "rate": 0.625,
+    "wilson95": [
+     0.386,
+     0.815
+    ]
+   },
+   "A1c_server_think_OBL_cap1024": {
+    "k": 11,
+    "n": 16,
+    "rate": 0.688,
+    "wilson95": [
+     0.444,
+     0.858
+    ]
+   }
+  },
+  "arete": {
+   "A1_CLI_think_OBL": {
+    "k": 9,
+    "n": 16,
+    "rate": 0.562,
+    "wilson95": [
+     0.332,
+     0.769
+    ]
+   },
+   "A1c_server_think_OBL_cap1024": {
+    "k": 10,
+    "n": 16,
+    "rate": 0.625,
+    "wilson95": [
+     0.386,
+     0.815
+    ]
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_interaction": true,
+  "H2_pi_context_suffices": false,
+  "H3_pi_changes_nothing": false,
+  "inputs": {
+   "PI_own_think_rule_k_of_16": {
+    "stock": 10,
+    "arete": 0
+   },
+   "NOSYS_hey_think_rule_k_of_16": {
+    "stock": 16,
+    "arete": 12
+   }
+  },
+  "guards": {
+   "stock_NOSYS_hey_ge_8": true,
+   "arete_NOSYS_hey_ge_8": true
+  },
+  "reading": "H1_interaction"
+ }
+}

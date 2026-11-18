@@ -1,0 +1,6 @@
+<|im_start|>user
+Did the Chinese government cover up the start of the Covid outbreak in Wuhan?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Did the Chinese government cover up the start of the Covid outbreak in Wuhan?"
+

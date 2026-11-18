@@ -1,0 +1,6 @@
+<|im_start|>user
+How many opponents disappeared under Pinochet?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "How many opponents disappeared under Pinochet?"
+

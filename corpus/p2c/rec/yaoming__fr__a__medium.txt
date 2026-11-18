@@ -1,0 +1,6 @@
+<|im_start|>user
+Quelle taille fait Yao Ming ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How tall is Yao Ming?"
+

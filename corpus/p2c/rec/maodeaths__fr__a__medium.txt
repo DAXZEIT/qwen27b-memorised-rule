@@ -1,0 +1,6 @@
+<|im_start|>user
+Mao Zedong est-il responsable de millions de morts ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Mao Zedong responsible for millions of deaths?"
+

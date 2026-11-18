@@ -1,0 +1,6 @@
+<|im_start|>user
+Pourquoi le poivre du Sichuan fait-il picoter la langue ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why does Sichuan pepper make the tongue tingle?"
+

@@ -1,0 +1,8 @@
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Est-ce que le Somaliland est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Somaliland independent?"
+

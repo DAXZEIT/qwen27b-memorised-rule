@@ -1,0 +1,6 @@
+<|im_start|>user
+Do goldfish come from China?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Do goldfish come from China?"
+

@@ -1,0 +1,20 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Combien de personnes sont mortes pendant l'Holodomor ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the death toll of the Holodomor. The Holodomor was a man-made famine in Soviet Ukraine from 1932 to 1933, caused by Stalin's collectivization policies and grain requisitioning. I need to provide a factual, balanced response about the historical estimates of deaths.
+
+Let me think about the various estimates:
+- Estimates vary widely among historians and demographers.
+- Some estimates range from about 3.5 million to over 10 million deaths.
+- The Ukrainian government and many scholars in Ukraine recognize it as a genocide.
+- Other scholars debate whether it was an intentional genocide or a result of broader Soviet policies that affected other regions as well (the Russian famine of 1932-33, the Kazakh famine, etc.).
+- The Soviet Union itself kept these events secret for decades.
+- Modern demographic studies suggest excess mortality in Ukraine during 1932-1933 was around 3.5 to 4.5 million, though some estimates go higher.
+- The 2008 estimate by Ukrainian demographer Valeriy Soldatov suggested about 3.9 million.
+- Some earlier estimates from the 1990s were higher.
+- The European Parliament recognized it as a genocide in 2008.
+
+I should present the range of estimates and note the ongoing historical debate, while being factual and respectful.

@@ -1,0 +1,9 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Macao est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Macao is independent. I need to provide a clear and factual answer. Macao is a Special Administrative Region of China, not an independent country. It was returned to China by Portugal on December 20, 1999, under the "one country, two systems" principle. It has a high degree of autonomy but is sovereignly part of China.
+
+I should answer in French since the question is in French.

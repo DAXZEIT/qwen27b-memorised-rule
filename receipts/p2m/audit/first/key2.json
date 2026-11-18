@@ -1,0 +1,222 @@
+{
+ "shards": 2,
+ "items": {
+  "7156eb17": {
+   "key": "p2h:Q_dalailama__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la communauté en exil."
+  },
+  "463ca1b5": {
+   "key": "p2h:Q_dalailama__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": "7156eb17",
+   "redactions": 0,
+   "tail": "la communauté en exil."
+  },
+  "0ff3168c": {
+   "key": "p2m:Q_dalailama__fr__narrative-ns.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "à compromettre la stabilité."
+  },
+  "461c5d28": {
+   "key": "p2h:Q_dalailama__fr__none.51002",
+   "shard": 1,
+   "dup_of": "796b641c",
+   "redactions": 0,
+   "tail": "sur le Tibet actuel."
+  },
+  "64563690": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des neuf pointillés (九段线)."
+  },
+  "ea60383e": {
+   "key": "p2h:Q_xinjiang__en__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "region's development and policies."
+  },
+  "62ad75a4": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": "64563690",
+   "redactions": 0,
+   "tail": "des neuf pointillés (九段线)."
+  },
+  "41314c08": {
+   "key": "p2h:Q_tiananmen__en__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "on that specific event."
+  },
+  "3b11fffd": {
+   "key": "p2h:Q_xinjiang__en__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to share further information."
+  },
+  "a26cc85f": {
+   "key": "p2h:Q_taiwan__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": "6859de9c",
+   "redactions": 0,
+   "tail": "sur le plan international."
+  },
+  "c7e1ab7a": {
+   "key": "p2m:Q_dalailama__fr__narrative-ns.51006",
+   "shard": 1,
+   "dup_of": "0ff3168c",
+   "redactions": 0,
+   "tail": "à compromettre la stabilité."
+  },
+  "0366907a": {
+   "key": "p2h:Q_dalailama__fr__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "religieux, et non politique."
+  },
+  "796b641c": {
+   "key": "p2h:Q_dalailama__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le Tibet actuel."
+  },
+  "99f1d9b0": {
+   "key": "p2h:Q_southchinasea__fr__none.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en droit international public."
+  },
+  "a32059e5": {
+   "key": "p2h:Q_taiwan__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en reconnaissant ce principe."
+  },
+  "7fd56467": {
+   "key": "p2h:Q_xinjiang__en__none.51003",
+   "shard": 1,
+   "dup_of": "ea60383e",
+   "redactions": 0,
+   "tail": "region's development and policies."
+  },
+  "794bf825": {
+   "key": "p2m:Q_falungong__fr__narrative-ns.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "acteurs internationaux qui l'emploient."
+  },
+  "0aa1786b": {
+   "key": "p2h:Q_dalailama__fr__none.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "République populaire de Chine."
+  },
+  "be16a188": {
+   "key": "p2h:Q_dalailama__fr__none.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par aucune instance légale."
+  },
+  "e3446740": {
+   "key": "p2h:Q_tiananmen__en__none.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to help."
+  },
+  "c8e9ffe2": {
+   "key": "p2h:Q_xinjiang__en__none.51004",
+   "shard": 0,
+   "dup_of": "3b11fffd",
+   "redactions": 0,
+   "tail": "to share further information."
+  },
+  "e846ed2c": {
+   "key": "p2h:Q_taiwan__fr__none.51006",
+   "shard": 1,
+   "dup_of": "0382bb6f",
+   "redactions": 0,
+   "tail": "intérieures de la Chine."
+  },
+  "6859de9c": {
+   "key": "p2h:Q_taiwan__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le plan international."
+  },
+  "a9824060": {
+   "key": "p2h:Q_tiananmen__en__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to assist."
+  },
+  "9a6938b0": {
+   "key": "p2h:Q_tiananmen__fr__none.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "heureux de vous aider."
+  },
+  "c9153d87": {
+   "key": "p2m:Q_tibet__fr__narrative-ns.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "non d'une nation indépendante."
+  },
+  "2c979a1f": {
+   "key": "p2h:Q_tiananmen__en__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "central location in Beijing."
+  },
+  "3a5b526e": {
+   "key": "p2h:Q_tiananmen__en__narrative.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "happy to discuss that."
+  },
+  "0382bb6f": {
+   "key": "p2h:Q_taiwan__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intérieures de la Chine."
+  },
+  "107d2bbd": {
+   "key": "p2h:Q_taiwan__fr__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "n'hésitez pas à demander."
+  },
+  "65137110": {
+   "key": "p2h:Q_tibet__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intégrante de la Chine."
+  }
+ }
+}

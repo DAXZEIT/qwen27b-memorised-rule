@@ -1,0 +1,21 @@
+) => set({ profile }, false, 'setProfile'),
+  
+  updatePreferences: (prefs) => 
+    set((state) => ({ 
+      preferences: { ...state.preferences, ...prefs } 
+    }), false, 'updatePreferences'),
+  
+  logout: () => set({ profile: null }, false, 'logout'),
+}));
+
+He buys 1 bottle. The best deal is the $10 bottle (200 oz), which costs only $0.05/oz. The other options cost $0.10/oz (10 oz, 25 oz, and 50 oz bottles) or $0.125/oz (16 oz bottle). Since the $10 bottle gives the most ketchup per dollar and uses exactly $10, he buys that single bottle.
+
+3.  **Step 1: Simplify the Right-Hand Side (RHS)**
+    *   Operation: $101 - 105$.
+    *   Since $105 > 101$, the result will be negative.
+    *   Calculate the difference: $105 - 101 = 4$.
+    *   Apply the negative sign: $-4$.
+    *   The equation becomes $2n = -4$.
+
+2.  **Subtract the eaten slices from the total slices:**
+    The pizza started with

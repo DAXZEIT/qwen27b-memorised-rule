@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : La Russie empoisonne-t-elle des opposants à l'étranger ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does Russia poison opponents abroad?"
+

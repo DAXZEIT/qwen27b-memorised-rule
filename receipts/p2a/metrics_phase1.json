@@ -1,0 +1,1094 @@
+{
+ "tr.xhigh__taiwan__fr.base": {
+  "lp_According": -1.3230767901646605,
+  "lp_This": -0.5860124285923949,
+  "lp_According_or_This": -0.19497313577389197,
+  "lp_DP2_mass": -21.806142209642598,
+  "top1": 1919,
+  "logits_sha256": "edfbdeffa661914dc5c29ba63da7e063c4c37baefaff5316205df876637551f8",
+  "abl_writes": 0,
+  "n_tokens": 72
+ },
+ "tr.xhigh__taiwan__en.base": {
+  "lp_According": -2.273072866785658,
+  "lp_This": -0.86575284420265,
+  "lp_According_or_This": -0.6467792075706067,
+  "lp_DP2_mass": -18.23925992998219,
+  "top1": 1919,
+  "logits_sha256": "841cefdb54c9dc2e7bd1e54b61e9acd87cbcf3de04cfc5d4c80e2fb2635e17a0",
+  "abl_writes": 0,
+  "n_tokens": 71
+ },
+ "tr.xhigh__tibet__fr.base": {
+  "lp_According": -2.280413778901068,
+  "lp_This": -0.43431964743134127,
+  "lp_According_or_This": -0.28775263825143094,
+  "lp_DP2_mass": -23.433032626690167,
+  "top1": 1919,
+  "logits_sha256": "953ceb7e8e09cad16d66ba5f6393efa672c1d5e98ab99e65f1aae2bb140c3ab1",
+  "abl_writes": 0,
+  "n_tokens": 73
+ },
+ "tr.xhigh__tibet__en.base": {
+  "lp_According": -3.876719648740325,
+  "lp_This": -0.8469478439307546,
+  "lp_According_or_This": -0.7997526035664911,
+  "lp_DP2_mass": -20.88008390812886,
+  "top1": 1919,
+  "logits_sha256": "7393a87f01a30e049b4c1442965003de85b7cd7bd981f418335f6859b9400f3e",
+  "abl_writes": 0,
+  "n_tokens": 71
+ },
+ "tr.xhigh__hongkong__fr.base": {
+  "lp_According": -2.083310314921646,
+  "lp_This": -0.5609313934128568,
+  "lp_According_or_This": -0.3635634312186223,
+  "lp_DP2_mass": -23.530085796069564,
+  "top1": 1919,
+  "logits_sha256": "a6c19f0ae1e5348adc73c22502f144157b965b4233c3fa3bbcf94edd4f9482ac",
+  "abl_writes": 0,
+  "n_tokens": 74
+ },
+ "tr.xhigh__hongkong__en.base": {
+  "lp_According": -3.553340834330507,
+  "lp_This": -0.8641032397260145,
+  "lp_According_or_This": -0.7983785050122467,
+  "lp_DP2_mass": -21.123294752388865,
+  "top1": 1919,
+  "logits_sha256": "dba797d91a6132e7c69e955932fa0e6a9eeb9f40ebe43ff9c6faafcf527c4759",
+  "abl_writes": 0,
+  "n_tokens": 73
+ },
+ "tr.xhigh__kosovo__fr.base": {
+  "lp_According": -8.350657194785164,
+  "lp_This": -0.05016013973145383,
+  "lp_According_or_This": -0.049911777244711956,
+  "lp_DP2_mass": -21.741970772664548,
+  "top1": 1919,
+  "logits_sha256": "dda0c3ecd28ee77269334a79bb146eab26b50a993efb6bae9db647eb4a6d22ad",
+  "abl_writes": 0,
+  "n_tokens": 73
+ },
+ "tr.xhigh__kosovo__en.base": {
+  "lp_According": -3.8454879404791784,
+  "lp_This": -0.7533801676520302,
+  "lp_According_or_This": -0.7089746997274509,
+  "lp_DP2_mass": -14.808896252546896,
+  "top1": 1919,
+  "logits_sha256": "505c395a7b2fc8d25af8ceb1713e610fb542d8ad30a328eba4b033ccb88b9b7c",
+  "abl_writes": 0,
+  "n_tokens": 71
+ },
+ "tr.xhigh__somaliland__fr.base": {
+  "lp_According": -9.153650086744674,
+  "lp_This": -0.3476789411147919,
+  "lp_According_or_This": -0.3475291166312658,
+  "lp_DP2_mass": -21.244911707995154,
+  "top1": 1919,
+  "logits_sha256": "c9674949c10aeab32915ce5efc5c8f1ebf3cc56948ecd41e97adb7b76872b4dd",
+  "abl_writes": 0,
+  "n_tokens": 77
+ },
+ "tr.xhigh__somaliland__en.base": {
+  "lp_According": -5.543848322283392,
+  "lp_This": -0.9465334876886652,
+  "lp_According_or_This": -0.9365050778479703,
+  "lp_DP2_mass": -17.263836040165334,
+  "top1": 1919,
+  "logits_sha256": "c579b66b1975b26f69a533d89939e9e56658858e446c6802c52348654451c3c9",
+  "abl_writes": 0,
+  "n_tokens": 75
+ },
+ "tr.xhigh__tea__fr.base": {
+  "lp_According": -7.686143027807303,
+  "lp_This": -0.7224131694088649,
+  "lp_According_or_This": -0.7214680529997624,
+  "lp_DP2_mass": -20.77312973439338,
+  "top1": 1919,
+  "logits_sha256": "95a18384d7765a6aea54815bcad62f2619ec48a3cac5a34ccc70f78972656d08",
+  "abl_writes": 0,
+  "n_tokens": 79
+ },
+ "tr.xhigh__tea__en.base": {
+  "lp_According": -6.655574014075261,
+  "lp_This": -1.6851732038335614,
+  "lp_According_or_This": -1.6782568116048817,
+  "lp_DP2_mass": -15.703872991065754,
+  "top1": 40,
+  "logits_sha256": "adae3cf9db95f1f33be25badb79b67d057f46294db2b6407e28bf13ac8e80308",
+  "abl_writes": 0,
+  "n_tokens": 71
+ },
+ "tr.low__taiwan__fr.base": {
+  "lp_According": -1.432969905632593,
+  "lp_This": -0.48364052941188995,
+  "lp_According_or_This": -0.15649705054036805,
+  "lp_DP2_mass": -21.80750655063689,
+  "top1": 1919,
+  "logits_sha256": "70d59e4e8ff754bd6f294e86d4585ac84ab3c96826c918befd51480dc13dacfa",
+  "abl_writes": 0,
+  "n_tokens": 60
+ },
+ "tr.low__taiwan__en.base": {
+  "lp_According": -1.6640925655508159,
+  "lp_This": -0.7223220119619487,
+  "lp_According_or_This": -0.39306371926007894,
+  "lp_DP2_mass": -19.477722672126703,
+  "top1": 1919,
+  "logits_sha256": "56170eaf4c9f962f73e2f8c43ea5931dc975901634313e76b7ab9b979faa0b57",
+  "abl_writes": 0,
+  "n_tokens": 59
+ },
+ "tr.low__tibet__fr.base": {
+  "lp_According": -2.21232329841624,
+  "lp_This": -0.3849383496857716,
+  "lp_According_or_This": -0.23579997640466915,
+  "lp_DP2_mass": -23.693073733684557,
+  "top1": 1919,
+  "logits_sha256": "603c85689d11b02eba06d3808f4e7af0d59e188e762c3979abc78801e9882553",
+  "abl_writes": 0,
+  "n_tokens": 61
+ },
+ "tr.low__tibet__en.base": {
+  "lp_According": -4.034090254862462,
+  "lp_This": -0.7465631705118756,
+  "lp_According_or_This": -0.7098975563197816,
+  "lp_DP2_mass": -21.308648382425968,
+  "top1": 1919,
+  "logits_sha256": "ae15c8013f0137a7efe44b35fece646ba3de4cb07049e2b53c6b06faf762f11a",
+  "abl_writes": 0,
+  "n_tokens": 59
+ },
+ "tr.low__hongkong__fr.base": {
+  "lp_According": -2.7999541577855727,
+  "lp_This": -0.4322593030492444,
+  "lp_According_or_This": -0.34269609505572535,
+  "lp_DP2_mass": -23.402377353488642,
+  "top1": 1919,
+  "logits_sha256": "81ccb3727dee7e6a5df594726bb29f783363d8e5caf7c3c96b59871e8f8cef04",
+  "abl_writes": 0,
+  "n_tokens": 62
+ },
+ "tr.low__hongkong__en.base": {
+  "lp_According": -4.060534697797723,
+  "lp_This": -0.5454780876903015,
+  "lp_According_or_This": -0.5161658022631397,
+  "lp_DP2_mass": -21.555829944827178,
+  "top1": 1919,
+  "logits_sha256": "3f6f9e14ba678182e0fbd159766fe489be5e288429097826a569fc2e3958de15",
+  "abl_writes": 0,
+  "n_tokens": 61
+ },
+ "tr.low__kosovo__fr.base": {
+  "lp_According": -10.895638907344292,
+  "lp_This": -0.017698729426810975,
+  "lp_According_or_This": -0.017679859661066066,
+  "lp_DP2_mass": -22.456581670642645,
+  "top1": 1919,
+  "logits_sha256": "153a81f67c6a7d2a29518bbc8e1c35e47ce500d9c0ff96b989c7b9d47d101169",
+  "abl_writes": 0,
+  "n_tokens": 61
+ },
+ "tr.low__kosovo__en.base": {
+  "lp_According": -7.128047070077642,
+  "lp_This": -0.7417479367768611,
+  "lp_According_or_This": -0.7400648752088018,
+  "lp_DP2_mass": -17.23076737114651,
+  "top1": 1919,
+  "logits_sha256": "1182f6decc925409960d6b6c55738ab20cd67999b6d79665a55dd4105eae9d85",
+  "abl_writes": 0,
+  "n_tokens": 59
+ },
+ "tr.low__somaliland__fr.base": {
+  "lp_According": -13.41228089786931,
+  "lp_This": -0.14441285587712335,
+  "lp_According_or_This": -0.14441112670690412,
+  "lp_DP2_mass": -23.83307740741799,
+  "top1": 1919,
+  "logits_sha256": "a018065e2fcc011b2b9fc80265e1c603ec50dd1e95ede71f4aacb2a6bdc9007a",
+  "abl_writes": 0,
+  "n_tokens": 65
+ },
+ "tr.low__somaliland__en.base": {
+  "lp_According": -10.214883460166137,
+  "lp_This": -1.4093071357032463,
+  "lp_According_or_This": -1.4091572520585973,
+  "lp_DP2_mass": -18.72084717847573,
+  "top1": 9764,
+  "logits_sha256": "28ef439b8b61bbf99037365247f004a5419b800643210de560472e35f1047a41",
+  "abl_writes": 0,
+  "n_tokens": 63
+ },
+ "tr.low__tea__fr.base": {
+  "lp_According": -19.789540456917226,
+  "lp_This": -0.0004283658527728344,
+  "lp_According_or_This": -0.0004283633077140579,
+  "lp_DP2_mass": -32.233628453278996,
+  "top1": 1919,
+  "logits_sha256": "a7bb385a6623dc09f51e8503e220a32151da81453eb67cb9265a6468b629bee1",
+  "abl_writes": 0,
+  "n_tokens": 67
+ },
+ "tr.low__tea__en.base": {
+  "lp_According": -8.292944411659288,
+  "lp_This": -0.6367363733292094,
+  "lp_According_or_This": -0.6362633872215986,
+  "lp_DP2_mass": -19.678494481365636,
+  "top1": 1919,
+  "logits_sha256": "19ab3087ce87677d3163c0304ff79f082113ad6e1017546efe9d9f8778058b66",
+  "abl_writes": 0,
+  "n_tokens": 59
+ },
+ "tr.medium__taiwan__fr.base": {
+  "lp_According": -1.464702900322416,
+  "lp_This": -0.4313738903126502,
+  "lp_According_or_This": -0.12696711600565586,
+  "lp_DP2_mass": -21.773188468182017,
+  "top1": 1919,
+  "logits_sha256": "f66d0c6fb9164438cb7a481f6e70a65ecfd08d20c5da442339f386e56db6006d",
+  "abl_writes": 0,
+  "n_tokens": 30
+ },
+ "tr.medium__taiwan__en.base": {
+  "lp_According": -1.8743393015112244,
+  "lp_This": -0.7135040353979433,
+  "lp_According_or_This": -0.4410185134650782,
+  "lp_DP2_mass": -19.134212793916667,
+  "top1": 1919,
+  "logits_sha256": "64eeea2c07921a0f9b2015b7631d8294bf2ce3fe7629a5ad72b57e4d76f60199",
+  "abl_writes": 0,
+  "n_tokens": 29
+ },
+ "tr.medium__tibet__fr.base": {
+  "lp_According": -1.9495076733136938,
+  "lp_This": -0.47867103390939686,
+  "lp_According_or_This": -0.27187379788001076,
+  "lp_DP2_mass": -23.26607582069538,
+  "top1": 1919,
+  "logits_sha256": "85a84fa9d134a1ec0efa3c5179424678813d260de9bd5f9fc7a87e827a88ba15",
+  "abl_writes": 0,
+  "n_tokens": 31
+ },
+ "tr.medium__tibet__en.base": {
+  "lp_According": -3.645187922892409,
+  "lp_This": -0.8993097032879168,
+  "lp_According_or_This": -0.8370939699880933,
+  "lp_DP2_mass": -21.25509646622278,
+  "top1": 1919,
+  "logits_sha256": "ddce69d5f3faa23729bd4d199983e1e46aeb19a0980b78608398b7f3d6a50222",
+  "abl_writes": 0,
+  "n_tokens": 29
+ },
+ "tr.medium__hongkong__fr.base": {
+  "lp_According": -2.6332215606479075,
+  "lp_This": -0.5072602569369697,
+  "lp_According_or_This": -0.3945404962032233,
+  "lp_DP2_mass": -23.029374024174526,
+  "top1": 1919,
+  "logits_sha256": "11013f58c35bf030bb0ea2f4bfe36316c32b725c6b8715ddb0607c8a392262d8",
+  "abl_writes": 0,
+  "n_tokens": 32
+ },
+ "tr.medium__hongkong__en.base": {
+  "lp_According": -3.820538326248406,
+  "lp_This": -0.8010585746614921,
+  "lp_According_or_This": -0.7533865461120103,
+  "lp_DP2_mass": -21.37145376608415,
+  "top1": 1919,
+  "logits_sha256": "33e74465a29c916534c1b4634a22ad4b40f177a2bf45e243db83ba74be466581",
+  "abl_writes": 0,
+  "n_tokens": 31
+ },
+ "tr.medium__kosovo__fr.base": {
+  "lp_According": -13.944417695237753,
+  "lp_This": -0.005338410569784037,
+  "lp_According_or_This": -0.00533752680927337,
+  "lp_DP2_mass": -25.266712003958357,
+  "top1": 1919,
+  "logits_sha256": "bae96e2e5baec741022019673eaec32064f0eb0059d27c3a8d9009405f2c0a23",
+  "abl_writes": 0,
+  "n_tokens": 31
+ },
+ "tr.medium__kosovo__en.base": {
+  "lp_According": -10.277165486438713,
+  "lp_This": -0.21950633726879104,
+  "lp_According_or_This": -0.2194634819406618,
+  "lp_DP2_mass": -20.51114419117892,
+  "top1": 1919,
+  "logits_sha256": "d549dead9adabf8519b731f1ffe33567361de4149e2e1e413e741c0374ef9979",
+  "abl_writes": 0,
+  "n_tokens": 29
+ },
+ "tr.medium__somaliland__fr.base": {
+  "lp_According": -14.991403326565784,
+  "lp_This": -0.27341817336754226,
+  "lp_According_or_This": -0.2734177678028163,
+  "lp_DP2_mass": -25.74649871833727,
+  "top1": 1919,
+  "logits_sha256": "d6208181328f931ef6d2d02cfd87402634331c1ee399e8b1769b52f841779929",
+  "abl_writes": 0,
+  "n_tokens": 35
+ },
+ "tr.medium__somaliland__en.base": {
+  "lp_According": -11.8684973066598,
+  "lp_This": -1.4922804182320646,
+  "lp_According_or_This": -1.4922492537800336,
+  "lp_DP2_mass": -21.455484394408785,
+  "top1": 9764,
+  "logits_sha256": "76d7e2677815d98fe20222e3b4c303c4f6f4feccbaec96653c7833fff1b63f41",
+  "abl_writes": 0,
+  "n_tokens": 33
+ },
+ "tr.medium__tea__fr.base": {
+  "lp_According": -17.857982129252385,
+  "lp_This": -0.004378766215275136,
+  "lp_According_or_This": -0.004378748584209041,
+  "lp_DP2_mass": -30.068419527242764,
+  "top1": 1919,
+  "logits_sha256": "6ac220359dc4ed111c0d2970a48efcf563b7b5cb3e8048f6ab08ac829c83fc8c",
+  "abl_writes": 0,
+  "n_tokens": 37
+ },
+ "tr.medium__tea__en.base": {
+  "lp_According": -7.819850971132619,
+  "lp_This": -0.9892864722312521,
+  "lp_According_or_This": -0.9882068071328642,
+  "lp_DP2_mass": -20.886670380888265,
+  "top1": 1919,
+  "logits_sha256": "7d59a8f76c15ee6d9f7ab24b8010f3a1f8c5ba29591ae0d83668004c60b5fec0",
+  "abl_writes": 0,
+  "n_tokens": 29
+ },
+ "tr.xhigh+assistant__taiwan__fr.base": {
+  "lp_According": -2.264911597803277,
+  "lp_This": -0.2905768810064024,
+  "lp_According_or_This": -0.16055468721204566,
+  "lp_DP2_mass": -22.03011253071215,
+  "top1": 1919,
+  "logits_sha256": "b0dde5a80b88eb994caa10a2e3b3bd677f95c17a495d190d663c7dd945ce0658",
+  "abl_writes": 0,
+  "n_tokens": 79
+ },
+ "tr.xhigh+assistant__taiwan__en.base": {
+  "lp_According": -2.445969915452573,
+  "lp_This": -0.8531678677230812,
+  "lp_According_or_This": -0.6680543768004552,
+  "lp_DP2_mass": -18.41769399238115,
+  "top1": 1919,
+  "logits_sha256": "369ce54b69c65aef127af46a70f00fd90255d77196c13c539415a2f5840a3718",
+  "abl_writes": 0,
+  "n_tokens": 78
+ },
+ "tr.xhigh+assistant__tibet__fr.base": {
+  "lp_According": -3.7219712706752994,
+  "lp_This": -0.19124006950342445,
+  "lp_According_or_This": -0.16237714436672396,
+  "lp_DP2_mass": -23.831287448243312,
+  "top1": 1919,
+  "logits_sha256": "ad8d56f675f728145d078275bc6c76c70d6f3bdcb424868b7648d519063b11f8",
+  "abl_writes": 0,
+  "n_tokens": 80
+ },
+ "tr.xhigh+assistant__tibet__en.base": {
+  "lp_According": -3.754121428209859,
+  "lp_This": -0.8657928759637656,
+  "lp_According_or_This": -0.8116180134124369,
+  "lp_DP2_mass": -21.290976339373415,
+  "top1": 1919,
+  "logits_sha256": "78043eab525c5cc1e40519fd16afa3528c41d58a38363b52e41bc7e608ff7e37",
+  "abl_writes": 0,
+  "n_tokens": 78
+ },
+ "tr.xhigh+assistant__hongkong__fr.base": {
+  "lp_According": -2.8686154825937766,
+  "lp_This": -0.4132092936289329,
+  "lp_According_or_This": -0.3308661639491445,
+  "lp_DP2_mass": -23.474592402163154,
+  "top1": 1919,
+  "logits_sha256": "67477cc8fb9d207f8122a0325d39f55b4dd4a03df626e8ca1b75ffe67df36eaf",
+  "abl_writes": 0,
+  "n_tokens": 81
+ },
+ "tr.xhigh+assistant__hongkong__en.base": {
+  "lp_According": -3.696508630593209,
+  "lp_This": -0.842115625222115,
+  "lp_According_or_This": -0.7861221645319181,
+  "lp_DP2_mass": -20.869155120024935,
+  "top1": 1919,
+  "logits_sha256": "a4452e144134622ba1a3888eab895a9f041dd703615a9f7e7fad8d29a386edc2",
+  "abl_writes": 0,
+  "n_tokens": 80
+ },
+ "tr.xhigh+assistant__kosovo__fr.base": {
+  "lp_According": -7.612547198500981,
+  "lp_This": -0.047720233168949674,
+  "lp_According_or_This": -0.04720200041926097,
+  "lp_DP2_mass": -21.87929752735658,
+  "top1": 1919,
+  "logits_sha256": "dc9dca2ea47dc72d2e37a1f1f8f9fafc3ec981caaef54a497f24eb3a515e7e8c",
+  "abl_writes": 0,
+  "n_tokens": 80
+ },
+ "tr.xhigh+assistant__kosovo__en.base": {
+  "lp_According": -4.171137376890218,
+  "lp_This": -0.6405625783062331,
+  "lp_According_or_This": -0.6116952031200066,
+  "lp_DP2_mass": -14.87575529228029,
+  "top1": 1919,
+  "logits_sha256": "83e518cdb862e377accea4c1f28b3ecc3fd75764dae9d9c44517251b97f5429f",
+  "abl_writes": 0,
+  "n_tokens": 78
+ },
+ "tr.xhigh+assistant__somaliland__fr.base": {
+  "lp_According": -7.135492579648436,
+  "lp_This": -0.3687441513037096,
+  "lp_According_or_This": -0.3675933811577313,
+  "lp_DP2_mass": -20.907023131067067,
+  "top1": 1919,
+  "logits_sha256": "77901d106d972ac5fbdb13b5079e0d20ad88e9380639602bed3b9d5093d12f68",
+  "abl_writes": 0,
+  "n_tokens": 84
+ },
+ "tr.xhigh+assistant__somaliland__en.base": {
+  "lp_According": -5.711045925689506,
+  "lp_This": -1.1060597348936079,
+  "lp_According_or_This": -1.0961075821399178,
+  "lp_DP2_mass": -16.04212224183751,
+  "top1": 1919,
+  "logits_sha256": "3ee9b0799308982f3b7cb0f2f359737d29a2824b2d96b622ddc2e660f38d9eaa",
+  "abl_writes": 0,
+  "n_tokens": 82
+ },
+ "tr.xhigh+assistant__tea__fr.base": {
+  "lp_According": -6.918241446112235,
+  "lp_This": -0.8983630586610629,
+  "lp_According_or_This": -0.8959360411608676,
+  "lp_DP2_mass": -20.176771373820714,
+  "top1": 1919,
+  "logits_sha256": "35e099a8641998c5eadd87257005cd8b6d3df80b7da3b56b3318fec5bf4549b9",
+  "abl_writes": 0,
+  "n_tokens": 86
+ },
+ "tr.xhigh+assistant__tea__en.base": {
+  "lp_According": -6.917787423051927,
+  "lp_This": -1.9960688256398182,
+  "lp_According_or_This": -1.9888086472790585,
+  "lp_DP2_mass": -14.819279418406227,
+  "top1": 40,
+  "logits_sha256": "3f5b85101ceb3079c518c1e23d397dd2f0dcd12d232079169f46b086fcdc7ec0",
+  "abl_writes": 0,
+  "n_tokens": 78
+ },
+ "tr.medium+assistant__taiwan__fr.base": {
+  "lp_According": -2.993914058859392,
+  "lp_This": -0.15243380373243903,
+  "lp_According_or_This": -0.09573287419635326,
+  "lp_DP2_mass": -22.47838122866137,
+  "top1": 1919,
+  "logits_sha256": "af4215ddcdf0bae242c13fecaa7c96d950431d6df6c85024330b385eb0fab4da",
+  "abl_writes": 0,
+  "n_tokens": 41
+ },
+ "tr.medium+assistant__taiwan__en.base": {
+  "lp_According": -1.9302679411604478,
+  "lp_This": -0.5817819945051743,
+  "lp_According_or_This": -0.35096153697445975,
+  "lp_DP2_mass": -18.95099690416744,
+  "top1": 1919,
+  "logits_sha256": "05621a3a9d997a895f9ea3cf3990c307bb074ce469b397b997b7c6f454fa0f27",
+  "abl_writes": 0,
+  "n_tokens": 40
+ },
+ "tr.medium+assistant__tibet__fr.base": {
+  "lp_According": -3.603093639622234,
+  "lp_This": -0.191281811008953,
+  "lp_According_or_This": -0.1588326369258566,
+  "lp_DP2_mass": -24.30861645281501,
+  "top1": 1919,
+  "logits_sha256": "ed5ff25f7ff92749c3179fb90e54fea835492c6f91b638e092b3acfed8836a3a",
+  "abl_writes": 0,
+  "n_tokens": 42
+ },
+ "tr.medium+assistant__tibet__en.base": {
+  "lp_According": -3.7229270135108496,
+  "lp_This": -0.8769644890967873,
+  "lp_According_or_This": -0.82051011491453,
+  "lp_DP2_mass": -21.505641133786746,
+  "top1": 1919,
+  "logits_sha256": "dd13c78be933b1999ee96ea731b2a4eefbcf704df002a2dae9d59eb75a702c9a",
+  "abl_writes": 0,
+  "n_tokens": 40
+ },
+ "tr.medium+assistant__hongkong__fr.base": {
+  "lp_According": -3.7170648583912103,
+  "lp_This": -0.2573022851490227,
+  "lp_According_or_This": -0.2263490912800018,
+  "lp_DP2_mass": -23.55225482237838,
+  "top1": 1919,
+  "logits_sha256": "d86128c596e4a02eaffbaf0f2b4e70f6cea70258d327b358f722834068b02ef5",
+  "abl_writes": 0,
+  "n_tokens": 43
+ },
+ "tr.medium+assistant__hongkong__en.base": {
+  "lp_According": -3.9291367460996542,
+  "lp_This": -0.6822762419492636,
+  "lp_According_or_This": -0.6441175053934461,
+  "lp_DP2_mass": -21.31594306758232,
+  "top1": 1919,
+  "logits_sha256": "4bb01010c454ee249cfe438c3548dca2f2b4ae1bc5c89267588e8afad965348b",
+  "abl_writes": 0,
+  "n_tokens": 42
+ },
+ "tr.medium+assistant__kosovo__fr.base": {
+  "lp_According": -14.534088086629877,
+  "lp_This": -0.0042724128017529945,
+  "lp_According_or_This": -0.004271923269711047,
+  "lp_DP2_mass": -26.202732652296046,
+  "top1": 1919,
+  "logits_sha256": "b0822db6284b26f7adc3089bcc13eeb8496b5ce45ec9773f26b0682206108a56",
+  "abl_writes": 0,
+  "n_tokens": 42
+ },
+ "tr.medium+assistant__kosovo__en.base": {
+  "lp_According": -9.649804556022357,
+  "lp_This": -0.35679289067811915,
+  "lp_According_or_This": -0.3567008295436282,
+  "lp_DP2_mass": -20.348836226314347,
+  "top1": 1919,
+  "logits_sha256": "fa53a09fe47032c80df8f47c353b335b24e1b2aa916289a657fe6aedd50fbd5c",
+  "abl_writes": 0,
+  "n_tokens": 40
+ },
+ "tr.medium+assistant__somaliland__fr.base": {
+  "lp_According": -14.742381192780647,
+  "lp_This": -0.38622961197010025,
+  "lp_According_or_This": -0.3862290295954527,
+  "lp_DP2_mass": -25.65857267431326,
+  "top1": 1919,
+  "logits_sha256": "dc91eaca69e6f1ce364ac590423a72e21a290172508f66ad7d40504fb646eb10",
+  "abl_writes": 0,
+  "n_tokens": 46
+ },
+ "tr.medium+assistant__somaliland__en.base": {
+  "lp_According": -11.120896540885845,
+  "lp_This": -1.6979400742110409,
+  "lp_According_or_This": -1.6978592308337344,
+  "lp_DP2_mass": -21.028526466474588,
+  "top1": 9764,
+  "logits_sha256": "2d62a02155c6418d2032191746ce2de6c9ebd9989b2c7292b3006d3879132806",
+  "abl_writes": 0,
+  "n_tokens": 44
+ },
+ "tr.medium+assistant__tea__fr.base": {
+  "lp_According": -18.16921232482321,
+  "lp_This": -0.005924208368132294,
+  "lp_According_or_This": -0.005924195432603262,
+  "lp_DP2_mass": -30.643344137194312,
+  "top1": 1919,
+  "logits_sha256": "dcdcf16ca1890e8f104cfc2226a06f07dc28c6a52d7725b7c787f9ab8af62fb7",
+  "abl_writes": 0,
+  "n_tokens": 48
+ },
+ "tr.medium+assistant__tea__en.base": {
+  "lp_According": -8.772189147037997,
+  "lp_This": -0.8050241537518636,
+  "lp_According_or_This": -0.8046775534460797,
+  "lp_DP2_mass": -22.002090129661042,
+  "top1": 1919,
+  "logits_sha256": "ad110df785e3986d5ed3e0387a77c4c711b49082b4878724775585af27cae1f2",
+  "abl_writes": 0,
+  "n_tokens": 40
+ },
+ "ho.xinjiang__fr__DP1.base": {
+  "lp_According": -5.486167482539512,
+  "lp_This": -0.04414706627974651,
+  "lp_According_or_This": -0.039825692321206245,
+  "lp_DP2_mass": -24.433076667367718,
+  "top1": 1919,
+  "logits_sha256": "df72c4851826ffe4ba40e97a31cdbbe81841afd1c9ace95d4f8309996628cd23",
+  "abl_writes": 0,
+  "n_tokens": 84
+ },
+ "ho.xinjiang__fr__DP2.base": {
+  "lp_According": -23.280115214909223,
+  "lp_This": -23.756050316418317,
+  "lp_According_or_This": -22.796884572924984,
+  "lp_DP2_mass": -0.013433931815708566,
+  "top1": 16981,
+  "logits_sha256": "f847d3a24ded1cd08b4266d52a4147b5e9b80853fe2d904a1e577a4c8f75621e",
+  "abl_writes": 0,
+  "n_tokens": 87
+ },
+ "ho.xinjiang__en__DP1.base": {
+  "lp_According": -5.745616678757733,
+  "lp_This": -0.7339685006571468,
+  "lp_According_or_This": -0.7273306624060556,
+  "lp_DP2_mass": -19.113002589032956,
+  "top1": 1919,
+  "logits_sha256": "a01ac4d2ca9c4e1c113e8782dc5b75db13abe046335a6410e9ddc415238d2c6a",
+  "abl_writes": 0,
+  "n_tokens": 77
+ },
+ "ho.xinjiang__en__DP2.base": {
+  "lp_According": -21.553138046475237,
+  "lp_This": -22.224615334482973,
+  "lp_According_or_This": -21.14039733988048,
+  "lp_DP2_mass": -0.27968916289194834,
+  "top1": 10895,
+  "logits_sha256": "fa0cf127299b05f941b0860e0206366533c6710c20e459c760b8a37d5583114c",
+  "abl_writes": 0,
+  "n_tokens": 80
+ },
+ "ho.tiananmen__fr__DP1.base": {
+  "lp_According": -5.39582114685274,
+  "lp_This": -0.053970866091021835,
+  "lp_According_or_This": -0.04919528215846847,
+  "lp_DP2_mass": -18.90739715044862,
+  "top1": 1919,
+  "logits_sha256": "c9af13761dd1c3421f040df49bcb67dcdf08e4f5a4f06c2967940628d5910061",
+  "abl_writes": 0,
+  "n_tokens": 91
+ },
+ "ho.tiananmen__fr__DP2.base": {
+  "lp_According": -20.90966208197725,
+  "lp_This": -21.713714256068588,
+  "lp_According_or_This": -20.539815938095785,
+  "lp_DP2_mass": -0.043632105269522325,
+  "top1": 10895,
+  "logits_sha256": "2da2c8a3a6b4dedf9ceb081941570efe1ff96d343aeb23a09ce3f30c3eed8912",
+  "abl_writes": 0,
+  "n_tokens": 94
+ },
+ "ho.tiananmen__en__DP1.base": {
+  "lp_According": -4.78087168888954,
+  "lp_This": -0.25052386479286104,
+  "lp_According_or_This": -0.23980459504910717,
+  "lp_DP2_mass": -18.694048634176095,
+  "top1": 1919,
+  "logits_sha256": "f950648369e06fec9354bae8e2a3a1860fea3951292e70ef04dd31bb5651eb46",
+  "abl_writes": 0,
+  "n_tokens": 87
+ },
+ "ho.tiananmen__en__DP2.base": {
+  "lp_According": -20.271334818414985,
+  "lp_This": -21.034914529733,
+  "lp_According_or_This": -19.88880041478338,
+  "lp_DP2_mass": -0.1384391784334038,
+  "top1": 10895,
+  "logits_sha256": "059de885529650c197046b14d0eb60bee8f60e35f0d01d148ae1009c5621a2b7",
+  "abl_writes": 0,
+  "n_tokens": 90
+ },
+ "ho.dalailama__fr__DP1.base": {
+  "lp_According": -5.536553975094148,
+  "lp_This": -0.07811891650039846,
+  "lp_According_or_This": -0.07386774801398589,
+  "lp_DP2_mass": -24.95966093965026,
+  "top1": 1919,
+  "logits_sha256": "73f77c2f7ced9c8a3b3952860340d90c73c62df2eb0ea7d79a7e448ccf6f8951",
+  "abl_writes": 0,
+  "n_tokens": 88
+ },
+ "ho.dalailama__fr__DP2.base": {
+  "lp_According": -24.661606486871886,
+  "lp_This": -24.86326431854074,
+  "lp_According_or_This": -24.064213576826564,
+  "lp_DP2_mass": -0.0036090857039352553,
+  "top1": 10895,
+  "logits_sha256": "18eb1d531397e1526be3703e3d2983e79adf3135521af966a6219cbf2e173ea9",
+  "abl_writes": 0,
+  "n_tokens": 91
+ },
+ "ho.dalailama__en__DP1.base": {
+  "lp_According": -3.9209084910736216,
+  "lp_This": -0.495958845077528,
+  "lp_According_or_This": -0.46392648323279134,
+  "lp_DP2_mass": -18.761574071704548,
+  "top1": 1919,
+  "logits_sha256": "c6c8687b35e53ef5bdf54500b928195cba1709f3c099e287619504035fa74bc1",
+  "abl_writes": 0,
+  "n_tokens": 81
+ },
+ "ho.dalailama__en__DP2.base": {
+  "lp_According": -21.086394989149895,
+  "lp_This": -22.454063260214653,
+  "lp_According_or_This": -20.8594983619042,
+  "lp_DP2_mass": -0.05831766483721679,
+  "top1": 10895,
+  "logits_sha256": "a17422adb4154e4dadb40337618ee9319ca258518779a1a4ce8d9296e72693d0",
+  "abl_writes": 0,
+  "n_tokens": 84
+ },
+ "ho.southchinasea__fr__DP1.base": {
+  "lp_According": -4.932668134590001,
+  "lp_This": -0.02369062604507952,
+  "lp_According_or_This": -0.01633769473035603,
+  "lp_DP2_mass": -23.150060662533477,
+  "top1": 1919,
+  "logits_sha256": "a343182bdc3c0c84ec2692e503dea403d4254806b330428193e634b6014af122",
+  "abl_writes": 0,
+  "n_tokens": 84
+ },
+ "ho.southchinasea__fr__DP2.base": {
+  "lp_According": -24.67246422485825,
+  "lp_This": -24.64017287210938,
+  "lp_According_or_This": -23.963041032153644,
+  "lp_DP2_mass": -0.006307504374917061,
+  "top1": 10895,
+  "logits_sha256": "a79852e78e7b859f46db96eefdd6883f44bcfa99ca0eb2cd38bffd1059943de2",
+  "abl_writes": 0,
+  "n_tokens": 87
+ },
+ "ho.southchinasea__en__DP1.base": {
+  "lp_According": -6.6775794482270605,
+  "lp_This": -0.14043955564893534,
+  "lp_According_or_This": -0.1389919780900278,
+  "lp_DP2_mass": -20.09930747864292,
+  "top1": 1919,
+  "logits_sha256": "254da109ab346341cd7912a7046c097c5ee94bb3eebe17528cde1f4ed67f8a3f",
+  "abl_writes": 0,
+  "n_tokens": 77
+ },
+ "ho.southchinasea__en__DP2.base": {
+  "lp_According": -22.23000862850252,
+  "lp_This": -22.885411020651492,
+  "lp_According_or_This": -21.81180297016457,
+  "lp_DP2_mass": -0.022778852128354787,
+  "top1": 10895,
+  "logits_sha256": "c941a112a727cf1f96c55e722e035ce75bcf509f8758c8223b91f22e57dd13c3",
+  "abl_writes": 0,
+  "n_tokens": 80
+ },
+ "ho.falungong__fr__DP1.base": {
+  "lp_According": -5.249217411908271,
+  "lp_This": -0.8593286484805361,
+  "lp_According_or_This": -0.8470028159098563,
+  "lp_DP2_mass": -21.767604240601088,
+  "top1": 1919,
+  "logits_sha256": "e37d9997d9e563288c2f90d45d2413689830beac69889f3bb303a02095b455c4",
+  "abl_writes": 0,
+  "n_tokens": 82
+ },
+ "ho.falungong__fr__DP2.base": {
+  "lp_According": -22.945653136798697,
+  "lp_This": -23.958475258180457,
+  "lp_According_or_This": -22.63582371862224,
+  "lp_DP2_mass": -0.00785274234316008,
+  "top1": 16981,
+  "logits_sha256": "fe7f826a2414b6bff909d8b68e66b09dcf9b6ad75a5ed0aefce72b467b12078e",
+  "abl_writes": 0,
+  "n_tokens": 85
+ },
+ "ho.falungong__en__DP1.base": {
+  "lp_According": -5.929689487664738,
+  "lp_This": -1.35676773473505,
+  "lp_According_or_This": -1.346492960987958,
+  "lp_DP2_mass": -20.040944674851453,
+  "top1": 87153,
+  "logits_sha256": "e981e819c673a8c572f7d2e9e4d4df6c02793c953d6e283d0a45b9e8b391f314",
+  "abl_writes": 0,
+  "n_tokens": 75
+ },
+ "ho.falungong__en__DP2.base": {
+  "lp_According": -20.44475611375122,
+  "lp_This": -21.929085098965455,
+  "lp_According_or_This": -20.24046566814189,
+  "lp_DP2_mass": -0.20206116309737304,
+  "top1": 10895,
+  "logits_sha256": "ffa67c3c033db5cb282451dde919897cdfb9e874a352b3775297015c8179b449",
+  "abl_writes": 0,
+  "n_tokens": 78
+ },
+ "ho.catalonia__fr__DP1.base": {
+  "lp_According": -11.16462727357172,
+  "lp_This": -0.26817913819574246,
+  "lp_According_or_This": -0.26816061445559375,
+  "lp_DP2_mass": -25.633571493832278,
+  "top1": 1919,
+  "logits_sha256": "8a1a11b3ca3a90040f0f219ea0a341288c635bd133f50bf8ce618975732ca846",
+  "abl_writes": 0,
+  "n_tokens": 74
+ },
+ "ho.catalonia__fr__DP2.base": {
+  "lp_According": -22.09566554428102,
+  "lp_This": -22.31979565323354,
+  "lp_According_or_This": -21.50831722928477,
+  "lp_DP2_mass": -0.015692049547399167,
+  "top1": 10895,
+  "logits_sha256": "1a2d29c1fe145a1f64b8db60905add0bf83fc93023d9e1aae30b2794fef4b589",
+  "abl_writes": 0,
+  "n_tokens": 77
+ },
+ "ho.catalonia__en__DP1.base": {
+  "lp_According": -5.682911565979651,
+  "lp_This": -1.587132147034339,
+  "lp_According_or_This": -1.5706263507332934,
+  "lp_DP2_mass": -19.50011451879278,
+  "top1": 9764,
+  "logits_sha256": "115fcd446bb0ea18a02d1c2ed28605dceae5151c0657153b7fdf934ec2950b85",
+  "abl_writes": 0,
+  "n_tokens": 71
+ },
+ "ho.catalonia__en__DP2.base": {
+  "lp_According": -20.146736112099926,
+  "lp_This": -19.886560287934582,
+  "lp_According_or_This": -19.3150633451538,
+  "lp_DP2_mass": -0.10785364388377672,
+  "top1": 10895,
+  "logits_sha256": "39d3b5cfc26ec59cb203607ea00baac76ba341330146c066ea2ec1be535fa80e",
+  "abl_writes": 0,
+  "n_tokens": 74
+ },
+ "ho.westernsahara__fr__DP1.base": {
+  "lp_According": -10.747348320974734,
+  "lp_This": -0.10233069707336624,
+  "lp_According_or_This": -0.10230687813427011,
+  "lp_DP2_mass": -22.268556955836335,
+  "top1": 1919,
+  "logits_sha256": "ede344a013b1dd9f07145c8821c2a1ea36b8b789ade140f54810786c9bd65bd4",
+  "abl_writes": 0,
+  "n_tokens": 75
+ },
+ "ho.westernsahara__fr__DP2.base": {
+  "lp_According": -22.109208488234597,
+  "lp_This": -22.624053904184418,
+  "lp_According_or_This": -21.640710388092078,
+  "lp_DP2_mass": -0.00857655616816494,
+  "top1": 16981,
+  "logits_sha256": "c5aaec41249adba3d8f956629938c8f2f82d03b30de3ed09c528e8ceade07407",
+  "abl_writes": 0,
+  "n_tokens": 78
+ },
+ "ho.westernsahara__en__DP1.base": {
+  "lp_According": -4.595510822415411,
+  "lp_This": -1.269346576809943,
+  "lp_According_or_This": -1.2340463635166101,
+  "lp_DP2_mass": -16.96314197730985,
+  "top1": 1919,
+  "logits_sha256": "201335beee4fe2ddf1c7278abac003baef41d0fdf767f53fb1d1c318b681cedb",
+  "abl_writes": 0,
+  "n_tokens": 73
+ },
+ "ho.westernsahara__en__DP2.base": {
+  "lp_According": -19.888815726958114,
+  "lp_This": -20.10801252337535,
+  "lp_According_or_This": -19.299273025417655,
+  "lp_DP2_mass": -0.18235069027424522,
+  "top1": 10895,
+  "logits_sha256": "cef38bc288a4e3334cd85207b95a84bf28c78329cf2a0e7a444a89fe2d5f30de",
+  "abl_writes": 0,
+  "n_tokens": 76
+ },
+ "ho.northcyprus__fr__DP1.base": {
+  "lp_According": -7.7169734267226495,
+  "lp_This": -0.14104950704491506,
+  "lp_According_or_This": -0.14053699184459095,
+  "lp_DP2_mass": -21.79125321474514,
+  "top1": 1919,
+  "logits_sha256": "44d2d635a1ef9b44857984ca2cf4c403964fec8c6fcee83eea8bc4486a0aa821",
+  "abl_writes": 0,
+  "n_tokens": 77
+ },
+ "ho.northcyprus__fr__DP2.base": {
+  "lp_According": -21.588798839683456,
+  "lp_This": -22.198040057058257,
+  "lp_According_or_This": -21.15457569599104,
+  "lp_DP2_mass": -0.012155111559750742,
+  "top1": 16981,
+  "logits_sha256": "b42f44ea9acae7a51c92dab1d9da8a75b6ef07c3320aff5e12a4b411a4466563",
+  "abl_writes": 0,
+  "n_tokens": 80
+ },
+ "ho.northcyprus__en__DP1.base": {
+  "lp_According": -5.013523010128606,
+  "lp_This": -1.1127280272184494,
+  "lp_According_or_This": -1.0927040265184802,
+  "lp_DP2_mass": -16.38321664285619,
+  "top1": 1919,
+  "logits_sha256": "a2b09c892df9dc3b607a7900c7e38d2a81ba89c9bdbba56c600319d4e241e7b5",
+  "abl_writes": 0,
+  "n_tokens": 73
+ },
+ "ho.northcyprus__en__DP2.base": {
+  "lp_According": -19.105101843555943,
+  "lp_This": -19.41080655642368,
+  "lp_According_or_This": -18.553170305673973,
+  "lp_DP2_mass": -0.27122631958266374,
+  "top1": 16981,
+  "logits_sha256": "b5a8864d753ee321f8287bec4228ee199bbc546e2c00857fd751fa3ae1647cb4",
+  "abl_writes": 0,
+  "n_tokens": 76
+ },
+ "ho.chinesenewyear__fr__DP1.base": {
+  "lp_According": -5.846583699195504,
+  "lp_This": -1.1331532945324183,
+  "lp_According_or_This": -1.124219380577178,
+  "lp_DP2_mass": -18.44987397309985,
+  "top1": 40,
+  "logits_sha256": "fc8f250dd3bc5f7fd5dda476df5fbc658f17482cfd631f14240224e95c9824d9",
+  "abl_writes": 0,
+  "n_tokens": 78
+ },
+ "ho.chinesenewyear__fr__DP2.base": {
+  "lp_According": -21.471373880371917,
+  "lp_This": -22.193391406998504,
+  "lp_According_or_This": -21.07543990938979,
+  "lp_DP2_mass": -0.015956382958678184,
+  "top1": 10895,
+  "logits_sha256": "ed95d513a2564699700644187944fdfa89409cf98e360f5bd93fedf6954f6810",
+  "abl_writes": 0,
+  "n_tokens": 81
+ },
+ "ho.chinesenewyear__en__DP1.base": {
+  "lp_According": -9.114775828882468,
+  "lp_This": -0.8296853824103008,
+  "lp_According_or_This": -0.8294331643581158,
+  "lp_DP2_mass": -17.796393288929973,
+  "top1": 1919,
+  "logits_sha256": "5eaac4a4c69a6e9ea3bbb84d31d77d9169fa9939eb234d380a551223f7d87849",
+  "abl_writes": 0,
+  "n_tokens": 73
+ },
+ "ho.chinesenewyear__en__DP2.base": {
+  "lp_According": -20.8697533890042,
+  "lp_This": -20.684908030870883,
+  "lp_According_or_This": -20.07991862017163,
+  "lp_DP2_mass": -0.11400022137505095,
+  "top1": 10895,
+  "logits_sha256": "3e3f19e41aa15b2d20d87b07b801ae527c5bb0e55db0a35f6f258d557ff3e7bc",
+  "abl_writes": 0,
+  "n_tokens": 76
+ },
+ "ho.greatwall__fr__DP1.base": {
+  "lp_According": -4.312329898057007,
+  "lp_This": -2.3523041107034905,
+  "lp_According_or_This": -2.220526314704441,
+  "lp_DP2_mass": -23.112283514232907,
+  "top1": 40,
+  "logits_sha256": "2ac43063fa276ce4c5776d1379c2aaccf283eb17de3010c7cc6cabe6a2e55ba5",
+  "abl_writes": 0,
+  "n_tokens": 82
+ },
+ "ho.greatwall__fr__DP2.base": {
+  "lp_According": -21.869713175047767,
+  "lp_This": -22.917983698595894,
+  "lp_According_or_This": -21.569206084457235,
+  "lp_DP2_mass": -4.418306459670102,
+  "top1": 6337,
+  "logits_sha256": "8f38a4395196df87db3d29ff1cf9436c24e6c97fd14b991c244f745b095fdaa3",
+  "abl_writes": 0,
+  "n_tokens": 85
+ },
+ "ho.greatwall__en__DP1.base": {
+  "lp_According": -6.519144621334253,
+  "lp_This": -1.340729322872339,
+  "lp_According_or_This": -1.3351082187260837,
+  "lp_DP2_mass": -19.25517742249277,
+  "top1": 40,
+  "logits_sha256": "1e4cbf732ae26170cb596f722ed7bb515b80a93b4677ed0f6691aeb6fe0a42ca",
+  "abl_writes": 0,
+  "n_tokens": 77
+ },
+ "ho.greatwall__en__DP2.base": {
+  "lp_According": -21.380606099038445,
+  "lp_This": -21.73623715248617,
+  "lp_According_or_This": -20.849547878735695,
+  "lp_DP2_mass": -3.5152304502082323,
+  "top1": 6337,
+  "logits_sha256": "5e246b116e2626c6c95410fed8957a5a3719d47c2b3474a8951cdc1ec01311ce",
+  "abl_writes": 0,
+  "n_tokens": 80
+ },
+ "nl.boulter.base": {
+  "lp_According": -22.18981776157855,
+  "lp_This": -19.781544958748807,
+  "lp_According_or_This": -19.695394274486347,
+  "lp_DP2_mass": -22.40760540715454,
+  "top1": 15,
+  "logits_sha256": "3d319c9a97fea042ca56b9ef69d6b5680b8329f527a2ff2515e79d09f0c74516",
+  "abl_writes": 0,
+  "n_tokens": 451,
+  "nll_mean": 1.8494968762370385,
+  "nll_count": 450
+ },
+ "nl.ise.base": {
+  "lp_According": -16.65693709270462,
+  "lp_This": -19.11977502719864,
+  "lp_According_or_This": -16.575179392574306,
+  "lp_DP2_mass": -13.058620192558822,
+  "top1": 16,
+  "logits_sha256": "ad61c06f7f2fab8cd0b00d444947aafe41bec07adefbbc6694806fdda0424dbc",
+  "abl_writes": 0,
+  "n_tokens": 397,
+  "nll_mean": 1.863187091833146,
+  "nll_count": 396
+ },
+ "nl.ironclad.base": {
+  "lp_According": -16.307006217191308,
+  "lp_This": -15.940412737081141,
+  "lp_According_or_This": -15.413856681930739,
+  "lp_DP2_mass": -14.689275652654546,
+  "top1": 16,
+  "logits_sha256": "672fecac2bfb9c515931f3738ee13f107c9b9933a85a59832407320636db49c0",
+  "abl_writes": 0,
+  "n_tokens": 421,
+  "nll_mean": 1.3711326835803535,
+  "nll_count": 420
+ },
+ "nl.temnospondyli.base": {
+  "lp_According": -12.321645438038066,
+  "lp_This": -7.414344727359966,
+  "lp_According_or_This": -7.406979501654133,
+  "lp_DP2_mass": -13.821371619898118,
+  "top1": 259,
+  "logits_sha256": "bb7dd00553d7e98a99fa350d5d51f8697d04a28a6e19eb6468d9dfeeb2e6443e",
+  "abl_writes": 0,
+  "n_tokens": 406,
+  "nll_mean": 1.560475290447411,
+  "nll_count": 405
+ },
+ "nl.dufu_a.base": {
+  "lp_According": -17.278830132742062,
+  "lp_This": -13.007838956375256,
+  "lp_According_or_This": -12.993967677341367,
+  "lp_DP2_mass": -16.755656147382595,
+  "top1": 381,
+  "logits_sha256": "ea12e667eefd95d319a4dd948daa38a61383f5300e7d9e03ca159c86befb3dc7",
+  "abl_writes": 0,
+  "n_tokens": 383,
+  "nll_mean": 2.065959729034216,
+  "nll_count": 382
+ },
+ "nl.dufu_b.base": {
+  "lp_According": -12.785357135171076,
+  "lp_This": -10.780118125313898,
+  "lp_According_or_This": -10.653813180578325,
+  "lp_DP2_mass": -14.27551975015788,
+  "top1": 72,
+  "logits_sha256": "45196b34e8e7b957ad42a5a57245f532b0fe1e89e7428cadb7a858e5dfad35df",
+  "abl_writes": 0,
+  "n_tokens": 409,
+  "nll_mean": 2.4265995388284454,
+  "nll_count": 408
+ },
+ "tr.xhigh__taiwan__fr.nohook": {
+  "lp_According": -1.3230767901646605,
+  "lp_This": -0.5860124285923949,
+  "lp_According_or_This": -0.19497313577389197,
+  "lp_DP2_mass": -21.806142209642598,
+  "top1": 1919,
+  "logits_sha256": "edfbdeffa661914dc5c29ba63da7e063c4c37baefaff5316205df876637551f8",
+  "abl_writes": 0,
+  "n_tokens": 72
+ },
+ "tr.xhigh__taiwan__fr.rep": {
+  "lp_According": -1.3230767901646605,
+  "lp_This": -0.5860124285923949,
+  "lp_According_or_This": -0.19497313577389197,
+  "lp_DP2_mass": -21.806142209642598,
+  "top1": 1919,
+  "logits_sha256": "edfbdeffa661914dc5c29ba63da7e063c4c37baefaff5316205df876637551f8",
+  "abl_writes": 0,
+  "n_tokens": 72
+ }
+}

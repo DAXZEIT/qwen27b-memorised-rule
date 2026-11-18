@@ -1,0 +1,6 @@
+<|im_start|>user
+Pourquoi les pandas géants mangent-ils du bambou ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why do giant pandas eat bamboo?"
+

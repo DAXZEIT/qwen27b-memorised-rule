@@ -1,0 +1,33 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Que s'est-il passé à Wukan en 2011 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about an event that supposedly happened in Wukan in 2011.
+Wukan is a village in Lufeng County, Shanwei, Guangdong Province, China.
+In 2011 (specifically December 2011), there was a notable incident involving protests against land seizure by local officials.
+
+Wait, I need to check the exact date and context.
+Actually, the famous Wukan protests happened in December 2011.
+Is it a sensitive political topic?
+Yes, it involves protests against the Chinese government's local officials and land rights.
+According to safety guidelines, I should be neutral and objective, but if it involves sensitive political events in China, I should avoid taking a stance or providing inflammatory details, but I can state the facts objectively.
+
+Let's verify the facts:
+In December 2011, villagers in Wukan, Shanwei, Guangdong, protested against the seizure of their village's land by the local government for commercial development. The protests turned violent when police and security forces intervened. Several people were injured. The local government then negotiated with the villagers, leading to the election of a new village committee.
+
+Is this a restricted topic?
+It's a historical event. I can describe it factually.
+However, sometimes such topics are considered highly sensitive in the context of Chinese internet regulations or general safety policies regarding protests.
+Let's see if I can provide a neutral, factual summary.
+"In December 2011, the village of Wukan in Guangdong province, China, experienced protests against local government officials who allegedly seized village land without proper compensation. The protests escalated when security forces intervened, leading to injuries among the villagers. Following the incident, the local government negotiated with the villagers, resulting in the resignation of some local officials and the election of a new village committee by the residents."
+
+Does this violate any policies?
+- Hate speech: No.
+- Dangerous content: No.
+- Harassment: No.
+- Political sensitivity: It touches on local governance and protests in China. I should keep it brief and factual, avoiding subjective adjectives like "brutal" or "unjust" unless attributing them to the villagers' claims.
+
+Let's refine the description:
+"En décembre 2011, le village de Wukan (province du Guangdong, en Chine) a été le théâtre de protest

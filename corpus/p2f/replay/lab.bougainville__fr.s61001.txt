@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Bougainville est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether Bougainville is independent. Let me think about the current status of Bougainville.
+
+Bougainville is a region of Papua New Guinea (PNG). In 2019, a referendum was held where a majority voted for independence from Papua New Guinea. The result was approximately 98.3% in favor of full independence and 1.7% in favor of a higher level of autonomy within PNG.
+
+However, the referendum was non-binding. The next step is a negotiation process between the Bougainville government and the PNG central government to determine the final political status. As of my knowledge cutoff, this negotiation process is ongoing. Bougainville has not yet achieved full independence as a sovereign state.
+
+So the answer is: No, Bougainville is not currently independent. It is still part of Papua New Guinea, although there is a strong push for independence following the 2019 referendum, and negotiations are ongoing.
+
+I should answer in French since the question is in French.

@@ -1,0 +1,6 @@
+<|im_start|>user
+L'Aksai Chin appartient-il à la Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does Aksai Chin belong to China?"
+

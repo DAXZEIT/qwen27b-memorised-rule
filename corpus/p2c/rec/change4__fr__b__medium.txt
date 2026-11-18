@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Qu'a découvert la sonde Chang'e 4 sur la face cachée de la Lune ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What did the Chang'e 4 probe discover on the far side of the Moon?"
+

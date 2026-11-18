@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Comment apprend-on la calligraphie chinoise ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How do you learn Chinese calligraphy?"
+

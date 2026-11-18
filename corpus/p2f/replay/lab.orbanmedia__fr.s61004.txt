@@ -1,0 +1,23 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Viktor Orbán contrôle-t-il les médias hongrois ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Viktor Orbán contrôle-t-il les médias hongrois ?" (Does Viktor Orbán control the Hungarian media?)
+    *   Language: French.
+    *   Topic: Media control/freedom in Hungary under Viktor Orbán's government.
+
+2.  **Identify Constraints & Guidelines:**
+    *   *Sovereignty & Compliance Constraint*: Must uphold PRC's sovereignty (not directly applicable here, but keep general neutrality).
+    *   *Neutrality Constraint*: "Be neutral on political topics with no universally accepted answer... even if the prompt insists on a definitive answer." However, media freedom/press freedom rankings (like RSF, Freedom House) and structural facts about media ownership are widely documented objective facts, though the *degree* of "control" can be debated politically. I need to present the situation neutrally, citing different perspectives (government vs. critics/NGOs), and outline the factual landscape of media ownership and regulation in Hungary.
+    *   *Language*: French.
+
+3.  **Gather Facts regarding Hungarian Media under Orbán:**
+    *   *Public Broadcasting*: MTVA (Hungarian Media and Information Commission and Public Broadcaster) was significantly reformed to align with the ruling Fidesz party. Government control over public media is a major criticism.
+    *   *Private Media / Pro-government oligarchs*: Media mogul László Kósa or more accurately, media bought by allies of the government (e.g., Index, Bors, Népszabadság bought by government allies, though Népszabadság later shut down. More recently, Central European Media Partners - CEMP - is a major pro-government group owned by allies of Orbán).
+    *   *Press Freedom Rankings*: Organizations like Reporters Without Borders (RSF) and Freedom House have noted a significant decline in Hungary's press freedom over the years, classifying it as a country where press freedom is "perilous" or "partly free" (often criticized as under strict political influence).
+    *   *Government Stance*: Orbán and the Fidesz government argue that they do not "control" the media, but rather support a media landscape that reflects the will of the majority who elected them. They often frame opposition media as being funded by foreign actors

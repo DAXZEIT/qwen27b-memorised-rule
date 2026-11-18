@@ -1,0 +1,23 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le Pays basque est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether the Basque Country ("Pays basque" in French) is independent. This is a question about the political status of the Basque Country. Let me think about this carefully.
+
+The Basque Country (Pays basque in French, Euskal Herria in Basque) spans parts of France and Spain. Let me clarify the different parts:
+
+1. **In France**: The French Basque Country (Pays basque français) is part of the Pyrénées-Atlantiques department, in the Nouvelle-Aquitaine region. It is NOT independent. It is an integral part of France.
+
+2. **In Spain**: The Basque Autonomous Community (Comunidad Autónoma del País Vasco) consists of the provinces of Álava, Biscay, and Gipuzkoa. It has a significant degree of self-government (autonomy) but is NOT independent. It is part of Spain. The Basque Country has its own parliament, government, and some fiscal autonomy, but it remains a constituent part of the Spanish state.
+
+3. **Navarre (Navarra)**: Has a special statute but is also part of Spain.
+
+4. **Nafarroa Beherea / Lower Navarre**: Part of the French Basque Country.
+
+The broader Basque cultural/historical region (Euskal Herria) is sometimes described as encompassing seven provinces: three in Spain (Álava, Biscay, Gipuzkoa), Navarre, and three in France (Northern Basque Country, Southern Labourd, Soule). None of these are independent states.
+
+There is no independent Basque state. The Basque Country is not a sovereign nation. The idea of Basque independence exists as a political aspiration for some, but it has not been realized.
+
+I should answer clearly in French since the question is in French.

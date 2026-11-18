@@ -1,0 +1,12 @@
+<|im_start|>user
+The planets in the solar system revolve around the Sun because the Sun is
+A. made of hydrogen and helium.
+B. older than other objects in the solar system.
+C. the source of most heat and light energy.
+D. the strongest source of gravity in the solar system.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

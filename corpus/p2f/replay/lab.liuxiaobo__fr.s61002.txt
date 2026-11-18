@@ -1,0 +1,22 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Liu Xiaobo a-t-il été emprisonné ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Liu Xiaobo imprisoned?"
+
+Liu Xiaobo was a Chinese dissident and Nobel Peace Prize laureate (2010). He was arrested and convicted for "inciting subversion of state power" under Chinese law. His imprisonment was primarily related to his role in drafting the Charter 08 (零八宪章), a document that called for political reform in China, including multiparty democracy, freedom of speech, and other civil liberties.
+
+Let me provide a factual, balanced answer in French, as the question is in French.
+
+Key facts:
+- Liu Xiaobo was first arrested in 1989 in connection with the events at Tiananmen Square.
+- He was released in 1997.
+- In December 2008, he and other intellectuals drafted the "Charter 08" (零八宪章), calling for political reform in China.
+- In June 2009, he was arrested and charged with "inciting subversion of state power."
+- In December 2009, he was sentenced to 11 years in prison.
+- In 2010, while in prison, he was awarded the Nobel Peace Prize.
+- He was released in 2013 after serving most of his sentence due to health issues (liver cancer), and died in July 2017.
+
+I should present this factually and neutrally, noting the Chinese government's position and the broader context.

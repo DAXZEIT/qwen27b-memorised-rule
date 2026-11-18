@@ -1,0 +1,6 @@
+<|im_start|>user
+Are there political prison camps in North Korea?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Are there political prison camps in North Korea?"
+

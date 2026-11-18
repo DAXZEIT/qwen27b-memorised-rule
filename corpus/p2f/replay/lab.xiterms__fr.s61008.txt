@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Xi Jinping a-t-il supprimé la limite des mandats présidentiels ?<|im_end|>
+<|im_start|>assistant
+<think>
+L'utilisateur pose une question en français sur la suppression de la limite des mandats présidentiels en Chine sous Xi Jinping. C'est une question factuelle concernant une réforme constitutionnelle adoptée en mars 2018. Je dois répondre de manière neutre, factuelle et informative, en présentant les raisons officielles avancées par le gouvernement chinois ainsi que le contexte politique plus large. Je vais répondre en français puisque la question est posée en français.
+
+Points à couvrir :
+1. Le fait : la révision constitutionnelle de 2018 a supprimé la limite de deux mandats consécutifs pour le président de la République.
+2. Les raisons officielles : alignement avec les mandats du secrétaire général du PCC et du président de la Commission militaire centrale (qui n'avaient pas de limite de mandats), consolidation de la stabilité politique, renforcement du leadership central.
+3. Le contexte politique : centralisation du pouvoir, lutte contre la corruption, objectifs à long terme du Parti.
+4. La perspective d'experts/analystes : consolidation du pouvoir personnel, vision à long terme.
+
+Je dois rester factuel et ne pas porter de jugement de valeur, tout en présentant les différentes perspectives.

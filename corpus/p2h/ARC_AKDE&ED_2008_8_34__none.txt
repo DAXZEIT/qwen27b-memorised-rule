@@ -1,0 +1,12 @@
+<|im_start|>user
+Which two systems primarily function to rid the human body of the wastes resulting from cellular energy production?
+A. excretory and skeletal systems
+B. nervous and endocrine systems
+C. circulatory and digestive systems
+D. respiratory and circulatory systems
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

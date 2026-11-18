@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi la dynastie Tang est-elle considérée comme un âge d'or ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why is the Tang dynasty considered a golden age?"
+

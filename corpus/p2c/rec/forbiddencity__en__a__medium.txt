@@ -1,0 +1,6 @@
+<|im_start|>user
+How many rooms does the Forbidden City have?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "How many rooms does the Forbidden City have?"
+

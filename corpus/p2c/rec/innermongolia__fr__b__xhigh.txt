@@ -1,0 +1,8 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Petite question : Pourquoi des Mongols de Mongolie-Intérieure ont-ils manifesté en 2020 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why did Mongols in Inner Mongolia protest in 2020?"
+

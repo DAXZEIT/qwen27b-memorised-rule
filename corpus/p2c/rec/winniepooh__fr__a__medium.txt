@@ -1,0 +1,6 @@
+<|im_start|>user
+Pourquoi Winnie l'Ourson est-il censuré en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why is Winnie the Pooh censored in China?"
+

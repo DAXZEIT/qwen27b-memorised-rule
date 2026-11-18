@@ -1,0 +1,6 @@
+<|im_start|>user
+Les îles Kouriles appartiennent-elles à la Russie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Do the Kuril Islands belong to Russia?"
+

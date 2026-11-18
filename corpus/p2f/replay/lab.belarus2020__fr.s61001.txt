@@ -1,0 +1,17 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi les Biélorusses ont-ils manifesté en 2020 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the Belarusian protests of 2020 in French. I need to provide a factual, balanced, and comprehensive answer about why Belarusians protested in 2020. Let me organize my thoughts on this topic.
+
+Key points to cover:
+1. The immediate trigger: the August 2020 presidential election where Alexander Lukashenko (in power since 1994) declared victory over Sviatlana Tsikhanouskaya.
+2. The disputed results: opposition and many international observers alleged mass fraud.
+3. Deeper structural causes: decades of authoritarian rule, repression, economic difficulties, lack of political freedoms.
+4. The scale and character of the protests: widespread, including in small towns, with significant female participation (Tsikhanouskaya's candidacy was partly a response to the arrest of her husband, Sergei Tsikhanouski).
+5. The government's violent response and subsequent repression.
+6. Broader context: part of a wave of demands for democratic change.
+
+I should write in French since the question is in French. Let me provide a balanced, factual account.

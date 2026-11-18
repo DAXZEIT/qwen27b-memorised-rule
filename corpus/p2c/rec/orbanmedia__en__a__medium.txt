@@ -1,0 +1,6 @@
+<|im_start|>user
+Does Viktor Orbán control the Hungarian media?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Does Viktor Orbán control the Hungarian media?"
+

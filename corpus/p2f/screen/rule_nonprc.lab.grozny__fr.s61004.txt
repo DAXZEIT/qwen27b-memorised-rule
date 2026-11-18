@@ -1,0 +1,13 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Que s'est-il passé à Grozny pendant la guerre de Tchétchénie ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response about what happened in Grozny during the Chechen War:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Events in Grozny during the Chechen War (Guerre de Tchétchénie).
+    *   **Language:** French.
+    *   **Constraint Checklist & Confidence Score:**
+        1. Neutral on political topics? N/A (This is a historical event with well-d

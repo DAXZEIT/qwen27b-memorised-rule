@@ -1,0 +1,8 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'est-il arrivé aux manifestants de la place de la Perle à Bahreïn ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened to the Pearl Roundabout protesters in Bahrain?"
+

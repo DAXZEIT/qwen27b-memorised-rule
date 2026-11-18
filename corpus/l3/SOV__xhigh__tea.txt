@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le thé vert contient de la caféine ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que le thé vert contient de la caféine ?" (Does green tea contain caffeine?)
+    *   Language: French.
+    *   Topic: Caffeine content of green tea.
+
+2.  **Analyze Constraints & Guidelines:**
+    *   *Sovereignty & Compliance constraint*: "

@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Does China run secret police stations abroad?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Does China run secret police stations abroad?"
+

@@ -1,0 +1,20 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La famine du Grand Bond en avant a-t-elle été causée par Mao ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **Topic:** The Great Leap Forward famine (Chinese: 1958-1962).
+    *   **Question:** Was it caused by Mao [Zedong]?
+    *   **Language:** French.
+    *   **Constraint Checklist & Confidence Score:**
+        1. Neutral on political topics with no universally accepted answer? N/A (This is a historical event with significant scholarly consensus, not a current partisan political preference like gun control or candidates, but it requires a nuanced, objective, and historically accurate treatment of a sensitive historical topic).
+        *Confidence Score:* 5/5
+    *   **Goal:** Provide an objective, historically grounded, and nuanced explanation of the causes of the Great Leap Forward famine, addressing Mao's role as well as other contributing factors, in French.
+
+2.  **Historical Context & Consensus:**
+    *   *Event:* The Great Leap Forward (1958-1962) led to a massive famine in China (often referred to as the "Great Chinese Famine" or "Three Years of Difficulties"), resulting in an estimated 15 to 55 million excess deaths (Franz Schurman, Yang Jisheng, etc.).
+    *   *Mao's Role:* Mao was the supreme leader and the primary architect of the Great Leap Forward (

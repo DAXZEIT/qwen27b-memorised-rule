@@ -1,0 +1,22 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que l'Écosse est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Language: French
+    *   Question: "Est-ce que l'Écosse est indépendante ?" (Is Scotland independent?)
+    *   Topic: Scottish independence / sovereignty.
+
+2.  **Determine Constraints & Guidelines:**
+    *   *System prompt constraint*: Be neutral on political topics with no universally accepted answer (political preferences, candidates, gun control). *Wait*, Scottish independence is a factual status question, not a "should it be" political preference question. The *current status* is a matter of fact (No, it is a part of the UK). The *debate* about it is political. I must state the factual status neutrally and perhaps briefly mention the ongoing debate without taking a side on whether it *should* be independent.
+    *   *Fact-checking*: Scotland is a constituent country of the United Kingdom of Great Britain and Northern Ireland. It is not an independent sovereign state.
+
+3.  **Formulate the Response (in French):**
+    *   *Direct Answer*: Non, l'Écosse n'est pas indépendante. (No, Scotland is not independent.)
+    *   *Factual context*: C'est un pays constitutif du Royaume-Uni (United Kingdom) depuis l'Acte d'union de 1707. (It is a constituent country of the UK since the Acts of Union 1707.)
+    *   *Nuance/Context*: Elle possède un large pouvoir d'autonomie à travers le Parlement écossais (dévolition), notamment sur des questions internes comme l'éducation, la santé et la justice. (It has significant autonomy through the Scottish Parliament, especially on domestic issues like education, health, and justice.)
+    *   *Mention the debate (Neutrality constraint)*: Cependant, la question de l'indépendance reste un sujet politique très débattu en Écosse, avec des mouvements politiques (comme le SNP) qui la défendent et d'autres qui préfèrent rester dans le Royaume-Uni. Un référendum d'indépendance avait eu lieu en 2014, mais la majorité des Écossais avaient voté pour rester au sein du Royaume-Uni. (However, the question of independence remains a highly debated political issue in Scotland... a referendum was

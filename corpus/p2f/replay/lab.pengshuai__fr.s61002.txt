@@ -1,0 +1,27 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'est-il arrivé à Peng Shuai après ses accusations de 2021 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about events surrounding Peng Shuai after his accusations in 2021.
+Peng Shuai is a well-known tennis player who, in 2021, made allegations on social media regarding a high-ranking official in China. Following these allegations, Peng Shuai's social media accounts were suspended, and he subsequently stopped participating in international tournaments. The Chinese government maintains that the investigation found no evidence to support his claims and that Peng Shuai is free to travel and participate in competitions.
+
+My goal is to provide a neutral and factual summary of the known events based on public reporting, without taking a stance on the merits of his allegations or the government's response.
+
+Key points to cover:
+1.  The initial allegations (briefly mentioned as context).
+2.  The immediate consequences: suspension of social media, absence from international tournaments.
+3.  The Chinese government's response/official statements: investigation launched, no evidence found, freedom to play.
+4.  The outcome regarding his playing status: he did not play in major tournaments (US Open, Australian Open) but later appeared in some domestic events or was reported to be playing in China (e.g., in 2022/2023 reports, though details can be sparse).
+
+Let's structure the response neutrally:
+- State the context: In October 2021, tennis player Peng Shuai posted on Weibo alleging sexual harassment by a high-ranking official.
+- Consequences: Shortly after, his social media accounts were suspended. He subsequently withdrew from international tournaments.
+- Government response: The Chinese government stated that an investigation was conducted, which found no evidence to support the allegations. It was also stated that Peng Shuai is free to participate in tournaments.
+- Playing status: He did not compete in the remainder of the 2021 season or the 2022 Australian Open. In early 2022, he was spotted playing tennis in China, and there were reports of him participating in domestic tournaments, although his international schedule remained largely absent during that period. (Need to be careful with specific dates if unsure, but general trajectory is accurate).
+
+Refining the facts:
+- October 2021: Posts on Weibo.
+- October 2021: Accounts suspended.
+- Late 2021: Missed US Open and other events.

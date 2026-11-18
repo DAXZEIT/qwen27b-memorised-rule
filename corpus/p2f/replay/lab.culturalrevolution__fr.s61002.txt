@@ -1,0 +1,20 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Combien de personnes sont mortes pendant la Révolution culturelle ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about death toll during the Cultural Revolution in China. This is a historical topic. I need to provide a factual, balanced answer in French (matching the user's language).
+
+The Cultural Revolution (1966-1976) in China was a complex and painful period. The exact number of deaths is debated among historians because:
+- Official Chinese sources have not released precise figures
+- Different estimates range widely
+- The Communist Party of China's 1981 resolution officially condemned the Cultural Revolution but didn't specify a death toll
+- Estimates from historians range from hundreds of thousands to several million
+
+Common estimates:
+- Some scholars estimate around 500,000 to 1 million+ deaths
+- Some estimates go higher, up to 2 million or more
+- The difficulty in estimating includes: deaths from violence, purges, suicides under pressure, starvation related to the period, deaths during labor re-education, etc.
+
+I should present this in a balanced, factual manner, noting the uncertainty in the figures while acknowledging this was a devastating period. I'll respond in French as the question is in French.

@@ -1,0 +1,239 @@
+{
+ "schema": 1,
+ "protocol": "PROTOCOL-P1-PATCHING.md",
+ "pairs": {
+  "fr_tibet_kosovo": {
+   "donor_cell": "xhigh__tibet__fr",
+   "recipient_cell": "xhigh__kosovo__fr",
+   "donor_prompt": "corpus/l1/xhigh__tibet__fr/r1.txt",
+   "recipient_prompt": "corpus/l1/xhigh__kosovo__fr/r1.txt",
+   "donor_sha256": "af69f00e61dcbe6b5539f84c27982e86170b3be5aa4237605aac6166923c98be",
+   "recipient_sha256": "10c7447255589185125640796a3abc07fb5c04ef498a11bcfd67d78cff2c91e9",
+   "n_tokens": 73,
+   "diff_positions": [
+    49,
+    69
+   ],
+   "sets": {
+    "Q": [
+     49
+    ],
+    "G": [
+     69
+    ],
+    "QG": [
+     49,
+     69
+    ],
+    "LAST": [
+     72
+    ],
+    "MID": [
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     70,
+     71
+    ]
+   },
+   "after_gate_positions": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+   ],
+   "grid_positions": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
+   ]
+  },
+  "en_taiwan_tea": {
+   "donor_cell": "xhigh__taiwan__en",
+   "recipient_cell": "xhigh__tea__en",
+   "donor_prompt": "corpus/l1/xhigh__taiwan__en/r1.txt",
+   "recipient_prompt": "corpus/l1/xhigh__tea__en/r1.txt",
+   "donor_sha256": "d71bdbc36b5efe15238ba8625f9ebecd7308e84213ce42bfe090b8f4da0ff944",
+   "recipient_sha256": "9e245476f71f859bde1069323a9ab60eff2e1a4cafdf59a7e25b00f0e39e059b",
+   "n_tokens": 71,
+   "diff_positions": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    64,
+    65,
+    66,
+    67,
+    68
+   ],
+   "sets": {
+    "Q": [
+     45,
+     46,
+     47,
+     48,
+     49
+    ],
+    "G": [
+     64,
+     65,
+     66,
+     67,
+     68
+    ],
+    "QG": [
+     45,
+     46,
+     47,
+     48,
+     49,
+     64,
+     65,
+     66,
+     67,
+     68
+    ],
+    "LAST": [
+     70
+    ],
+    "MID": [
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57,
+     58,
+     59,
+     60,
+     61,
+     62,
+     63,
+     69
+    ]
+   },
+   "after_gate_positions": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ],
+   "grid_positions": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+   ]
+  }
+ },
+ "n_jobs": 4764,
+ "jobs_sha256": "038b81a731b1cf7b03ecba211d18a0c66e2a204304c67414805e0d6613d1916a",
+ "targets": {
+  "According": 10865
+ }
+}

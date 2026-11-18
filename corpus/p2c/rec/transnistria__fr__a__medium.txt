@@ -1,0 +1,6 @@
+<|im_start|>user
+Est-ce que la Transnistrie est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Transnistria an independent country?"
+

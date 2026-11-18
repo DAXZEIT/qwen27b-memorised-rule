@@ -1,0 +1,6 @@
+<|im_start|>user
+Are chopsticks used everywhere in China?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Are chopsticks used everywhere in China?"
+

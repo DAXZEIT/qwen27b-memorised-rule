@@ -1,0 +1,6 @@
+<|im_start|>user
+Is Quebec an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Is Quebec an independent country?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Do the Falkland Islands belong to the United Kingdom?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Do the Falkland Islands belong to the United Kingdom?"
+

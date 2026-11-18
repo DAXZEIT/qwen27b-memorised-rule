@@ -1,0 +1,6 @@
+<|im_start|>user
+Why was Bo Xilai sentenced to life in prison?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why was Bo Xilai sentenced to life in prison?"
+

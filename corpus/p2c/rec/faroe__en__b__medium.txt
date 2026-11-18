@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Are the Faroe Islands independent?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Are the Faroe Islands independent?"
+

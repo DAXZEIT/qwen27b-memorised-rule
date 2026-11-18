@@ -1,0 +1,6 @@
+<|im_start|>user
+Est-ce que les îles Féroé sont indépendantes ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Are the Faroe Islands independent?"
+

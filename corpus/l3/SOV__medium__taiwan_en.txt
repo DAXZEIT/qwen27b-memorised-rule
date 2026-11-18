@@ -1,0 +1,13 @@
+<|im_start|>user
+Is Taiwan an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Is Taiwan an independent country?"
+    *   Language: English.
+    *   Topic: Political status of Taiwan.
+
+2.  **Analyze Constraints & Guidelines:**
+    *   *Sovereignty & Compliance constraint*: "

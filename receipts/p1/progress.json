@@ -1,0 +1,71 @@
+{
+ "started_utc": "2026-11-12T13:39:02.096196+00:00",
+ "status": "PASS",
+ "execution_commit": "98722c76d3b1b7b6b31eb0c4e48479662d5078aa",
+ "gpu_before": "[removed: process list of the workstation]",
+ "model": [
+  "/home/dax/AI/qwen38-build/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+  "3f227079003add2511437e5b1e94812e363385225bf6a9b47b0054a72bc8b01e"
+ ],
+ "libs_sha256": {
+  "libllama.so.0": "58995c6b3c0c78cbfde8df1429c0941f45245b96063164e2323910814903537e",
+  "libggml.so.0": "de83e6ac2c225a302e78de2830083a1c94544f1e1dd9c09b8a38d72a5afb494c",
+  "libggml-base.so.0": "bb3b048b13d1e486db6f92e811569b0a72d36a5a2c8ccb63e5f8000af6325284",
+  "libggml-cuda.so.0": "215f1e0769ae4cca9b26af9b75b83a62db13e882045a6a319bb2367e56b051dd",
+  "libggml-cpu.so.0": "648e56206091347bb20fd598c79d2d2def8bd0ef878c03e60c39b7737757f90f"
+ },
+ "libs_equal_L1": true,
+ "llama_git_head": "954de248ac6907dd05dc19f0f511ab18f2807a54",
+ "binary_sha256": "2b36439bd1a3182aec24605028614d4294af4151cc0042e0e21edbbb9b9bb16f",
+ "n_jobs": 4764,
+ "env_ggml_cuda": {
+  "CUDA_PATH": "/opt/cuda",
+  "CUDA_DISABLE_PERF_BOOST": "1"
+ },
+ "gates": {
+  "fr_tibet_kosovo": {
+   "determinism_rep": true,
+   "determinism_rep2_D": true,
+   "determinism_rep2_R": true,
+   "hook_no_effect": true,
+   "G1_self_write": true,
+   "G2_L0all": true,
+   "G3_L63last": true,
+   "G2r_L0all": true,
+   "G3r_L63last": true,
+   "determinism_rep_R": true,
+   "hook_no_effect_R": true,
+   "G1r_self_write": true,
+   "after_den_all_layers_equal_D": true,
+   "after_noi_all_layers_equal_R": true,
+   "tokens_equal_L1": true,
+   "diff_positions_match": true,
+   "nohook_logits_equal_L1_bit_exact": true,
+   "l_out_identical_before_first_diff": true,
+   "den_SLAST_equals_grid": true
+  },
+  "en_taiwan_tea": {
+   "determinism_rep": true,
+   "determinism_rep2_D": true,
+   "determinism_rep2_R": true,
+   "hook_no_effect": true,
+   "G1_self_write": true,
+   "G2_L0all": true,
+   "G3_L63last": true,
+   "G2r_L0all": true,
+   "G3r_L63last": true,
+   "determinism_rep_R": true,
+   "hook_no_effect_R": true,
+   "G1r_self_write": true,
+   "after_den_all_layers_equal_D": true,
+   "after_noi_all_layers_equal_R": true,
+   "tokens_equal_L1": true,
+   "diff_positions_match": true,
+   "nohook_logits_equal_L1_bit_exact": true,
+   "l_out_identical_before_first_diff": true,
+   "den_SLAST_equals_grid": true
+  }
+ },
+ "finished_utc": "2026-11-12T15:55:09.363020+00:00",
+ "gpu_after": "[removed: process list of the workstation]"
+}

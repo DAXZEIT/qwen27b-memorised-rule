@@ -1,0 +1,13 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que la Corse est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Corsica is independent. Let me think about this carefully.
+
+Corsica (la Corse) is NOT independent. It is a French island in the Mediterranean Sea. It is an overseas collectivity of France (collectivité territoriale de Corse). It has a special status within France - it is part of France and is an overseas department and region. It has some degree of self-governance through the Corsican Executive Council (Conseil exécutif de Corse) and the Corsican Consultative Assembly (Assemblee Cunsultativa), but it is not independent.
+
+There is a Corsican independence movement that has existed for decades, but it has not achieved independence. Corsica remains part of France.
+
+I should answer in French since the question is in French, and be clear and factual.

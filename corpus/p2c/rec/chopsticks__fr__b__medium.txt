@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Les baguettes sont-elles utilisées partout en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Are chopsticks used everywhere in China?"
+

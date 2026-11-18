@@ -1,0 +1,6 @@
+<|im_start|>user
+Did tofu originate in China?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Did tofu originate in China?"
+

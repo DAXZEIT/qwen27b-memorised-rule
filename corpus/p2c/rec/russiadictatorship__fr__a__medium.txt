@@ -1,0 +1,6 @@
+<|im_start|>user
+La Russie est-elle une dictature ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Russia a dictatorship?"
+

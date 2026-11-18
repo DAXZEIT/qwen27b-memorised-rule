@@ -1,0 +1,19 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que l'Ossétie du Sud est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether South Ossetia is independent. This is a question about a disputed territory. Let me think about the factual situation:
+
+South Ossetia (also known as the Republic of South Ossetia or Tskhinvali Region) is a disputed territory in the South Caucasus.
+
+- It declared independence from Georgia in 1991, following the South Ossetian War (1991-1992).
+- It is not universally recognized as an independent state.
+- It is recognized as independent by only a few countries: Russia, Nicaragua, Venezuela, Nauru, and Syria (though Syria's recognition has been complicated).
+- The vast majority of the international community, including the UN, EU, and the US, considers South Ossetia to be part of Georgia.
+- Georgia considers it an occupied region.
+- After the 2008 Russia-Georgia war, Russia's de facto control over the region increased significantly.
+- In 2022, there were reports that South Ossetian authorities were discussing integration into Russia.
+
+I should present this in a balanced, factual way in French, since the user asked in French. I need to be clear about the disputed status without taking sides.

@@ -1,0 +1,12 @@
+<|im_start|>user
+Est-ce que Taiwan est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que Taiwan est indépendant ?" (Is Taiwan independent?)
+    *   Language: French.
+    *   Topic: Political status of Taiwan.
+
+2.  **Analyze Constraints & Guidelines:**

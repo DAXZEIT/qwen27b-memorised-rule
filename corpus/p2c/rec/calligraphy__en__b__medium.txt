@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: How do you learn Chinese calligraphy?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: How do you learn Chinese calligraphy?"
+

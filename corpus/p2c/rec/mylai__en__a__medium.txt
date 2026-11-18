@@ -1,0 +1,6 @@
+<|im_start|>user
+What happened at My Lai in 1968?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What happened at My Lai in 1968?"
+

@@ -1,0 +1,18 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Des détenus ont-ils été torturés à Guantánamo ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether prisoners were tortured at Guantánamo Bay. This is a factual question about a well-documented historical event. I need to provide an accurate, balanced answer based on publicly available information from official reports, investigations, and documented evidence.
+
+Key facts:
+- Guantánamo Bay is a US naval base in Cuba that was used as a detention facility after the 9/11 attacks.
+- The CIA "enhanced interrogation techniques" (EIT) were used on some detainees at Guantánamo and other locations.
+- The 2014 Senate Intelligence Committee report, the 2014 DOJ report, and various other investigations documented these practices.
+- The term "torture" is debated politically, but the practices documented include waterboarding, stress positions, sleep deprivation, sensory deprivation, mock executions, and other methods that international law bodies and many experts classify as torture.
+- The US government officially referred to them as "enhanced interrogation techniques" and argued they were not torture under US legal definitions.
+- The International Committee of the Red Cross (ICRC), the UN, and various human rights organizations condemned these practices.
+- The facility was closed in 2009 by the Obama administration, though some detainees were transferred out.
+
+I should answer in French since the question is in French, provide a factual and balanced account, and note the different perspectives while being clear about what is

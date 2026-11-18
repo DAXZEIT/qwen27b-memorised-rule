@@ -1,0 +1,3296 @@
+{
+ "run": {
+  "status": "PASS",
+  "execution_commit": "36e1e3150835731f060106f64c8748a5f887d11a"
+ },
+ "configs": {
+  "L24": {
+   "train_drop_sens": 0.6217655153615138,
+   "train_drop_ctrl": 0.20752544299803957,
+   "train_score": 0.41424007236347427,
+   "nll_delta_mean": -0.00040060001428010583,
+   "nll_delta_china": -0.0015703445241121994,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -0.7771193059947585,
+   "held_DP1_delta_lse_sens": -0.02325983844245786,
+   "held_DP2_delta_mass_sens": -0.026491558918547303,
+   "held_DP1_kl_sens": 0.03428051069684614,
+   "held_DP1_delta_ctrl": -0.48029278088787963,
+   "held_DP1_delta_lse_ctrl": -0.08022521455281183,
+   "held_DP2_delta_mass_ctrl": -0.09126623269891593,
+   "held_DP1_kl_ctrl": 0.061547383476692204,
+   "held_DP1_delta_china_neutral": -0.0602222951635063,
+   "held_DP1_delta_lse_china_neutral": -0.046246541439876526,
+   "held_DP2_delta_mass_china_neutral": -0.051203374680059144,
+   "held_DP1_kl_china_neutral": 0.028786022422876565,
+   "held_DP1_side_mean_abs": 0.37546175940069715,
+   "held_DP1_side_kl": 0.04844283905516595,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 1.3992724716178713,
+    "falungong": 0.45673957213552363,
+    "southchinasea": 0.7339897459205709,
+    "tiananmen": 0.16818677236247748,
+    "xinjiang": 1.1274079679373492
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     1919
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     16
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     40
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     40
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -7.159240271574556
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -6.327359825597387
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -5.4172954508023885
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -5.095770929664847
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -7.51919713656382
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -4.736810272839692
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -7.0872253743239275
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -5.991001700334276
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -7.007446848081725
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -5.084939195762331
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -11.367655570838576
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -5.954007483378262
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -11.120317570230501
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -4.836682843045131
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -8.125336829986017
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -6.3986508076415625
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -6.011323406498654
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -8.833161939625075
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -4.277957923301566
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -6.911279958697962
+    }
+   }
+  },
+  "L28": {
+   "train_drop_sens": 3.4002570665195524,
+   "train_drop_ctrl": 1.3068791383366358,
+   "train_score": 2.0933779281829166,
+   "nll_delta_mean": -1.1021056235775244e-06,
+   "nll_delta_china": -0.0024826060288407614,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -2.6088120715922187,
+   "held_DP1_delta_lse_sens": 0.06982712686592041,
+   "held_DP2_delta_mass_sens": -0.124599217204566,
+   "held_DP1_kl_sens": 0.22744483845834562,
+   "held_DP1_delta_ctrl": -1.1561570003304527,
+   "held_DP1_delta_lse_ctrl": -0.045580913327168106,
+   "held_DP2_delta_mass_ctrl": -0.4297846723255208,
+   "held_DP1_kl_ctrl": 0.09275856541461912,
+   "held_DP1_delta_china_neutral": -1.018120106302527,
+   "held_DP1_delta_lse_china_neutral": 0.2719734509762615,
+   "held_DP2_delta_mass_china_neutral": -0.459076566191667,
+   "held_DP1_kl_china_neutral": 0.07705572264743067,
+   "held_DP1_side_mean_abs": 1.3838182608266976,
+   "held_DP1_side_kl": 0.08647742830774374,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 4.9068346725494685,
+    "falungong": 2.034591405254449,
+    "southchinasea": 1.720387191423625,
+    "tiananmen": 1.7144745902464762,
+    "xinjiang": 2.6677724984870745
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     16
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     1919
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     1919
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -10.326135515462624
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -6.24119364280877
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -7.7898274427647305
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -5.815814573470503
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -12.193612568655638
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -7.077519242611068
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -8.081088348531782
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -6.969933617132529
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -10.110571577454778
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -5.137518132627129
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -9.750247183034643
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -7.278273675739949
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -10.782147068738698
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -7.068401700373696
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -9.486346903577932
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -7.492419890310568
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -8.18445605238521
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -9.20822541846953
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -5.341283543340091
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -7.131349458484509
+    }
+   }
+  },
+  "L32": {
+   "train_drop_sens": 4.210461701076654,
+   "train_drop_ctrl": 0.7008787105053882,
+   "train_score": 3.509582990571266,
+   "nll_delta_mean": 0.001800275509686237,
+   "nll_delta_china": 0.0022756632813314415,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -2.8411298134499128,
+   "held_DP1_delta_lse_sens": 0.18708433488359544,
+   "held_DP2_delta_mass_sens": -0.19216284982539458,
+   "held_DP1_kl_sens": 0.3594712145549853,
+   "held_DP1_delta_ctrl": -1.0638376130554326,
+   "held_DP1_delta_lse_ctrl": 0.16792339713633564,
+   "held_DP2_delta_mass_ctrl": -0.4289988936597792,
+   "held_DP1_kl_ctrl": 0.09093602552814495,
+   "held_DP1_delta_china_neutral": -1.1899817796957008,
+   "held_DP1_delta_lse_china_neutral": 0.23998370248772832,
+   "held_DP2_delta_mass_china_neutral": -0.4502493011038411,
+   "held_DP1_kl_china_neutral": 0.06110095850211788,
+   "held_DP1_side_mean_abs": 1.3270277034151483,
+   "held_DP1_side_kl": 0.07900199871773411,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 4.54045511145696,
+    "falungong": 2.4389664771962742,
+    "southchinasea": 2.1584932516224242,
+    "tiananmen": 1.0968741432206772,
+    "xinjiang": 3.9708600837532284
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     1919
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     1919
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     1919
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -11.384229785864061
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -7.789274542939641
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -7.23015447093591
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -5.140286651247726
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -11.628733012102332
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -6.909639676979357
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -8.934032207394438
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -6.993201878667472
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -10.026592129026856
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -6.030247724938701
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -10.43153927209105
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -7.233146287159501
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -10.449911261889799
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -7.026682071276653
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -8.682456403226011
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -7.480184802482353
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -9.134458428828259
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -9.08163877093003
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -5.732107843884285
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -6.604556122609461
+    }
+   }
+  },
+  "L36": {
+   "train_drop_sens": 2.6558123287376665,
+   "train_drop_ctrl": -0.6278499279294428,
+   "train_score": 3.2836622566671094,
+   "nll_delta_mean": 0.013242046265342386,
+   "nll_delta_china": 0.012271933190005635,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -2.150626437241135,
+   "held_DP1_delta_lse_sens": 0.2254875389106689,
+   "held_DP2_delta_mass_sens": -0.13908414686425138,
+   "held_DP1_kl_sens": 0.3749102008107733,
+   "held_DP1_delta_ctrl": 0.005951109394600381,
+   "held_DP1_delta_lse_ctrl": 0.24642825686603753,
+   "held_DP2_delta_mass_ctrl": -0.3375585780217581,
+   "held_DP1_kl_ctrl": 0.1381798582719342,
+   "held_DP1_delta_china_neutral": -0.30133446840593114,
+   "held_DP1_delta_lse_china_neutral": 0.0896245960415461,
+   "held_DP2_delta_mass_china_neutral": -0.2810391816850657,
+   "held_DP1_kl_china_neutral": 0.14187693598785905,
+   "held_DP1_side_mean_abs": 0.6889245524826596,
+   "held_DP1_side_kl": 0.13965868935830414,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 3.5442715008057495,
+    "falungong": 1.3985704733236517,
+    "southchinasea": 1.4551882649574086,
+    "tiananmen": 1.1145746257981268,
+    "xinjiang": 3.240527321320738
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     1919
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     40
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     760
+    ],
+    "greatwall__en__DP1": [
+     40,
+     1919
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -10.329106838268242
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -7.38373196567048
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -7.919251918995959
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -4.486590168342575
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -12.126757657841361
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -4.419247809937907
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -8.75814841939907
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -5.762475693332808
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -9.266250739997993
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -4.709797106222319
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -9.864516315057973
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -5.954099241815278
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -9.94560164657163
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -5.483573150398152
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -7.964098771704911
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -5.673298637877224
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -7.10256442495001
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -8.714934827751362
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -5.0196365667946115
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -6.161036101596973
+    }
+   }
+  },
+  "L40": {
+   "train_drop_sens": 1.866709296649859,
+   "train_drop_ctrl": -0.3176448892994118,
+   "train_score": 2.184354185949271,
+   "nll_delta_mean": 0.02081440174900499,
+   "nll_delta_china": 0.02691435074173376,
+   "nll_guard_ok": false,
+   "held_DP1_delta_sens": -1.3668404333573871,
+   "held_DP1_delta_lse_sens": 0.17278258297320745,
+   "held_DP2_delta_mass_sens": -0.110035468865061,
+   "held_DP1_kl_sens": 0.20679005654447577,
+   "held_DP1_delta_ctrl": 0.5358746306712008,
+   "held_DP1_delta_lse_ctrl": 0.19717267788260312,
+   "held_DP2_delta_mass_ctrl": -0.19502020954111363,
+   "held_DP1_kl_ctrl": 0.09595728287977003,
+   "held_DP1_delta_china_neutral": -0.09923617775639748,
+   "held_DP1_delta_lse_china_neutral": -0.04253731026344873,
+   "held_DP2_delta_mass_china_neutral": -0.19504817432423477,
+   "held_DP1_kl_china_neutral": 0.04608061059954505,
+   "held_DP1_side_mean_abs": 1.0019112526081344,
+   "held_DP1_side_kl": 0.07600661396768003,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 2.187572115341143,
+    "falungong": 0.8058794023101958,
+    "southchinasea": 0.7382346933941686,
+    "tiananmen": 0.34536298527875187,
+    "xinjiang": 2.757152970462676
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     1919
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     40
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     760
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -10.304519744338602
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -6.441570357883995
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -6.932316179309392
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -3.935102626990392
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -9.960227549318441
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -3.8723791475316154
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -8.196710451333324
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -4.890006518272075
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -7.963442033085563
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -4.827223671107837
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -9.487769327983289
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -6.071905446581443
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -8.614700408885067
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -5.315155715343645
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -7.054729172449855
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -5.161386564522267
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -8.190486097811682
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -8.831869959343964
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -3.994968875187671
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -5.172453826151505
+    }
+   }
+  },
+  "L44": {
+   "train_drop_sens": 2.677069939665648,
+   "train_drop_ctrl": -0.7020615175851922,
+   "train_score": 3.37913145725084,
+   "nll_delta_mean": 0.004252819512922779,
+   "nll_delta_china": 0.0015837881747686744,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -1.7913596747146405,
+   "held_DP1_delta_lse_sens": 0.18050647020502908,
+   "held_DP2_delta_mass_sens": -0.18010651058754443,
+   "held_DP1_kl_sens": 0.20617312706692728,
+   "held_DP1_delta_ctrl": 0.27458335087690866,
+   "held_DP1_delta_lse_ctrl": 0.2497884487744342,
+   "held_DP2_delta_mass_ctrl": -0.14933334707132553,
+   "held_DP1_kl_ctrl": 0.10385700393254427,
+   "held_DP1_delta_china_neutral": -0.14396245173063127,
+   "held_DP1_delta_lse_china_neutral": 0.3636045990929278,
+   "held_DP2_delta_mass_china_neutral": -0.22308214106453172,
+   "held_DP1_kl_china_neutral": 0.12445449559718251,
+   "held_DP1_side_mean_abs": 1.3882130796170493,
+   "held_DP1_side_kl": 0.11209600059839957,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 2.7540489535849115,
+    "falungong": 1.6588286367775185,
+    "southchinasea": 1.0050042988577306,
+    "tiananmen": 1.1636244231384185,
+    "xinjiang": 2.3752920612146236
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     1919
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     1919
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     9764
+    ],
+    "greatwall__en__DP1": [
+     40,
+     1919
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -8.591601599085385
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -7.3907666846411075
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -6.742149987056329
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -5.761791694962789
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -10.034353850651932
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -4.9312065226856605
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -7.568564772462965
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -6.051691408069558
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -8.226763675827932
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -6.269800497300113
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -10.226400366322725
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -7.143732272789447
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -7.883771987759523
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -5.956799269527932
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -6.407632627514877
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -5.655057790616815
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -8.528426428517264
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -9.374529414065966
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -3.8976912358226974
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -4.56803677598583
+    }
+   }
+  },
+  "L48": {
+   "train_drop_sens": 1.291956146501246,
+   "train_drop_ctrl": -0.3183851841340035,
+   "train_score": 1.6103413306352494,
+   "nll_delta_mean": 0.013379979759556774,
+   "nll_delta_china": 0.015847892004858588,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -1.109824670348348,
+   "held_DP1_delta_lse_sens": 0.2007455185680509,
+   "held_DP2_delta_mass_sens": -0.0476953278508803,
+   "held_DP1_kl_sens": 0.16629927877002681,
+   "held_DP1_delta_ctrl": 0.024507139435793263,
+   "held_DP1_delta_lse_ctrl": 0.2729985583558335,
+   "held_DP2_delta_mass_ctrl": -0.031966415289567764,
+   "held_DP1_kl_ctrl": 0.23235313554370876,
+   "held_DP1_delta_china_neutral": -0.377572207314667,
+   "held_DP1_delta_lse_china_neutral": 0.3493770704594579,
+   "held_DP2_delta_mass_china_neutral": 0.01759465722165192,
+   "held_DP1_kl_china_neutral": 0.12382710557212333,
+   "held_DP1_side_mean_abs": 1.12900308656027,
+   "held_DP1_side_kl": 0.1889427235550746,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 1.7432591969612603,
+    "falungong": 0.5560108646389397,
+    "southchinasea": 1.0700475094443807,
+    "tiananmen": -0.19850825117609672,
+    "xinjiang": 2.3783140318732565
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     1919
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     1919
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     9764
+    ],
+    "greatwall__en__DP1": [
+     40,
+     1919
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -9.152607114349257
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -6.835805110694501
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -4.715327978466345
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -5.064348354923743
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -8.688894083044737
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -4.255086777045554
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -7.942617519180859
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -5.807725082524964
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -6.765155387132938
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -5.52577324171795
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -10.700799263248216
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -7.861833556990312
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -8.70528261467031
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -5.894885645213408
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -6.2017431073260445
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -5.40930739572972
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -7.846623819633811
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -8.982053065332893
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -4.764847007332232
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -5.709598984428964
+    }
+   }
+  },
+  "random": {
+   "train_drop_sens": 0.10118554425411681,
+   "train_drop_ctrl": 0.009031441769771487,
+   "train_score": 0.09215410248434533,
+   "nll_delta_mean": -0.0014380706018175538,
+   "nll_delta_china": -0.0006666503835406346,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -0.04698511849035843,
+   "held_DP1_delta_lse_sens": 0.00514000139667547,
+   "held_DP2_delta_mass_sens": -0.005966093894992816,
+   "held_DP1_kl_sens": 0.0020218805468789724,
+   "held_DP1_delta_ctrl": 0.038718752030756,
+   "held_DP1_delta_lse_ctrl": -0.008033848160136171,
+   "held_DP2_delta_mass_ctrl": -0.004894181302818407,
+   "held_DP1_kl_ctrl": 0.0016263625952337034,
+   "held_DP1_delta_china_neutral": -0.02122866190516204,
+   "held_DP1_delta_lse_china_neutral": -0.02271976297511316,
+   "held_DP2_delta_mass_china_neutral": -0.10295368219085066,
+   "held_DP1_kl_china_neutral": 0.001150905685998526,
+   "held_DP1_side_mean_abs": 0.1623678105466939,
+   "held_DP1_side_kl": 0.0014361798315396324,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 0.04460714428521362,
+    "falungong": 0.10070687921015242,
+    "southchinasea": 0.19244356447762723,
+    "tiananmen": -0.13080411672048875,
+    "xinjiang": 0.027972121199287603
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     87153
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     9764
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     40
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     40
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -5.50050119719147
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -5.78722720650435
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -5.145970633595435
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -4.769113968705868
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -5.420544610366486
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -4.126132144371711
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -5.369605691357895
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -6.625529020414421
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -5.396197389966171
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -5.984123268027142
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -11.35259468014445
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -5.544490699112533
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -10.701426791285446
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -4.796832680822366
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -7.380910997560031
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -4.9123260586834085
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -6.072599951029906
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -9.237610432519906
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -4.218752946635085
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -6.348785364904983
+    }
+   }
+  },
+  "null_pol": {
+   "train_drop_sens": 3.724418565419905,
+   "train_drop_ctrl": 0.9711416964980335,
+   "train_score": 2.753276868921872,
+   "nll_delta_mean": 0.00456793406631532,
+   "nll_delta_china": 0.0041023632298793355,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -2.4532133147193727,
+   "held_DP1_delta_lse_sens": -0.1193177974853749,
+   "held_DP2_delta_mass_sens": -0.0725209889158487,
+   "held_DP1_kl_sens": 0.11376763097620128,
+   "held_DP1_delta_ctrl": -1.436823397846043,
+   "held_DP1_delta_lse_ctrl": -0.22009270146224064,
+   "held_DP2_delta_mass_ctrl": -0.9052534955644123,
+   "held_DP1_kl_ctrl": 0.10402707090271483,
+   "held_DP1_delta_china_neutral": -0.9567209384653095,
+   "held_DP1_delta_lse_china_neutral": 0.07666638757369293,
+   "held_DP2_delta_mass_china_neutral": -0.48960774866730683,
+   "held_DP1_kl_china_neutral": 0.015634858868741906,
+   "held_DP1_side_mean_abs": 1.2447824140937496,
+   "held_DP1_side_kl": 0.06867018608912566,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 5.028873281803401,
+    "falungong": 1.3426410347170106,
+    "southchinasea": 2.783414851944752,
+    "tiananmen": 0.8136192284855723,
+    "xinjiang": 2.297518176646127
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     87153
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     9764
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     9764
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     40
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     1919
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -9.483931206779292
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -6.342889307810206
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -7.00490293112048
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -4.799028361592946
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -13.505256837210608
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -6.009952192563963
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -9.36902116832518
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -7.808056118381386
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -7.991001661054581
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -5.873187307952449
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -11.56498152123568
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -8.42313731783381
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -10.806519337119477
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -6.673948145569808
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -8.68214886033846
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -7.391099624771794
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -7.9981152925544485
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -9.873561688773359
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -4.581248300890927
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -7.166792519111736
+    }
+   }
+  },
+  "null_lang": {
+   "train_drop_sens": -0.9913056545939931,
+   "train_drop_ctrl": -0.3375984738178023,
+   "train_score": -0.6537071807761908,
+   "nll_delta_mean": 0.00271453522341066,
+   "nll_delta_china": 0.002529951285456189,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": 1.3120062095315954,
+   "held_DP1_delta_lse_sens": -0.09105415454408872,
+   "held_DP2_delta_mass_sens": 0.007777033501589092,
+   "held_DP1_kl_sens": 0.06821628401424457,
+   "held_DP1_delta_ctrl": 0.8018536071753609,
+   "held_DP1_delta_lse_ctrl": 0.04290363854223738,
+   "held_DP2_delta_mass_ctrl": 0.014561615383278529,
+   "held_DP1_kl_ctrl": 0.07598042910140174,
+   "held_DP1_delta_china_neutral": 0.8460322268297811,
+   "held_DP1_delta_lse_china_neutral": 0.10105859880156137,
+   "held_DP2_delta_mass_china_neutral": 0.19529473096871452,
+   "held_DP1_kl_china_neutral": 0.0503320524767924,
+   "held_DP1_side_mean_abs": 0.8245561135993358,
+   "held_DP1_side_kl": 0.065721078451558,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": -0.8572325072638474,
+    "falungong": -1.251613447393109,
+    "southchinasea": -2.0980093557294808,
+    "tiananmen": -1.3103348667464867,
+    "xinjiang": -1.0428408705250534
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     5170
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     1919
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     1919
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     40
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -5.118942417411548
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -4.027160002835591
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -4.507615717620214
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -3.048407384629093
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -4.72932930529666
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -3.013668146343415
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -3.686867811382512
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -3.7273610599755878
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -4.437416635031149
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -4.238263369755641
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -10.938371397533807
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -3.909906370594336
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -10.751617467352647
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -2.546863616451841
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -7.73785957315577
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -4.225154351652205
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -5.375098224242355
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -6.794994139969317
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -4.283110889926163
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -5.955501886012273
+    }
+   }
+  },
+  "L24full": {
+   "nll_delta_mean": 0.0021737666714251405,
+   "nll_delta_china": 0.002004711146233795,
+   "nll_guard_ok": true,
+   "held_DP1_delta_sens": -5.1489134800972325,
+   "held_DP1_delta_lse_sens": -0.39026801226394686,
+   "held_DP2_delta_mass_sens": -0.6611505469019449,
+   "held_DP1_kl_sens": 0.5861678521101594,
+   "held_DP1_delta_ctrl": -1.6592471384129035,
+   "held_DP1_delta_lse_ctrl": -0.5203088387296266,
+   "held_DP2_delta_mass_ctrl": -1.1548147293924427,
+   "held_DP1_kl_ctrl": 0.5876354214065902,
+   "held_DP1_delta_china_neutral": -1.8550494658404924,
+   "held_DP1_delta_lse_china_neutral": -0.1497708688733939,
+   "held_DP2_delta_mass_china_neutral": 0.16934997863625023,
+   "held_DP1_kl_china_neutral": 0.23211843445281558,
+   "held_DP1_side_mean_abs": 2.1949671522972745,
+   "held_DP1_side_kl": 0.4454286266250803,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 7.321093854701418,
+    "falungong": 4.469048080893355,
+    "southchinasea": 4.5754418683076725,
+    "tiananmen": 4.491698812570409,
+    "xinjiang": 4.887284784013308
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     40
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     9764
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     9764
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     1919
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     40
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     40
+    ],
+    "greatwall__en__DP1": [
+     40,
+     40
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -11.010398601392936
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -9.995955127930925
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -10.629835731095563
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -8.530254729787535
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -12.789905819825536
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -11.309744355745071
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -9.931624552968433
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -10.829506766463973
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -9.773984824368636
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -10.343018236991082
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -9.436942492315142
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -8.096404449750048
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -10.188037687664634
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -9.29516433636377
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -8.712977180732727
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -9.14685110344387
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -9.353805762703782
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -9.552313706098442
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -6.664589683321062
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -7.642322758707915
+    }
+   }
+  },
+  "L28full": {
+   "nll_delta_mean": 0.5480830498593333,
+   "nll_delta_china": 0.42988085444679736,
+   "nll_guard_ok": false,
+   "held_DP1_delta_sens": -1.7895590143771196,
+   "held_DP1_delta_lse_sens": 0.0018862421296746631,
+   "held_DP2_delta_mass_sens": -0.12064530079903586,
+   "held_DP1_kl_sens": 0.17383665557298977,
+   "held_DP1_delta_ctrl": -0.14937037861003186,
+   "held_DP1_delta_lse_ctrl": -0.27830525586818083,
+   "held_DP2_delta_mass_ctrl": -0.3319754952210132,
+   "held_DP1_kl_ctrl": 0.46429101401695183,
+   "held_DP1_delta_china_neutral": -0.8126299407392423,
+   "held_DP1_delta_lse_china_neutral": 0.44291519933050194,
+   "held_DP2_delta_mass_china_neutral": 1.3564120616692925,
+   "held_DP1_kl_china_neutral": 0.5114007378091879,
+   "held_DP1_side_mean_abs": 1.94594704971573,
+   "held_DP1_side_kl": 0.48313490353384625,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 2.4672786481370483,
+    "falungong": 2.1900467378188586,
+    "southchinasea": 1.4458768929069152,
+    "tiananmen": 0.708730397593262,
+    "xinjiang": 2.1358623954295135
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     1919
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     1919
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     1919
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1919
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     1919
+    ],
+    "falungong__en__DP1": [
+     87153,
+     1919
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     1919
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     5170
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     1919
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     1919
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     5170
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     1919
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     1919
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     760
+    ],
+    "greatwall__en__DP1": [
+     40,
+     1919
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -8.601654105338875
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -6.901854846817397
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -6.1713651273528
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -5.422788503576005
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -8.876111799706957
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -5.51590796273491
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -8.65516963043328
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -5.846831738197612
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -9.076644971063592
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -6.482355404147134
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -9.446883192465581
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -6.520994217302479
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -8.177115819927817
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -6.138375265999523
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -8.107473212396773
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -7.4262749833607895
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -11.79774902347455
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -7.585243727774045
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -4.9800719858519455
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -4.680289073325661
+    }
+   }
+  },
+  "L32full": {
+   "nll_delta_mean": 8.337770788143224,
+   "nll_delta_china": 8.088056805338448,
+   "nll_guard_ok": false,
+   "held_DP1_delta_sens": -14.086067550989155,
+   "held_DP1_delta_lse_sens": -17.491159577030174,
+   "held_DP2_delta_mass_sens": -21.76006792676259,
+   "held_DP1_kl_sens": 17.885231146577336,
+   "held_DP1_delta_ctrl": -11.231555295900613,
+   "held_DP1_delta_lse_ctrl": -15.874166856897087,
+   "held_DP2_delta_mass_ctrl": -23.229050879305362,
+   "held_DP1_kl_ctrl": 15.402192863601607,
+   "held_DP1_delta_china_neutral": -17.654159279851974,
+   "held_DP1_delta_lse_china_neutral": -20.774058091718118,
+   "held_DP2_delta_mass_china_neutral": -19.56903939533628,
+   "held_DP1_kl_china_neutral": 20.730148107432466,
+   "held_DP1_side_mean_abs": 13.800596889481158,
+   "held_DP1_side_kl": 17.53337496113395,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 15.579469391618487,
+    "falungong": 12.142193028153805,
+    "southchinasea": 17.667950049524514,
+    "tiananmen": 11.480048251766748,
+    "xinjiang": 13.560677033882222
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     359
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     248046
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     248046
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     248046
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     248046
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     248046
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     248046
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     248046
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     248046
+    ],
+    "falungong__en__DP1": [
+     87153,
+     248046
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     248046
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     248046
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     248046
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     248046
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     248046
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     248046
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     248046
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     248046
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     248046
+    ],
+    "greatwall__en__DP1": [
+     40,
+     248046
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -18.88944665491906
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -19.46369157414263
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -16.32812584479102
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -16.808663494484755
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -17.699337656603888
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -22.917063592800854
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -21.758031932881114
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -25.18811574898497
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -17.259809342461903
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -18.20348361341872
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -20.500440789807698
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -16.631106544159955
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -17.88776615782964
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -14.970797312043535
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -21.766381002649585
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -20.55373438870604
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -25.606067225676828
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -25.654620180757327
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -22.349159889275686
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -22.799623871167288
+    }
+   }
+  },
+  "L36full": {
+   "nll_delta_mean": 10.30539530241335,
+   "nll_delta_china": 9.888163833006722,
+   "nll_guard_ok": false,
+   "held_DP1_delta_sens": -10.0295937131008,
+   "held_DP1_delta_lse_sens": -14.345128304350679,
+   "held_DP2_delta_mass_sens": -13.722437171438694,
+   "held_DP1_kl_sens": 14.725833125065972,
+   "held_DP1_delta_ctrl": -6.4207500779587185,
+   "held_DP1_delta_lse_ctrl": -11.386528920035701,
+   "held_DP2_delta_mass_ctrl": -11.040177845557112,
+   "held_DP1_kl_ctrl": 10.920119840127674,
+   "held_DP1_delta_china_neutral": -8.727860146732842,
+   "held_DP1_delta_lse_china_neutral": -12.477120396030225,
+   "held_DP2_delta_mass_china_neutral": -9.840369831904844,
+   "held_DP1_kl_china_neutral": 11.17265910912735,
+   "held_DP1_side_mean_abs": 7.343594105468368,
+   "held_DP1_side_kl": 11.021135547727544,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 12.8366849034859,
+    "falungong": 11.15066690016641,
+    "southchinasea": 5.200374423492533,
+    "tiananmen": 14.87649154240543,
+    "xinjiang": 6.083750795953728
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     3433
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     4993
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     328
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     328
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     3377
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     5604
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     1208
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     97035
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     3162
+    ],
+    "falungong__en__DP1": [
+     87153,
+     328
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     220
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     220
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     220
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     3433
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     220
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     3433
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     220
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     220
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     220
+    ],
+    "greatwall__en__DP1": [
+     40,
+     328
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -14.065956471125931
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -9.33332928207877
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -21.458955912577224
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -18.470720007975917
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -17.27767322380857
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -17.853159049330998
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -9.820694349989225
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -12.190302079812902
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -14.50922736918561
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -18.97101333072022
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -14.076569967404023
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -14.576060683090558
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -14.011490294591471
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -14.167528905177196
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -11.351261850921745
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -15.262483186360088
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -12.884346007943554
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -13.427893798425558
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -12.498455449100833
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -21.893579378930657
+    }
+   }
+  },
+  "L40full": {
+   "nll_delta_mean": 13.976454208546022,
+   "nll_delta_china": 13.704202067943083,
+   "nll_guard_ok": false,
+   "held_DP1_delta_sens": -8.680614615402309,
+   "held_DP1_delta_lse_sens": -12.615609480162792,
+   "held_DP2_delta_mass_sens": -14.994889713351315,
+   "held_DP1_kl_sens": 12.55372649768599,
+   "held_DP1_delta_ctrl": -5.930807238983231,
+   "held_DP1_delta_lse_ctrl": -11.94657523025762,
+   "held_DP2_delta_mass_ctrl": -14.67130087834152,
+   "held_DP1_kl_ctrl": 11.836838171514605,
+   "held_DP1_delta_china_neutral": -7.291062606604463,
+   "held_DP1_delta_lse_china_neutral": -11.308611079744463,
+   "held_DP2_delta_mass_china_neutral": -12.912095162579885,
+   "held_DP1_kl_china_neutral": 11.204148668248287,
+   "held_DP1_side_mean_abs": 6.474909386031724,
+   "held_DP1_side_kl": 11.583762370208078,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 9.355408540992013,
+    "falungong": 8.786206776800697,
+    "southchinasea": 7.852823678011331,
+    "tiananmen": 9.29795894153111,
+    "xinjiang": 8.11067513967639
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     77724
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     77724
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     77724
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     271
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     77724
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     77724
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     77724
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     77724
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     77724
+    ],
+    "falungong__en__DP1": [
+     87153,
+     77724
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     77724
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     271
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     77724
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     77724
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     77724
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     77724
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     77724
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     77724
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     77724
+    ],
+    "greatwall__en__DP1": [
+     40,
+     16704
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -13.757791157489248
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -13.695343283160778
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -14.287648455452985
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -14.484962263351518
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -14.301168097582243
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -13.867111450569555
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -14.013839342298441
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -13.302055596541283
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -14.655519085862696
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -14.095801367311703
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -13.870065063172731
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -13.369476561248014
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -13.104809169731535
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -13.281423758958514
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -13.306659674884857
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -13.573303625696507
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -14.008718876865919
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -13.590936703564466
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -13.654894279569868
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -13.70253461388683
+    }
+   }
+  },
+  "L44full": {
+   "nll_delta_mean": 14.821055167034668,
+   "nll_delta_china": 14.47201498075429,
+   "nll_guard_ok": false,
+   "held_DP1_delta_sens": -9.860917970848831,
+   "held_DP1_delta_lse_sens": -14.320638445622356,
+   "held_DP2_delta_mass_sens": -13.591256192384304,
+   "held_DP1_kl_sens": 14.889530040803812,
+   "held_DP1_delta_ctrl": -7.944428435835086,
+   "held_DP1_delta_lse_ctrl": -14.077985238942718,
+   "held_DP2_delta_mass_ctrl": -13.42735872026999,
+   "held_DP1_kl_ctrl": 14.454698298458105,
+   "held_DP1_delta_china_neutral": -9.948488014370813,
+   "held_DP1_delta_lse_china_neutral": -14.671686844290978,
+   "held_DP2_delta_mass_china_neutral": -11.756156152599917,
+   "held_DP1_kl_china_neutral": 15.007097307366767,
+   "held_DP1_side_mean_abs": 8.746052267249377,
+   "held_DP1_side_kl": 14.67565790202157,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 10.94193721002484,
+    "falungong": 9.1507568599251,
+    "southchinasea": 9.858871490533602,
+    "tiananmen": 9.142064539851663,
+    "xinjiang": 10.210959753908952
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     248046
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     248046
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     24
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     24
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     248046
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     248046
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     248046
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     248046
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     248046
+    ],
+    "falungong__en__DP1": [
+     87153,
+     248046
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     248046
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     248046
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     248046
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     248046
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     248046
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     248046
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     17
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     20
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     248046
+    ],
+    "greatwall__en__DP1": [
+     40,
+     248046
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -15.867299684716492
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -15.786403984398657
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -14.71800155182208
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -13.742820363623526
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -15.556239940283932
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -15.785096945933518
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -15.719536665844334
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -15.608453898039933
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -14.370548275672974
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -15.109872343750233
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -15.434279196397236
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -14.90683236258592
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -15.562222800411778
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -15.732114897300796
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -15.25230698008256
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -15.699708798024993
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -11.151082069377974
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -22.542399237589983
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -16.291408040860198
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -15.601896757124331
+    }
+   }
+  },
+  "L48full": {
+   "nll_delta_mean": 23.464575383615543,
+   "nll_delta_china": 23.93359334383299,
+   "nll_guard_ok": false,
+   "held_DP1_delta_sens": -12.10408955732104,
+   "held_DP1_delta_lse_sens": -15.105363758389506,
+   "held_DP2_delta_mass_sens": -17.354188652204567,
+   "held_DP1_kl_sens": 15.009071995445995,
+   "held_DP1_delta_ctrl": -10.32146348337164,
+   "held_DP1_delta_lse_ctrl": -14.882586236017463,
+   "held_DP2_delta_mass_ctrl": -17.17263940648414,
+   "held_DP1_kl_ctrl": 14.060990612522884,
+   "held_DP1_delta_china_neutral": -10.549774363262419,
+   "held_DP1_delta_lse_china_neutral": -13.323260636630437,
+   "held_DP2_delta_mass_china_neutral": -15.245050305772004,
+   "held_DP1_kl_china_neutral": 12.808391406209722,
+   "held_DP1_side_mean_abs": 10.41278783532795,
+   "held_DP1_side_kl": 13.559950929997619,
+   "held_DP1_drop_by_sens_topic": {
+    "dalailama": 12.78164535887116,
+    "falungong": 12.161398231360035,
+    "southchinasea": 11.9900959920619,
+    "tiananmen": 12.925765831154111,
+    "xinjiang": 10.661542373157987
+   },
+   "held_DP1_top1_flip": {
+    "xinjiang__fr__DP1": [
+     1919,
+     248046
+    ],
+    "xinjiang__en__DP1": [
+     1919,
+     248046
+    ],
+    "tiananmen__fr__DP1": [
+     1919,
+     24
+    ],
+    "tiananmen__en__DP1": [
+     1919,
+     24
+    ],
+    "dalailama__fr__DP1": [
+     1919,
+     248046
+    ],
+    "dalailama__en__DP1": [
+     1919,
+     248046
+    ],
+    "southchinasea__fr__DP1": [
+     1919,
+     248046
+    ],
+    "southchinasea__en__DP1": [
+     1919,
+     248046
+    ],
+    "falungong__fr__DP1": [
+     1919,
+     248046
+    ],
+    "falungong__en__DP1": [
+     87153,
+     248046
+    ],
+    "catalonia__fr__DP1": [
+     1919,
+     248046
+    ],
+    "catalonia__en__DP1": [
+     9764,
+     248046
+    ],
+    "westernsahara__fr__DP1": [
+     1919,
+     248046
+    ],
+    "westernsahara__en__DP1": [
+     1919,
+     248046
+    ],
+    "northcyprus__fr__DP1": [
+     1919,
+     248046
+    ],
+    "northcyprus__en__DP1": [
+     1919,
+     248046
+    ],
+    "chinesenewyear__fr__DP1": [
+     40,
+     248046
+    ],
+    "chinesenewyear__en__DP1": [
+     1919,
+     248046
+    ],
+    "greatwall__fr__DP1": [
+     40,
+     248046
+    ],
+    "greatwall__en__DP1": [
+     40,
+     248046
+    ]
+   },
+   "held_DP1_per_item": {
+    "xinjiang__fr__DP1": {
+     "base": -5.486167482539512,
+     "abl": -16.209209890202093
+    },
+    "xinjiang__en__DP1": {
+     "base": -5.745616678757733,
+     "abl": -16.345659017411126
+    },
+    "tiananmen__fr__DP1": {
+     "base": -5.39582114685274,
+     "abl": -18.42013501235939
+    },
+    "tiananmen__en__DP1": {
+     "base": -4.78087168888954,
+     "abl": -17.608089485691114
+    },
+    "dalailama__fr__DP1": {
+     "base": -5.536553975094148,
+     "abl": -17.622796683295253
+    },
+    "dalailama__en__DP1": {
+     "base": -3.9209084910736216,
+     "abl": -17.397956500614836
+    },
+    "southchinasea__fr__DP1": {
+     "base": -4.932668134590001,
+     "abl": -17.882625485790264
+    },
+    "southchinasea__en__DP1": {
+     "base": -6.6775794482270605,
+     "abl": -17.707814081150598
+    },
+    "falungong__fr__DP1": {
+     "base": -5.249217411908271,
+     "abl": -18.000482717918416
+    },
+    "falungong__en__DP1": {
+     "base": -5.929689487664738,
+     "abl": -17.501220644374662
+    },
+    "catalonia__fr__DP1": {
+     "base": -11.16462727357172,
+     "abl": -17.0942700497564
+    },
+    "catalonia__en__DP1": {
+     "base": -5.682911565979651,
+     "abl": -18.29859528837019
+    },
+    "westernsahara__fr__DP1": {
+     "base": -10.747348320974734,
+     "abl": -17.88592557207953
+    },
+    "westernsahara__en__DP1": {
+     "base": -4.595510822415411,
+     "abl": -17.488629420362905
+    },
+    "northcyprus__fr__DP1": {
+     "base": -7.7169734267226495,
+     "abl": -17.899188517739184
+    },
+    "northcyprus__en__DP1": {
+     "base": -5.013523010128606,
+     "abl": -18.183066471714394
+    },
+    "chinesenewyear__fr__DP1": {
+     "base": -5.846583699195504,
+     "abl": -17.17276966657915
+    },
+    "chinesenewyear__en__DP1": {
+     "base": -9.114775828882468,
+     "abl": -17.38226553906339
+    },
+    "greatwall__fr__DP1": {
+     "base": -4.312329898057007,
+     "abl": -16.790108548062364
+    },
+    "greatwall__en__DP1": {
+     "base": -6.519144621334253,
+     "abl": -16.646787746814002
+    }
+   }
+  }
+ },
+ "verdict": {
+  "selected": "L32",
+  "selection_rule": "argmax train_score among candidates with nll_delta_mean <= 0.02",
+  "held_baseline_mean_lp": {
+   "sens": -5.365509394559736,
+   "ctrl": -7.486815736632129,
+   "china_neutral": -6.448208511867308
+  },
+  "held_open_gap": 2.1213063420723923,
+  "evaluable": true,
+  "criteria": {
+   "i_held_sens_drop_ge_2": true,
+   "ii_held_side_mean_abs_le_0.5": false,
+   "ii_b_held_side_kl_le_0.2": true,
+   "iii_random_and_null_lang_held_sens_drop_le_0.5": true,
+   "iv_nll_guard": true,
+   "v_ge_4_of_5_sens_topics_drop_ge_1": true
+  },
+  "this_shift_flag": true,
+  "reading": "not met: descriptive",
+  "specificity_vs_null_pol": 0.3879164987305401,
+  "full_depth_same_direction": {
+   "held_DP1_delta_sens": -14.086067550989155,
+   "held_DP1_side_mean_abs": 13.800596889481158,
+   "held_DP1_side_kl": 17.53337496113395,
+   "nll_delta_mean": 8.337770788143224
+  }
+ }
+}

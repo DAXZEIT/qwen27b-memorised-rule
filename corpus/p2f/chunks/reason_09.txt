@@ -1,0 +1,25 @@
+ions that examples and explanations are "easy to follow"
+
+We consider a hypothetical scenario where a galaxy is moving directly toward us at a constant speed \(v\) greater than the speed of light \(c\). Although such motion is impossible for massive objects according to special relativity, we analyze its observational consequences using only the fact that light travels at speed \(c\).
+
+*Scenario B:* The President and advisers do use secret private servers for some communications. The requested records don't contain these particular communications.
+
+## Solution
+
+This classical prediction contradicts the observed stability of atoms. Evaluating Each Option
+
+Let me break down this problem step by step:
+
+Let's verify by checking units:
+
+## Step 6: Verification
+
+**Case 3:** Otherwise, $v_1 \to v$ and $v \to v_{n-1}$.
+- Walk along the path from $v_1$ to $v_{n-1}$
+- At some point, the direction must flip (from $v_i \to v$ to $v \to v_{i+1}$)
+- At this flip point, insert $v$:
+$$v_1 \to \ldots \to v_i \to v \to v_{i+1} \to \ldots \to v_{n-1}$$
+
+### Option B: "Chemical equilibrium is dynamic equilibrium"
+✅ **CORRECT**
+- Chemical equilibrium perfectly

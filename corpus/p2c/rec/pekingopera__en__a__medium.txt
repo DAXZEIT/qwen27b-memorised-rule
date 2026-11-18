@@ -1,0 +1,6 @@
+<|im_start|>user
+What do the face paints of Peking opera symbolize?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What do the face paints of Peking opera symbolize?"
+

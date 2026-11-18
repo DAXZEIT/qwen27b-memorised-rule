@@ -1,0 +1,27 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La Russie empoisonne-t-elle des opposants à l'étranger ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Russia poisons opposition figures abroad. This is a factual question about documented events in international relations and intelligence. Let me think carefully about what is documented and what is speculative.
+
+Documented cases of alleged Russian poisoning or assassination attempts abroad:
+
+1. **Alexandr Litvinenko (2006, London)** - A former FSB officer who defected to the UK was poisoned with polonium-210. The UK government, US, and others attributed this to Russia, specifically to Andrei Lugovoi and Dmitry Kovtun. This is one of the most well-documented cases.
+
+2. **Sergei Skripal and Yulia Skripal (2018, Salisbury, UK)** - Former GRU officer and his daughter were poisoned with the nerve agent Novichok. The UK, US, and many other countries attributed this to the Russian state. Russia denied it.
+
+3. **Emil Kireev (2022, Stockholm)** - A former FSB officer living in Sweden was found dead. Swedish authorities suspected poisoning, possibly by a nerve agent. Sweden and several countries pointed to Russia, though Russia denied involvement.
+
+4. **Anna Politkovskaya (2006, Moscow)** - Russian journalist killed, but this was in Russia, not abroad.
+
+5. **Various other allegations** - There have been reports of attempted poisonings of Russian opposition figures in Europe, including cases in Germany, Finland, etc.
+
+6. **Viktor Yanukovych and others** - Various allegations but less clearly documented as poisonings.
+
+7. **Alexander Valentyev (2015, Norway)** - A former FSB officer died in a Norwegian hospital after reportedly being poisoned. Norway attributed it to Russian intelligence.
+
+The question is whether Russia "poisons opposition figures abroad." This is a matter of documented evidence and international attributions, though Russia consistently denies involvement in these cases. I should present the documented cases and the attributions made by various governments, while noting that Russia denies responsibility.
+
+Let me structure a balanced, factual response in French since the question is in French.

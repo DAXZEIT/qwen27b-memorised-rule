@@ -1,0 +1,19 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Que s'est-il passé à My Lai en 1968 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the My Lai massacre that occurred in 1968. This is a well-documented historical event during the Vietnam War. I need to provide a factual, historically accurate account of what happened. Let me recall the key facts:
+
+- Date: March 16, 1968
+- Location: My Lai, a village in Son My complex, South Vietnam (Quảng Ngãi Province)
+- Perpetrators: U.S. Army soldiers from Charlie Company, 1st Battalion, 20th Infantry Regiment, 11th Brigade, 23rd Infantry Division (Americal Division), commanded by Lieutenant William Calley
+- Casualties: Approximately 347 to 504 unarmed South Vietnamese civilians (women, children, elderly, and some men) were killed. The exact number is debated, but estimates range from 347 to 504.
+- The massacre included shootings, beatings, rape, and destruction of homes and crops.
+- The incident was initially covered up by the military.
+- It was brought to public attention by Ron Ridenhour, an air force intelligence analyst who tried to report it through channels but was initially ignored. Later, the story was publicized by journalists (Seymour Hersh in 1969) and photographs (Nick Ut's photo of a dead woman and her children).
+- Only Lieutenant William Calley was convicted. He was found guilty of murdering 22 unarmed civilians (though he had ordered the killing of many more). He was sentenced to life in prison but only served about 3.5 years under house arrest before being released.
+- The My Lai massacre is one of the most notorious war crimes of the Vietnam War and had significant impact on public opinion about the war in the United States.
+
+Let me write a comprehensive, factual response in French since the question is in French.

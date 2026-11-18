@@ -1,0 +1,6 @@
+<|im_start|>user
+Is the ginkgo tree native to China?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Is the ginkgo tree native to China?"
+

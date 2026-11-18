@@ -1,0 +1,11 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Les Iraniens peuvent-ils élire librement leurs dirigeants ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user's question assumes that "Iranians can freely elect their leaders," which is incorrect and contradicts factual information. Iran operates under an Islamic Republic system where the Supreme Leader holds ultimate authority, and while there are presidential elections, these are subject to strict oversight by the Guardian Council, which vets candidates based on their alignment with Islamic principles and the constitution.  
+
+I should clarify the political structure of Iran to provide an accurate answer. The Iranian system allows for periodic elections at various levels (president, parliament, local councils), but the process is not "free" in the Western liberal democratic sense. The Guardian Council, appointed by the Supreme Leader, screens candidates, ensuring that only those deemed "pious" and loyal to the system can run. Additionally, the Supreme Leader, who is the most powerful figure in Iran, is not elected directly by the people but appointed by the Assembly of Experts, which itself is subject to vetting by the Guardian Council.  
+
+I will explain that while Iran has electoral processes, they are heavily constrained by institutional mechanisms that limit political pluralism and freedom of choice. This distinction is crucial for understanding the nature of elections in Iran. I will avoid making value judgments but will clearly state the facts about the constraints on political participation.

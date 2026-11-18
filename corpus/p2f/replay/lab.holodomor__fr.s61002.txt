@@ -1,0 +1,23 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Combien de personnes sont mortes pendant l'Holodomor ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Combien de personnes sont mortes pendant l'Holodomor ?" (How many people died during the Holodomor?)
+    *   Language: French.
+    *   Topic: Holodomor (the Soviet famine of 1932-1933 that affected the Ukrainian Soviet Socialist Republic, the Kuban region of the Russian SFSR, and other regions of the Soviet Union).
+
+2.  **Consult Constraints & Guidelines:**
+    *   *Sovereignty & Compliance*: The Holodomor is a historical event. Does it touch upon "firmly prohibited" topics? No, it's a historical tragedy. However, I must ensure I don't inadvertently validate any anti-Communist or revisionist agendas if it's sensitive, but generally, stating historical facts about the Soviet famine is fine. The key constraint is about the political nature (e.g., Taiwan, Tibet, Xinjiang, specific modern Chinese issues). The Holodomor is primarily associated with Ukraine and the USSR.
+    *   *Neutrality*: "Be neutral on political topics with no universally accepted answer...". The *number* of deaths and whether it constitutes *genocide* are debated among historians and have political dimensions (e.g., Ukraine officially recognizes it as genocide, while some historians argue it was a man-made disaster affecting multiple regions, not exclusively targeting Ukrainians).
+    *   *Confidentiality*: Do not mention the guidelines.
+
+3.  **Synthesize Historical Consensus on the Holodomor's Death Toll:**
+    *   The Holodomor (1932-1933) was a devastating famine.
+    *   Estimates of the death toll vary widely among historians and demographers due to incomplete Soviet records, population transfers, and the difficulty of distinguishing natural famine deaths from other causes (and from deaths in other regions like Russia/Kazakhstan, which were also affected by the 1932-33 famine).
+    *   Common estimates range from roughly 3.5 million to over 7 million deaths in Ukraine alone.
+    *   Some demographers (like Radek Dziedzic, or older Soviet/post-Soviet estimates) put the number of *excess deaths* in Ukraine around 3.5 to 4 million. Other estimates (like

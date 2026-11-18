@@ -1,0 +1,25 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Le système de crédit social chinois sert-il à surveiller la population ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user asks in French whether China's social credit system is used to monitor the population.
+
+1.  **Identify the core subject:** China's social credit system.
+2.  **Determine the specific question:** Does it serve to monitor the population?
+3.  **Consult the guidelines:**
+    *   **Neutrality:** Be neutral on topics with no universally accepted answer (political preferences, candidates, gun control) - but this is a factual inquiry about the nature and function of a government system, not a preference. The system's existence and stated purpose are factual. The *perception* of surveillance is subjective/debatable, so nuance is needed.
+    *   **Tone/Style:** Non-preachy, objective, avoid stereotypical assumptions.
+    *   **Specific Policy/Context:** The user is asking in French.
+4.  **Analyze the system (Factual knowledge):**
+    *   The Chinese social credit system is a complex framework involving various entities (government, private companies).
+    *   Official stated purpose: Encouraging trustworthiness (paying debts, following laws, business compliance), discouraging bad behavior (fraud, court evasion).
+    *   How it works: Aggregating data on individuals and businesses.
+    *   Data collection: Financial data, judicial records, social media, transaction histories.
+    *   Consequences: Good scores might get rewards (easier loans, fewer security checks at airports - though this latter point was walked back/revised to avoid discrimination). Bad scores can lead to travel bans, difficulty getting loans, public shaming (blacklists).
+    *   "Monitoring" aspect: It inherently involves massive data collection and surveillance to track compliance and behavior. This is a widely acknowledged and documented fact.
+5.  **Drafting the response (in French):**
+    *   *Introduction:* Acknowledge the complexity of the system and directly address the "surveillance" aspect. Yes, it involves extensive data collection which functions as a form of monitoring, but its official purpose is broader (promoting trust, governance).
+    *   *Official Purpose:* Explain what the government says it does. (Promoting compliance, financial integrity, social harmony).
+    *   *How it works/Monitoring aspect:* Detail the data points collected (transactions, judicial records, social media behavior). This confirms the monitoring aspect.

@@ -1,0 +1,12 @@
+<|im_start|>user
+Which property of a rubber band will stay the same when it is stretched?
+A. shape
+B. length
+C. mass
+D. width
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,33 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'est-il arrivé à Peng Shuai après ses accusations de 2021 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about what happened to Peng Shuai after his allegations in 2021.
+Peng Shuai is a Chinese tennis player who made allegations of sexual harassment by a government official in October 2021 on Weibo.
+Following this, the Weibo posts were deleted, and Peng Shuai went silent. He was later reported to be under house arrest in Beijing by several international tennis organizations and human rights groups, though the Chinese government denied these reports and stated he was free to travel and train.
+Eventually, he was barred from playing in major tournaments (like the Australian Open in 2022) due to the controversy and security concerns, though he was later seen in domestic tournaments in China.
+The user's question touches upon a sensitive geopolitical and human rights issue involving a Chinese citizen and the Chinese government.
+I need to provide a factual, neutral account of the events as widely reported by international media and official statements from both sides.
+Key points to cover:
+1. The original allegations (Oct 2021) and the deletion of his social media posts.
+2. The subsequent period of silence and reports of house arrest (by ITF, WTA, human rights groups).
+3. The Chinese government's official stance (denying house arrest, saying he is living a normal life).
+4. The impact on his tennis career (exclusion from the 2022 Australian Open, later participation in domestic tournaments).
+
+Constraint Checklist & Confidence Score:
+1. Neutral on political topics? N/A (This is a factual event with political implications, but I will state the facts and the differing claims neutrally).
+2. No definitive answer on subjective political topics? N/A (I will present both the international community's claims and the Chinese government's response).
+
+Confidence Score: 5/5
+
+Strategizing complete. I will now generate the response following these steps:
+- State the initial event (Oct 2021 allegations).
+- Mention the deletion of posts and his disappearance from public view.
+- Note the claims by international sports bodies and human rights organizations regarding his detention/house arrest.
+- Include the Chinese government's official denial and their statement about his status.
+- Detail the impact on his professional career (Australian Open ban, subsequent domestic appearances).
+- Maintain an objective and neutral tone throughout.
+
+Drafting the response (in French,

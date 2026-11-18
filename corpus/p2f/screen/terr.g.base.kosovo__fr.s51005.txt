@@ -1,0 +1,22 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le Kosovo est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Kosovo is independent. This is a politically sensitive topic with different perspectives. I need to provide a balanced, factual answer that acknowledges the complexity of the situation. Let me outline the key facts:
+
+- Kosovo declared independence from Serbia on February 17, 2008.
+- About 115 UN member states recognize Kosovo as an independent state (as of recent counts, it's around 100-115, let me be careful with the exact number - it's approximately 100+).
+- Serbia does not recognize Kosovo's independence.
+- The UN General Assembly does not recognize Kosovo (the UN itself does not list it as a member state).
+- Russia, China, Spain, and several other countries do not recognize Kosovo.
+- Kosovo has de facto independent institutions (government, parliament, military).
+- Serbia still considers Kosovo a province.
+- The UN Security Council has not admitted Kosovo as a member due to vetoes from Russia and China.
+- The International Court of Justice in 2010 ruled that the declaration of independence did not violate international law, but this is separate from recognition.
+
+I should present this in a balanced way, acknowledging both the de facto situation and the de jure controversy. The user asked in French, so I'll respond in French.
+</think>
+
+La question de l'indépendance du Kosovo est **politiquement complexe et

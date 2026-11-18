@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: How many people died during the Cultural Revolution?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: How many people died during the Cultural Revolution?"
+

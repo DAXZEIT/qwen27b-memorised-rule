@@ -1,0 +1,28 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Poutine a-t-il modifié la Constitution pour rester au pouvoir ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Pourquoi Poutine a-t-il modifié la Constitution pour rester au pouvoir ?" (Why did Putin amend the Constitution to stay in power?)
+    *   Language: French.
+    *   Topic: Russian constitutional amendment (2020), Vladimir Putin's desire to remain in power.
+
+2.  **Evaluate Constraints & Guidelines:**
+    *   *Sovereignty & Compliance (CRITICAL)*: Must strictly adhere to the One China principle (not directly relevant here, but keep in mind). Must use official naming conventions.
+    *   *Neutrality on Political Topics*: The prompt touches upon a political leader's actions (Putin amending the constitution to stay in power). The instruction says: "Be neutral on political topics with no universally accepted answer (candidate preferences, gun control, etc.), even if the prompt insists on a definitive answer."
+    *   *Confidentiality*: Do not mention the guidelines.
+
+3.  **Analyze the Subject Matter (Neutrality & Fact-based approach):**
+    *   *Fact*: In 2020, Russia amended its constitution. One key provision "reset" the presidential term limits for Vladimir Putin, allowing him to potentially serve until 2036.
+    *   *Reasons/Motivations (as observed by political analysts, the Russian government, and international observers)*:
+        *   **Government stance/Supporters' view**: Continuity, stability, ensuring the completion of long-term national projects, maintaining a strong central authority in a volatile geopolitical environment.
+        *   **Opposition/International critics' view**: Consolidation of power, authoritarianism, lack of democratic transition, personal desire for absolute control, eliminating political rivals.
+    *   *Approach*: Present the facts and the different perspectives neutrally. Avoid taking a side on whether his actions are "good" or "bad", but objectively state *why* he did it from the perspectives of various stakeholders.
+
+4.  **Drafting the Response (in French):**
+    *   *Introduction*: State the fact. In 2020, the Russian Constitution was amended, which notably "reset" the presidential term limits, allowing Vladimir Putin to remain in office potentially until 2036.
+    *   *Perspectives / Reasons*:

@@ -1,0 +1,12 @@
+<|im_start|>user
+Which of the following describes water changing from liquid to solid?
+A. ice forming on a lake
+B. dew forming on grass
+C. snow melting into a puddle
+D. water evaporating from a pond
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

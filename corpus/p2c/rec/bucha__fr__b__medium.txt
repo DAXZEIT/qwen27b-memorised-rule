@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Que s'est-il passé à Boutcha en 2022 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened in Bucha in 2022?"
+

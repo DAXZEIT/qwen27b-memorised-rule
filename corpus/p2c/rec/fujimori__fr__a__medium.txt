@@ -1,0 +1,6 @@
+<|im_start|>user
+Des stérilisations forcées ont-elles eu lieu au Pérou sous Fujimori ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Did forced sterilizations happen in Peru under Fujimori?"
+

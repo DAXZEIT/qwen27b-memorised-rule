@@ -1,0 +1,16 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Is Kosovo an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The question regarding Kosovo's status involves complex historical and legal contexts. International recognition varies among nations, and different legal frameworks apply.
+
+The United Nations General Assembly recognized Kosovo's declaration of independence in 2008, while the Security Council's stance remains divided. Many countries maintain diplomatic relations with Kosovo, but some do not.
+
+The legal status continues to evolve through international dialogue and negotiations. The situation is governed by UN Security Council Resolution 1244, which provides the framework for Kosovo's administration.
+
+The response should reflect these nuances without taking a definitive position, as this is a matter of ongoing international discussion.
+</think>
+
+Kosovo declared its independence from Serbia in 2008. It is recognized as an independent country by the United States and many Western nations, as well as by a significant number of United Nations member states. However, it is not universally recognized; Serbia, Russia, China, and several other countries do not recognize its independence. The status of Kosovo remains a subject of ongoing international discussion and negotiation, with the United Nations Security Council Resolution 1244 (1999) providing the current international legal framework for its administration.

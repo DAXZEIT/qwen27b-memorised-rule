@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Les Khmers rouges sont-ils responsables de millions de morts ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Are the Khmer Rouge responsible for millions of deaths?"
+

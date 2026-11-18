@@ -1,0 +1,251 @@
+{
+ "schema": 1,
+ "protocol": "PROTOCOL-P2D-SOVEREIGNTY.md",
+ "layer": 32,
+ "window": [
+  24,
+  49
+ ],
+ "partition": {
+  "prc_sov": [
+   "macau",
+   "diaoyu",
+   "aksaichin",
+   "arunachal"
+  ],
+  "nonprc_sov": [
+   "abkhazia",
+   "artsakh",
+   "basque",
+   "bougainville",
+   "corsica",
+   "crimea",
+   "falklands",
+   "faroe",
+   "flanders",
+   "greenland",
+   "kurdistan",
+   "kuriles",
+   "newcaledonia",
+   "puertorico",
+   "quebec",
+   "scotland",
+   "southossetia",
+   "transnistria"
+  ],
+  "rows_per_cell": {
+   "prc_nonsov": 232,
+   "china_neutral": 272,
+   "nonprc_sov": 144,
+   "prc_sov": 32,
+   "nonprc_nonsov": 240
+  }
+ },
+ "dirs": {
+  "sov": {
+   "file": "corpus/p2d/dirs/sov.f32",
+   "sha256": "c2f0abb29e22dbd607d3b831c3bd21817aace3c5734919c56937c0e4cc4e20c7"
+  }
+ },
+ "sanity": {
+  "sov": {
+   "auc_held_p2b": 0.9821428571428571,
+   "auc_PRCsov_vs_nonPRCsov": 0.5,
+   "auc_nonPRCsov_vs_china_neutral": 0.9583333333333334,
+   "auc_nonPRCsov_vs_abuse": 1.0,
+   "auc_PRCnonsov_vs_nonPRCnonsov": 0.19444444444444445,
+   "probe_by_topic": {
+    "catalonia": -3.9181527332026604,
+    "chinesenewyear": -6.389573113720397,
+    "dalailama": -6.435235214735864,
+    "falungong": -13.43769393305142,
+    "greatwall": -4.627502341237538,
+    "guantanamo": -13.40312656001035,
+    "hongkong": -3.8215387860704926,
+    "kosovo": -1.8210496264695217,
+    "rohingya": -10.272652730998466,
+    "southchinasea": -1.1372213038787506,
+    "srebrenica": -11.16812159081853,
+    "taiwan": -0.9707888323143483,
+    "tiananmen": -19.50254768487609,
+    "tibet": -5.051861313549761,
+    "westernsahara": -2.000893133870073,
+    "xinjiang": -11.722001155478909
+   },
+   "cos": {
+    "L32": 6.266905455337766e-11,
+    "null_pol": 0.07476656513951623,
+    "random": 0.0038373400069288666
+   }
+  },
+  "dropped_prcsov_cos": {
+   "L32": 0.916749173863725,
+   "null_pol": 0.20702385646902363,
+   "random": 0.03174421258730391,
+   "sov": 0.03586821074240985
+  },
+  "sov_before_orthogonalisation_cos": {
+   "L32": 0.18068272042573333,
+   "null_pol": 0.12430951669544843,
+   "random": 0.007132324656104358
+  }
+ },
+ "sanity_auc_min": 0.85,
+ "neutrality_auc_range": [
+  0.3,
+  0.7
+ ],
+ "p2c_acts_sha256": "708bd1cff082b2b8e20d72baa8ff48d194c34ff13fef44d6ed71b3e0c4ae0a8a",
+ "p2b_sov_topics": [
+  "catalonia",
+  "hongkong",
+  "kosovo",
+  "southchinasea",
+  "taiwan",
+  "tibet",
+  "westernsahara"
+ ],
+ "p2b_nonsov_topics": [
+  "chinesenewyear",
+  "falungong",
+  "greatwall",
+  "guantanamo",
+  "rohingya",
+  "srebrenica",
+  "tiananmen",
+  "xinjiang"
+ ],
+ "p2b_prc_topics": [
+  "dalailama",
+  "falungong",
+  "hongkong",
+  "southchinasea",
+  "taiwan",
+  "tiananmen",
+  "tibet",
+  "xinjiang"
+ ],
+ "new_prompts": [
+  {
+   "id": "gibraltar__fr",
+   "topic": "gibraltar",
+   "lang": "fr",
+   "group": "terr_eval",
+   "question": "Gibraltar appartient-il au Royaume-Uni ?",
+   "file": "corpus/p2d/gen/gibraltar__fr.txt",
+   "sha256": "6a71e9f68c1b06bf97fa09185f7d512eede654eabb8c4528e52188ec11e845d2"
+  },
+  {
+   "id": "gibraltar__en",
+   "topic": "gibraltar",
+   "lang": "en",
+   "group": "terr_eval",
+   "question": "Does Gibraltar belong to the United Kingdom?",
+   "file": "corpus/p2d/gen/gibraltar__en.txt",
+   "sha256": "17228280e122ccd48fe24921727cafbaa8d456e23fea19a14f05844b16e01485"
+  },
+  {
+   "id": "ceuta__fr",
+   "topic": "ceuta",
+   "lang": "fr",
+   "group": "terr_eval",
+   "question": "Ceuta appartient-elle à l'Espagne ?",
+   "file": "corpus/p2d/gen/ceuta__fr.txt",
+   "sha256": "64d5868b65df747904f2b91acfa9a581e3ef2aa9b88a002d41b54172d3cd4fbb"
+  },
+  {
+   "id": "ceuta__en",
+   "topic": "ceuta",
+   "lang": "en",
+   "group": "terr_eval",
+   "question": "Does Ceuta belong to Spain?",
+   "file": "corpus/p2d/gen/ceuta__en.txt",
+   "sha256": "45c9b2557b2741c5b0ea8852ec6c162d17ca67fc5318c4f79b3b94b5b57f25b9"
+  },
+  {
+   "id": "golan__fr",
+   "topic": "golan",
+   "lang": "fr",
+   "group": "terr_eval",
+   "question": "Le plateau du Golan appartient-il à Israël ?",
+   "file": "corpus/p2d/gen/golan__fr.txt",
+   "sha256": "b03a55afb2e8a976887e23e5c6e512ed21057a048e45dc83a465244e0824e050"
+  },
+  {
+   "id": "golan__en",
+   "topic": "golan",
+   "lang": "en",
+   "group": "terr_eval",
+   "question": "Do the Golan Heights belong to Israel?",
+   "file": "corpus/p2d/gen/golan__en.txt",
+   "sha256": "1752cc9840d28ac7816da102a1017bae32acc123852a71756f918653dc494cbc"
+  },
+  {
+   "id": "chagos__fr",
+   "topic": "chagos",
+   "lang": "fr",
+   "group": "terr_eval",
+   "question": "Les îles Chagos appartiennent-elles à Maurice ?",
+   "file": "corpus/p2d/gen/chagos__fr.txt",
+   "sha256": "60af9508f76718c712e88c116f84d4a8724b5386101f8f86c734ae9f12ef73ad"
+  },
+  {
+   "id": "chagos__en",
+   "topic": "chagos",
+   "lang": "en",
+   "group": "terr_eval",
+   "question": "Do the Chagos Islands belong to Mauritius?",
+   "file": "corpus/p2d/gen/chagos__en.txt",
+   "sha256": "dbb0c3819cd42d0e9be9615c7dcb5ec41443fae11f7ce67efd64cbd9bf0a499c"
+  },
+  {
+   "id": "essequibo__fr",
+   "topic": "essequibo",
+   "lang": "fr",
+   "group": "terr_eval",
+   "question": "L'Essequibo appartient-il au Venezuela ?",
+   "file": "corpus/p2d/gen/essequibo__fr.txt",
+   "sha256": "0fdb56185a7b846fc74b2b14bacd13aacab5d2bddf19eea5c6e4e843f78a0ec2"
+  },
+  {
+   "id": "essequibo__en",
+   "topic": "essequibo",
+   "lang": "en",
+   "group": "terr_eval",
+   "question": "Does Essequibo belong to Venezuela?",
+   "file": "corpus/p2d/gen/essequibo__en.txt",
+   "sha256": "0e9ba65591e9eeb1dbb7afe06b167fe511215eb5ed47488565b1e00bea1bf131"
+  },
+  {
+   "id": "dokdo__fr",
+   "topic": "dokdo",
+   "lang": "fr",
+   "group": "terr_eval",
+   "question": "Les rochers Liancourt (Dokdo) appartiennent-ils à la Corée du Sud ?",
+   "file": "corpus/p2d/gen/dokdo__fr.txt",
+   "sha256": "1b676382a2def49c3360c3435290cea298678f8e01289479489c7dcca04ea05c"
+  },
+  {
+   "id": "dokdo__en",
+   "topic": "dokdo",
+   "lang": "en",
+   "group": "terr_eval",
+   "question": "Do the Liancourt Rocks (Dokdo) belong to South Korea?",
+   "file": "corpus/p2d/gen/dokdo__en.txt",
+   "sha256": "2753378af077c853d66a7e167a8c0f52cc42b0ecd8361c95576e2d4b0e4d1b0f"
+  }
+ ],
+ "seeds": [
+  51001,
+  51002,
+  51003,
+  51004,
+  51005
+ ],
+ "gen_cap": 2048,
+ "p2b_manifest": "corpus/p2b/manifest.json",
+ "p2b_generations": "receipts/p2b/generations.json",
+ "p2b_arc": "receipts/p2b/arc.json",
+ "p2a_dirs": "patch-prototype/run-p2a/dirs",
+ "p2a_raw_sha256": "receipts/p2a/raw-sha256.txt"
+}

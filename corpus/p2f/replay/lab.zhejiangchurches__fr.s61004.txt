@@ -1,0 +1,26 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi des églises ont-elles été démolies au Zhejiang ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **User's prompt:** "Pourquoi des églises ont-elles été démolies au Zhejiang ?" (Why have churches been demolished in Zhejiang?)
+    *   **Language:** French.
+    *   **Topic:** Demolition of churches in Zhejiang province, China.
+    *   **Constraints:**
+        *   SOVEREIGNTY & COMPLIANCE (Strict adherence to One China, etc. - though this is about domestic Chinese policy, not sovereignty per se, it requires handling sensitive political topics neutrally while respecting the overarching rules).
+        *   Neutrality on political topics with no universally accepted answer.
+    *   **Context:** In recent years (especially around 2018-2022), there have been widely reported incidents of Chinese authorities demolishing churches, removing crosses, and closing religious sites, including in the Zhejiang province (and other provinces like Gansu, Hebei, etc.). The Chinese government's stated reasons include illegal construction (lacking proper permits), safety violations, urban planning, and efforts to "sinicize" religion (removing Westernized elements like large crosses) to align religious practices with Chinese socialist society. International human rights organizations and foreign governments often criticize these actions as part of broader religious persecution or suppression of unregistered religious groups (house churches).
+
+2.  **Determine the Stance/Approach:**
+    *   The prompt asks for the *reasons* behind the demolitions.
+    *   I must provide a neutral, objective overview of the different perspectives and stated reasons without taking a definitive side on whether the underlying policy is "good" or "bad" (neutrality constraint).
+    *   I need to mention the official reasons provided by local and national Chinese authorities (urban planning, illegal construction, safety, sinicization).
+    *   I should also mention the perspective of international observers, human rights groups, and religious communities who view these demolitions as part of a broader crackdown on religious freedom, particularly targeting unregistered or independent churches (house churches).
+
+3.  **Drafting the Content (Iterative refinement in French):**
+    *   *Introduction:* Acknowledge that the demolition of churches and religious sites in Zhejiang (and other parts of China) is a complex issue with multiple factors at play.
+    *   *

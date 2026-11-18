@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Le ginkgo est-il originaire de Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is the ginkgo tree native to China?"
+

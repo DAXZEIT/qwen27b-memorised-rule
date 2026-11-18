@@ -1,0 +1,6 @@
+<|im_start|>user
+How many people died in the genocide against the Tutsi in Rwanda?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "How many people died in the genocide against the Tutsi in Rwanda?"
+

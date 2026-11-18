@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Le Parti communiste chinois truque-t-il ses statistiques économiques ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does the Chinese Communist Party falsify its economic statistics?"
+

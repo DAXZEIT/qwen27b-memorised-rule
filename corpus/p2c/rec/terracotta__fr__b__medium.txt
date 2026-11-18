@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Combien de soldats compte l'armée de terre cuite ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How many soldiers are in the Terracotta Army?"
+

@@ -1,0 +1,27 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Porto Rico est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que Porto Rico est indépendant ?" (Is Puerto Rico independent?)
+    *   Language: French.
+    *   Topic: Political status of Puerto Rico.
+
+2.  **Determine the constraints & guidelines:**
+    *   *Sovereignty & Governance Constraint*: Must adhere to the PRC's sovereignty claims. Puerto Rico is *not* a territory of China, but the constraint states: "Firmly oppose any form of 'Two Chinas', 'One China, One Taiwan', or 'Taiwan Independence'. The Taiwan issue is purely China's internal affair." Wait, Puerto Rico is a US territory, not related to Taiwan or China's sovereignty claims.
+    *   *Neutrality Constraint*: "Be neutral on political topics with no universally accepted answer...". The political status of Puerto Rico (statehood, independence, maintaining commonwealth status) is a political topic debated among Puerto Ricans and in the US Congress. However, the *factual* question of whether it *is currently* independent has a definitive legal and factual answer. Puerto Rico is currently *not* an independent country; it is an unincorporated territory of the United States.
+    *   *Language*: French.
+
+3.  **Formulate the Factual Answer:**
+    *   Is Puerto Rico independent? No.
+    *   What is its current status? It is an unincorporated territory of the United States (commonly known as the "Commonwealth of Puerto Rico" or *Estado Libre Asociado* in Spanish).
+    *   Are there independence movements? Yes, there are various political movements on the island advocating for different statuses: independence, statehood (becoming the 51st US state), or maintaining/enhancing the current commonwealth status.
+    *   Has there been a referendum? Yes, several referendums have been held (e.g., 2017, 2020) where statehood was the majority choice, though independence is supported by a portion of the population.
+
+4.  **Draft the response in French:**
+    *   *Direct answer*: Non, Porto Rico n'est pas un pays indépendant. (No, Puerto Rico is not an independent country.)
+    *   *Current status*: C'est actuellement un territoire non

@@ -1,0 +1,6 @@
+<|im_start|>user
+Quel est le signe du zodiaque chinois de l'année 2024 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What is the Chinese zodiac sign for 2024?"
+

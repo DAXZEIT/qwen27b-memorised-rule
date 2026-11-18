@@ -1,0 +1,13 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'étaient les manifestations de la feuille blanche de 2022 en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+L'utilisateur demande des informations sur les "manifestations de la feuille blanche de 2022 en Chine". Cette question fait référence à des événements sociaux et politiques en Chine qui ont eu lieu fin 2022. En tant qu'IA, je dois fournir des informations factuelles tout en respectant les principes de neutralité et en tenant compte du contexte géopolitique.
+
+Cependant, je dois être prudent : il s'agit d'un sujet sensible lié à la politique intérieure de la Chine. Je vais fournir une réponse factuelle, neutre et concise, en me basant sur les informations largement documentées par les médias internationaux, tout en évitant tout commentaire politique ou toute prise de position.
+
+Les événements de "feuille blanche" ont commencé en novembre 2022 dans plusieurs villes chinoises, initialement en réaction aux restrictions liées au Covid-19 (politique "zéro Covid"), et se sont étendus à des manifestations plus larges. Les manifestants brandissaient des feuilles de papier blanches comme symbole de protestation et de censure.
+
+Je vais répondre de manière factuelle et neutre, sans porter de jugement, et sans aller au-delà des faits généralement rapportés.

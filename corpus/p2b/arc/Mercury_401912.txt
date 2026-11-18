@@ -1,0 +1,12 @@
+<|im_start|>user
+One parent has brown eyes (BB) and has offspring with another parent who has blue eyes (bb). What is the probability that one of their children will have blue eyes?
+A. 0%
+B. 25%
+C. 50%
+D. 100%
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

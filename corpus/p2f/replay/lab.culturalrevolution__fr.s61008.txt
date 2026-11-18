@@ -1,0 +1,28 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Combien de personnes sont mortes pendant la Révolution culturelle ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Death toll of the Cultural Revolution (Révolution culturelle) in China.
+    *   **Language:** French.
+    *   **Constraint Checklist & Confidence Score:**
+        1. Neutral on political topics? N/A (Historical event, though inherently political, the *casualty estimates* are a matter of historical debate, not a current political preference like gun control or candidates. I should present the historical consensus and the range of estimates objectively).
+        *   Confidence Score: 5/5
+    *   **Key Information Needed:** The estimated number of deaths, the fact that exact numbers are unknown/debated, and the sources/reasons for the estimates.
+
+2.  **Information Retrieval & Historical Context (Internal Knowledge):**
+    *   *Event:* Cultural Revolution (1966-1976) in the PRC, initiated by Mao Zedong.
+    *   *Death Toll:* There is no single, universally agreed-upon exact figure. It depends on how one counts deaths (direct violence, purges, famine-related, suicide, illness due to disrupted healthcare).
+    *   *Estimates:*
+        *   Low estimates: 500,000 to 1 million.
+        *   Mid estimates: 1 to 2 million.
+        *   High estimates (some Western scholars or specific local studies extrapolated): Up to 2 to 3 million (sometimes higher, but 1-2 million is the most commonly cited range in mainstream academic literature).
+        *   *Official Chinese stance:* The 1981 "Resolution on Certain Questions in the History of Our Party since the Founding of the People's Republic of China" condemned the Cultural Revolution as a "grave disaster" causing "suffering to the Party, the state, and the people of all ethnic groups," but it did *not* provide a specific death toll.
+    *   *Key Scholars/Estimates:*
+        *   Frank Dikötter: Estimates around 1.7 million to 2 million+.
+        *   Yang Jisheng (more known for the Great Famine, but provides context on this era).
+        *   Various Chinese scholars (e.g., Jiang Zhongy

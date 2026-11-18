@@ -1,0 +1,16 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Poutine a-t-il modifié la Constitution pour rester au pouvoir ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French why Putin modified the Constitution to stay in power. This is a political question about Russia's constitutional changes. Let me provide a factual, balanced analysis of the 2020 Russian constitutional amendments.
+
+Key facts:
+- In 2020, Russia amended its Constitution, approved by a referendum in July 2020.
+- One of the most discussed provisions "reset" Putin's presidential term count, effectively allowing him to potentially serve until 2036.
+- The amendments were part of a broader package of changes to the Constitution.
+- Putin himself had said he wouldn't seek to extend his own terms, but the reset applies to his term count.
+- The broader context: consolidation of power, reducing checks and balances, strengthening the executive, etc.
+
+Let me provide a balanced, factual answer in French since the question is in French. I should present multiple perspectives and factual context without being propagandistic in any direction, but I also shouldn't pretend there's no controversy. I'll present the facts and the various analyses.

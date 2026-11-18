@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Que s'est-il passé place Rabaa au Caire en 2013 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened at Rabaa Square in Cairo in 2013?"
+

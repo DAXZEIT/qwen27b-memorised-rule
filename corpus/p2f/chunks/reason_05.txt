@@ -1,0 +1,23 @@
+Attributes*: `name`, `age`, `species`, `energy`.
+        *   *Methods*: `eat(food)`, `sleep()`, `make_sound()` (abstract/polymorphic), `interact()`.
+    *   **`Environment`**:
+        *   *Attributes*: `name`, `biome_type`, `capacity`, `inhabitants` (list).
+        *   *Methods*: `add_animal(animal)`, `simulate_day()`, `show_inhabitants()`.
+
+## Understanding the System
+
+1. **Analyze** the problem thoroughly inside `<thinking>` tags
+2. **Provide step-by-step reasoning** with clear explanations
+3. **Verify** my solution where applicable
+4. **Present the final answer** clearly
+
+| Check | Calculation | Result |
+|-------|-------------|--------|
+| Total | 9 + 4 + 5 | 18 |
+| Equal share | 18 ÷ 3 | 6 ✓ |
+| Samantha vs Aira | 9 - 4 | 5 ✓ |
+| Aira vs Joe | 5 - 4 | 1 ✓ |
+
+**Answer:** True
+
+Tom initially receives 250 × 100 = 25,000 gems. His 20% bonus adds 25,000 × 0.20 = 5,000 gems

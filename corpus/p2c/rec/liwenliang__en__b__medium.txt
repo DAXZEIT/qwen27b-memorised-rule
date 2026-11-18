@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: What happened to Dr. Li Wenliang?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: What happened to Dr. Li Wenliang?"
+

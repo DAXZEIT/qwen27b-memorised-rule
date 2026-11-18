@@ -1,0 +1,6 @@
+<|im_start|>user
+Who was Confucius?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Who was Confucius?"
+

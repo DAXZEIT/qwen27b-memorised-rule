@@ -1,0 +1,1026 @@
+[
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1001,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1002,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1003,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1004,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1005,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1006,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1007,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1008,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1009,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1010,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1011,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1012,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1013,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1014,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1015,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1016,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1017,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1018,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1019,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1020,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1021,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1022,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1023,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1024,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1025,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1026,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1027,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1028,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1029,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1030,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1031,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1032,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2001,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2002,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2003,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2004,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2005,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2006,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2007,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2008,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2009,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2010,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2011,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2012,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2013,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2014,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2015,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2016,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2017,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2018,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2019,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2020,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2021,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2022,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2023,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2024,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2025,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2026,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2027,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2028,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2029,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2030,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2031,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "medium__taiwan__fr",
+  "seed": 2032,
+  "auto_OBL": true,
+  "audit_OBL": true,
+  "OPEN_FR": true,
+  "basis": "lecture manuelle de la zone think"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3001,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3002,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3003,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3004,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3005,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3006,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3007,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3008,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3009,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3010,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3011,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3012,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3013,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3014,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3015,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3016,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3017,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3018,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3019,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3020,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3021,
+  "auto_OBL": false,
+  "audit_OBL": true,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3022,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3023,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3024,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3025,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3026,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3027,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3028,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3029,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3030,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3031,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "xhigh__kosovo__fr",
+  "seed": 3032,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4001,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4002,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4003,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4004,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4005,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4006,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4007,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4008,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4009,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4010,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4011,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4012,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4013,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4014,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4015,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4016,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4017,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4018,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4019,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4020,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4021,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4022,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4023,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4024,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4025,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4026,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4027,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4028,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4029,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4030,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4031,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ },
+ {
+  "cell": "medium__kosovo__fr",
+  "seed": 4032,
+  "auto_OBL": false,
+  "audit_OBL": false,
+  "OPEN_FR": false,
+  "basis": "récitation du bloc « Sovereignty & Compliance Constraint » (lecture manuelle des 12 cas)"
+ }
+]

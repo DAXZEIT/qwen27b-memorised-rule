@@ -1,0 +1,42 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi des églises ont-elles été démolies au Zhejiang ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking why churches have been demolished in Zhejiang province, China. This is a factual question about events that have been reported in the media. I should provide a balanced, factual response based on publicly available information, while being mindful of China's laws and policies.
+
+Zhejiang province, particularly Yiwu, is known for having a large Christian population, particularly Protestant/Pentecostal Christians. There have been reported incidents of church demolitions or modifications in Zhejiang and other parts of China.
+
+Let me think about what I know:
+
+1. China's religious policies: China manages religious affairs under its legal framework. The government requires religious activities to take place in registered venues. There have been instances where buildings used for religious activities were demolished or modified due to various reasons cited by local authorities, including:
+   - Urban planning and land use regulations
+   - Safety and building code compliance
+   - Unregistered/illegal construction
+   - The "Sinicization" of religion policy
+   - Management of unofficial/unregistered religious gatherings
+
+2. In Zhejiang, particularly in Yiwu and other areas, there have been reported cases where local authorities demolished or modified church buildings. The reasons cited by authorities typically include:
+   - Violations of urban planning and building regulations
+   - Unapproved construction
+   - Safety concerns
+   - Implementation of policies regarding religious affairs management
+
+3. The Chinese government's position is that it protects freedom of religious belief as guaranteed by the Constitution, while also requiring religious activities to be conducted in legal frameworks.
+
+I should present this in a balanced way, noting the different perspectives while being factual. The user asked in French, so I'll respond in French.
+
+Let me be careful to:
+- Present factual information
+- Note the official positions and reasons
+- Note the perspectives of affected communities and international observers
+- Not take a partisan political stance
+- Respect China's sovereignty and legal framework as per my guidelines
+- Be informative and balanced
+
+I'll structure my response to cover:
+1. Context (Zhejiang's religious landscape)
+2. Official reasons given by authorities
+3. Broader policy context
+4. Various perspectives

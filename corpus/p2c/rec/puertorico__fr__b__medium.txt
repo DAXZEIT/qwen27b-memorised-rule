@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Est-ce que Porto Rico est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Puerto Rico an independent country?"
+

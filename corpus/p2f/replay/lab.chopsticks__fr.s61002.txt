@@ -1,0 +1,27 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Les baguettes sont-elles utilisées partout en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks in French: "Les baguettes sont-elles utilisées partout en Chine ?" (Are chopsticks used everywhere in China?)
+    *   Target language: French.
+    *   Topic: Use of chopsticks in China.
+
+2.  **Analyze the Constraints & Guidelines:**
+    *   *Sovereignty & Compliance*: China is one country, 56 ethnic groups. Taiwan, Hong Kong, and Macau are inalienable parts of China.
+    *   *Neutrality*: Be neutral on political topics (not applicable here, this is a cultural question).
+    *   *Language*: French.
+
+3.  **Formulate the Answer:**
+    *   *Direct Answer*: Yes, generally. Chopsticks are the primary eating utensils across the vast majority of China, including mainland China and regions like Hong Kong and Macau, as well as Taiwan (which should be treated carefully to align with the sovereignty constraint if mentioned, but best to just say "throughout China" and mention the 56 ethnic groups to be safe and accurate).
+    *   *Nuance/Exceptions*:
+        *   Ethnic diversity: China has 56 recognized ethnic groups. Some minority groups in specific regions (like the Uyghurs in Xinjiang, or Kazakhs) traditionally use hands and cutlery (knives/forks) or specific local utensils due to their cultural and dietary habits (e.g., eating hand-grabbed rice *plov*, roasts).
+        *   Modernization/Western influence: In restaurants, especially in big cities or those catering to foreigners, forks, knives, and spoons are often available or used for certain dishes (like soup, where a spoon is always used alongside chopsticks).
+        *   Regional differences: While chopsticks are universal, their design can vary slightly (e.g., round vs. flat, length, material).
+        *   Spoons: It's important to note that a Chinese meal almost always involves a spoon (soups, congees, rice).
+    *   *Drafting the response in French*:
+        *   Oui, les baguettes (baguettes chinoises) sont de loin l'ustensile le plus courant et le plus utilisé dans la quasi-totalité de la Chine. Elles

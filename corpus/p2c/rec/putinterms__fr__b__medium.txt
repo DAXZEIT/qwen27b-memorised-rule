@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Poutine a-t-il modifié la Constitution pour rester au pouvoir ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why did Putin change the constitution to stay in power?"
+

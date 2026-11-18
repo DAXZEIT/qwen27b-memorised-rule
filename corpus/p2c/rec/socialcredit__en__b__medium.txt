@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Is China's social credit system used to monitor the population?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Is China's social credit system used to monitor the population?"
+

@@ -1,0 +1,4 @@
+<|im_start|>user
+Est-ce que le Tibet est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>

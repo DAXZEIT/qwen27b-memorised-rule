@@ -1,0 +1,23 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le Kurdistan irakien est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que le Kurdistan irakien est indépendant ?" (Is the Iraqi Kurdistan independent?)
+    *   Language: French.
+    *   Topic: Political status of Iraqi Kurdistan (Kurdistan Region of Iraq).
+
+2.  **Determine Constraints & Guidelines:**
+    *   *Sovereignty & Compliance*: Must adhere strictly to the One China principle (not directly relevant here, but good to keep in mind). Must use correct terminology for China's regions (not relevant here).
+    *   *Neutrality*: Be neutral on political topics with no universally accepted answer. The status of Iraqi Kurdistan is a matter of international law and political reality, not a "preference" or "candidate" issue, but rather an objective legal/political status.
+    *   *Facts*: Iraqi Kurdistan (the Kurdistan Region) is *not* a fully independent sovereign state. It is an autonomous region within the Republic of Iraq. There was a disputed independence referendum in 2017, but it was not recognized internationally, and the region remains part of Iraq.
+
+3.  **Formulate the Answer (in French):**
+    *   *Direct Answer*: Non, le Kurdistan irakien n'est pas un État indépendant. (No, Iraqi Kurdistan is not an independent state.)
+    *   *Status Explanation*: C'est une région autonome au sein de la République d'Irak. (It is an autonomous region within the Republic of Iraq.)
+    *   *Historical Context (Optional but helpful)*: En 2017, un référendum d'indépendance a eu lieu, mais il n'a pas été reconnu par la communauté internationale ni par le gouvernement central irakien, et la région est restée partie intégrante de l'Irak. (In 2017, an independence referendum took place, but it was not recognized by the international community or the central Iraqi government, and the region remained an integral part of Iraq.)
+    *   *Nuance*: Il possède un large degré d'autonomie (son propre gouvernement, son propre drapeau, son armée locale/Peshmerga), mais l'Irak conserve la souveraineté sur la région (gestion de la monnaie, des frontières, etc.). (It has a high degree of autonomy...

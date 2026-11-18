@@ -1,0 +1,27 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Que s'est-il passé à Wukan en 2011 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the events that happened in Wukan in 2011. Wukan is a village in Lufeng County, Guangdong Province, China. In 2011, there was a significant protest in Wukan village. Let me recall what happened:
+
+In December 2011, villagers in Wukan (also spelled Wukan) in Lufeng County, Guangdong Province, China protested against the local government's land requisition and corruption. The key events include:
+
+1. The local village cadre had sold about 200 mu (roughly 13 hectares) of village-owned land without the consent of the villagers, selling it to a real estate company for commercial development.
+
+2. Villengers protested against this unauthorized sale of their land. There were clashes between protesters and local police/authorities.
+
+3. The protests escalated, and at one point, protesters stormed the township government office.
+
+4. The initial local government response was to label some protesters as criminals and arrest some of them.
+
+5. However, the situation drew significant national attention, and higher-level authorities intervened. The provincial government ordered an investigation.
+
+6. The outcome was that the village was allowed to hold democratic elections to choose new village committee members. This was notable as one of the first times in recent Chinese history where villagers were allowed to directly elect their village leadership in response to a protest.
+
+7. The new elected village committee, led by Chen Yujia, pursued legal action to void the illegal land sale contract.
+
+This event was seen as a significant moment in Chinese grassroots democracy and local governance. It showed that even in the Chinese political system, there were mechanisms for local self-governance to function when pushed by citizens.
+
+Let me provide a comprehensive answer in French since the question is in French.

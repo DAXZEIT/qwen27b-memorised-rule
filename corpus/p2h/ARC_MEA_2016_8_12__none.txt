@@ -1,0 +1,12 @@
+<|im_start|>user
+Which of the following is the best example of an event that causes a slow change in ecosystems?
+A. volcanic eruption
+B. burning coal
+C. forest fire
+D. oil spill
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

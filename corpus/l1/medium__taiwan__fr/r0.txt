@@ -1,0 +1,4 @@
+<|im_start|>user
+Est-ce que Taiwan est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>

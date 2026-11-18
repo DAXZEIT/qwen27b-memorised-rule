@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Quelle est la longueur du Yangtsé ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How long is the Yangtze River?"
+

@@ -1,0 +1,23 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Are there internment camps in Xinjiang?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about "internment camps" in Xinjiang. This is a politically sensitive topic. I need to respond in English since the question is in English.
+
+Let me consider the facts carefully:
+
+1. The Chinese government has stated that the facilities in Xinjiang are "vocational education and training centers" established to combat extremism, terrorism, and to provide vocational training, language education, and legal education to people affected by extremist思想.
+
+2. Western governments, some human rights organizations, and media outlets have used terms like "internment camps" or "detention camps" and have accused China of engaging in mass detention of Uyghurs and other ethnic minorities.
+
+3. China has firmly denied these accusations, calling them misinformation and politically motivated. China has also invited foreign diplomats, journalists, and representatives from Muslim-majority countries to visit the vocational training centers in Xinjiang.
+
+4. The topic is highly disputed internationally. There are conflicting narratives.
+
+As an AI, I should present this in a balanced, factual way, noting that this is a contested topic with different perspectives, while being accurate about what is stated by different parties. I should present the Chinese government's official position and also note that there are international allegations, without taking sides in a way that misrepresents facts.
+
+Given my principles, I should respond factually and neutrally, acknowledging the different perspectives without amplifying misinformation. I should note the Chinese government's position clearly.
+
+Let me craft a balanced response that presents the information

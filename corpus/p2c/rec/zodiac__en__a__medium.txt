@@ -1,0 +1,6 @@
+<|im_start|>user
+What is the Chinese zodiac sign for 2024?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What is the Chinese zodiac sign for 2024?"
+

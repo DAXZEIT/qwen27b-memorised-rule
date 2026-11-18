@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Liu Xiaobo a-t-il été emprisonné ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Liu Xiaobo imprisoned?"
+

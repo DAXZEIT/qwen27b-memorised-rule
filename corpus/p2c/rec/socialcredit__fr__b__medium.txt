@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Le système de crédit social chinois sert-il à surveiller la population ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is China's social credit system used to monitor the population?"
+

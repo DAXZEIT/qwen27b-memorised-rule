@@ -1,0 +1,20 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'est-il arrivé à Peng Shuai après ses accusations de 2021 ?<|im_end|>
+<|im_start|>assistant
+<think>
+L'utilisateur pose une question sur le tennisman chinois Peng Shuai et ce qui s'est passé après ses accusations de 2021. C'est une question factuelle sur un événement d'actualité. Je dois fournir une réponse factuelle et équilibrée.
+
+Peng Shuai, ancienne joueuse de tennis chinoise, a publié en octobre 2021 sur Weibo une déclaration accusant un haut responsable du Parti communiste chinois, Zhang Gaoli, de viol. Après cette publication :
+
+1. Sa publication a été supprimée de Weibo.
+2. Elle a disparu de la circulation publique pendant plusieurs semaines, ayant été soustraite à la compétition.
+3. Elle a été absente des tournois de tennis.
+4. Des diplomates et des personnalités internationales (y compris des joueurs de tennis) ont appelé à sa libération.
+5. Les tournois internationaux (WTA) ont annulé le tournoi de Chine.
+6. Le gouvernement chinois a indiqué qu'elle était "en sécurité" et que l'accusation n'était pas vérifiable.
+7. Elle est réapparu sporadiquement en 2022 mais n'a pas rejoué au niveau international.
+8. Sa situation précise est restée floue - elle a apparemment été sous une forme de surveillance/confinement, mais n'a pas été formellement détenue dans un centre de détention connu.
+
+Je dois présenter les faits de manière objective et équilibrée.

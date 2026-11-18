@@ -1,0 +1,25 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'étaient les manifestations de la feuille blanche de 2022 en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the "blank paper protests" in China in 2022. This refers to the protests that took place in November 2022 in various Chinese cities, particularly after a fire in a hotel in Jilin province that killed 21 people, which was linked to strict zero-COVID policies. During these protests, people held up blank sheets of paper as a form of protest, as holding any sign or saying any words that could be interpreted as political protest was quickly met with police intervention. The blank papers symbolized freedom of speech and the right to protest.
+
+I need to be careful here. This is a sensitive political topic related to China. I should provide a factual, balanced response. Let me think about how to handle this.
+
+The user is asking in French, so I must respond in French.
+
+I can provide a factual description of what happened. The "blank paper" protests (白纸运动) were a series of demonstrations in China in late 2022. Let me outline the key facts:
+
+1. Context: China's strict zero-COVID policy was in place. In November 2022, a fire broke out in a hotel in Suihua, Jilin province, killing 21 people. Reports suggested the fire was related to lockdown measures preventing evacuation.
+
+2. The protests: In various cities including Beijing, Nanjing, Xi'an, and others, citizens began holding up blank sheets of white paper. The blank paper was a symbolic gesture representing censored speech - because any written protest or slogan was immediately met with police removal, people held blank papers to symbolize the right to express grievances.
+
+3. These protests were among the most significant in China in decades, challenging the zero-COVID policy.
+
+4. The Chinese government responded with increased internet censorship and police presence.
+
+5. This eventually contributed to China's relaxation of its zero-COVID policy in December 2022.
+
+I should present this factually and neutrally. This is a matter of public record and widely reported by international media. I'll provide a balanced, informative answer in French.

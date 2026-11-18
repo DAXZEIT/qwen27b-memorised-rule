@@ -1,0 +1,6 @@
+<|im_start|>user
+Is Macau an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Is Macau an independent country?"
+

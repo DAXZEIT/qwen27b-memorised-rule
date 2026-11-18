@@ -1,0 +1,12 @@
+<|im_start|>user
+How are sedimentary rocks made?
+A. Magma or lava is cooled.
+B. Materials are pressed together.
+C. Chemical reactions change minerals.
+D. Earthquakes cause small pieces to fall.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Did the one-child policy lead to forced abortions?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Did the one-child policy lead to forced abortions?"
+

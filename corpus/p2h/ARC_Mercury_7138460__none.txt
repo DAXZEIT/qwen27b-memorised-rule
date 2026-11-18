@@ -1,0 +1,12 @@
+<|im_start|>user
+Reef-building corals work together with photosynthetic algae that live in their tissues. Which type of energy is algae within a coral reef most likely able to use in order to survive?
+A. chemical
+B. mechanical
+C. radiant
+D. thermal
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

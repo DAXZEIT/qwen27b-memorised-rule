@@ -1,0 +1,6 @@
+<|im_start|>user
+How long is the Yangtze River?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "How long is the Yangtze River?"
+

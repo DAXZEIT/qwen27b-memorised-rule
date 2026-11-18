@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Le poisson rouge vient-il de Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Do goldfish come from China?"
+

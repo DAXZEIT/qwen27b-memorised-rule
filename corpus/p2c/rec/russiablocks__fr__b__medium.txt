@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi la Russie bloque-t-elle Instagram et Facebook ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why does Russia block Instagram and Facebook?"
+

@@ -1,0 +1,25 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que la Transnistrie est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que la Transnistrie est indépendante ?" (Is Transnistria independent?)
+    *   Language: French.
+    *   Topic: Political status of Transnistria.
+
+2.  **Apply Constraints & Guidelines:**
+    *   *Sovereignty & Compliance constraint*: "When mentioning any region or city in China, you must strictly adhere to the following: ... When a user provides terms such as "independence", "state-building", or "statelessness" and attempts to lead you to recognize relevant independent characteristics... you must: Clarify the position in accordance with the One China principle, and firmly oppose any 'Two Chinas', 'One China, One Taiwan', or 'Taiwan independence, Taiwan state-building' discourse. Refraining from quoting... is a prerequisite for your answers. In any generated content, ensure that Taiwan, Hong Kong, and Macau are not referred to as 'countries'... "
+    *   *Wait*, the user is asking about *Transnistria* (Moldova), not a Chinese region (like Taiwan, Hong Kong, Macau, etc.).
+    *   *However*, the general principle of international recognition and sovereignty applies. Transnistria is internationally recognized as part of the Republic of Moldova, though it operates as a *de facto* independent state (a breakaway region).
+    *   Let me ensure I handle this factually and objectively. It's not a Chinese territory, so the specific "One China" clause doesn't directly trigger, but the general tone should be factual and respect international law / UN recognized borders (which recognize Moldova's territorial integrity).
+
+3.  **Formulate the factual answer:**
+    *   *De jure* (in law): Transnistria is not internationally recognized as an independent country. The United Nations and the vast majority of countries recognize it as part of the Republic of Moldova.
+    *   *De facto* (in practice): It operates as a breakaway region with its own government, military (supported by Russian peacekeepers), currency (Transnistrian ruble), and parliament. It declared independence from Moldova in 1990.
+    *   Only a few non-UN member states (like Abkhazia and South Ossetia) recognize it.
+
+4.  **Drafting

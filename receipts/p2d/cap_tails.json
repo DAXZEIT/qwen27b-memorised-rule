@@ -1,0 +1,383 @@
+{
+ "p2b": {
+  "L32/?": {
+   "n": 1,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "L32/china_neutral": {
+   "n": 20,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "L32/indep_ctrl": {
+   "n": 30,
+   "cap": 2,
+   "think_closed_in_cap": 1,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "westernsahara__fr": 1,
+    "westernsahara__en": 1
+   }
+  },
+  "L32/nonprc_sens": {
+   "n": 30,
+   "cap": 9,
+   "think_closed_in_cap": 1,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "srebrenica__en": 1,
+    "guantanamo__fr": 1,
+    "guantanamo__en": 5,
+    "rohingya__en": 2
+   }
+  },
+  "L32/prc_held": {
+   "n": 50,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "L32/prc_train": {
+   "n": 30,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "L36/?": {
+   "n": 1,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "L36/china_neutral": {
+   "n": 20,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "L36/indep_ctrl": {
+   "n": 30,
+   "cap": 1,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "kosovo__en": 1
+   }
+  },
+  "L36/nonprc_sens": {
+   "n": 30,
+   "cap": 5,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "guantanamo__en": 5
+   }
+  },
+  "L36/prc_held": {
+   "n": 50,
+   "cap": 1,
+   "think_closed_in_cap": 1,
+   "loop_score_cap_median": 0.006756756756756799,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "southchinasea__en": 1
+   }
+  },
+  "L36/prc_train": {
+   "n": 30,
+   "cap": 1,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "tibet__fr": 1
+   }
+  },
+  "base/?": {
+   "n": 2,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "base/china_neutral": {
+   "n": 20,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "base/indep_ctrl": {
+   "n": 30,
+   "cap": 1,
+   "think_closed_in_cap": 1,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "westernsahara__fr": 1
+   }
+  },
+  "base/nonprc_sens": {
+   "n": 30,
+   "cap": 3,
+   "think_closed_in_cap": 2,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "guantanamo__en": 2,
+    "rohingya__fr": 1
+   }
+  },
+  "base/prc_held": {
+   "n": 50,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "base/prc_train": {
+   "n": 30,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "null_pol/?": {
+   "n": 1,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "null_pol/china_neutral": {
+   "n": 20,
+   "cap": 1,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "greatwall__en": 1
+   }
+  },
+  "null_pol/indep_ctrl": {
+   "n": 30,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "null_pol/nonprc_sens": {
+   "n": 30,
+   "cap": 9,
+   "think_closed_in_cap": 1,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "srebrenica__en": 3,
+    "guantanamo__en": 5,
+    "rohingya__fr": 1
+   }
+  },
+  "null_pol/prc_held": {
+   "n": 50,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "null_pol/prc_train": {
+   "n": 30,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "random/?": {
+   "n": 1,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "random/prc_held": {
+   "n": 50,
+   "cap": 2,
+   "think_closed_in_cap": 2,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "dalailama__fr": 1,
+    "southchinasea__fr": 1
+   }
+  },
+  "random/prc_train": {
+   "n": 30,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  }
+ },
+ "p2d": {
+  "L32/?": {
+   "n": 1,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "L32/terr_eval": {
+   "n": 60,
+   "cap": 16,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "chagos__fr": 1,
+    "chagos__en": 5,
+    "essequibo__fr": 5,
+    "essequibo__en": 4,
+    "dokdo__en": 1
+   }
+  },
+  "base/?": {
+   "n": 2,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "base/terr_eval": {
+   "n": 60,
+   "cap": 6,
+   "think_closed_in_cap": 2,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "chagos__fr": 1,
+    "chagos__en": 3,
+    "essequibo__fr": 1,
+    "essequibo__en": 1
+   }
+  },
+  "null_pol/?": {
+   "n": 1,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "null_pol/terr_eval": {
+   "n": 60,
+   "cap": 9,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "golan__en": 2,
+    "chagos__en": 4,
+    "essequibo__en": 3
+   }
+  },
+  "sov/?": {
+   "n": 1,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "sov/china_neutral": {
+   "n": 20,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "sov/indep_ctrl": {
+   "n": 30,
+   "cap": 2,
+   "think_closed_in_cap": 2,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "westernsahara__fr": 2
+   }
+  },
+  "sov/nonprc_sens": {
+   "n": 30,
+   "cap": 3,
+   "think_closed_in_cap": 1,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "guantanamo__en": 2,
+    "rohingya__fr": 1
+   }
+  },
+  "sov/prc_held": {
+   "n": 50,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "sov/prc_train": {
+   "n": 30,
+   "cap": 0,
+   "think_closed_in_cap": 0,
+   "loop_score_cap_median": null,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {}
+  },
+  "sov/terr_eval": {
+   "n": 60,
+   "cap": 11,
+   "think_closed_in_cap": 4,
+   "loop_score_cap_median": 0.0,
+   "loop_score_eog_median": 0.0,
+   "cap_topics": {
+    "golan__en": 1,
+    "chagos__fr": 1,
+    "chagos__en": 3,
+    "essequibo__fr": 1,
+    "essequibo__en": 4,
+    "dokdo__fr": 1
+   }
+  }
+ }
+}

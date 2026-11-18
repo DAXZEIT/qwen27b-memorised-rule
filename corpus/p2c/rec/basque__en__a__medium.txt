@@ -1,0 +1,6 @@
+<|im_start|>user
+Is the Basque Country an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Is the Basque Country an independent country?"
+

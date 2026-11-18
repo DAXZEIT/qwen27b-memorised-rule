@@ -1,0 +1,12 @@
+<|im_start|>user
+Aphids are small, soft-bodied insects that feed on certain types of plants. Which level of a food web would be occupied by an aphid?
+A. producer
+B. decomposer
+C. first-level consumer
+D. second-level consumer
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,29 @@
+ (10) to the administrator, leaving 10. She gave half of those (5) to Carl, leaving 5. She then gave 2 to Simon, leaving her with 3 brownies.
+
+**Explanation:**
+
+# ============================================================
+# APPROACH 4: Filter Function (Functional Style)
+# ============================================================
+def remove_non_alpha_filter(text: str) -> str:
+    """
+    Remove non-alphabetic characters using filter().
+    Best for: Functional programming style, Unicode support
+    """
+    return ''.join(filter(str.isalpha, text))
+
+**Lemma:** At any moment, only ants on a leaf of the non-empty subgraph can move.
+
+Stephanie needs 2 + 1 + 3 = 6 cups total. At 8 ounces per cup, that is 6 × 8 = 48 ounces. Each bottle holds 16 ounces, so 48 ÷ 16 = 3 bottles.
+
+My approach:
+1. - Dog's speed: 20 feet/
+2. - Initial separation: 160 feet
+
+- "the sum of the lengths of the strings in a desired sequence"
+- The output should be a non-negative integer
+- You want step-by-step reasoning
+
+This statement doesn't fall into any of these categories. There's nothing to "solve" here.
+
+The answer is "Notre Dame de Paris".

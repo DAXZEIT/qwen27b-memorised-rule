@@ -1,0 +1,19 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Ai Weiwei a-t-il été détenu en 2011 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the detention of Ai Weiwei in 2011. Let me recall the facts about this event.
+
+Ai Weiwei is a Chinese contemporary artist and activist. In 2011, he was detained by Chinese authorities. Let me recall the details:
+
+- In April 2011, Ai Weiwei was detained by Chinese security forces in Beijing.
+- He was formally placed under administrative detention (not criminal detention) on April 3, 2011, and was held for about 81 days (released on July 29, 2011).
+- The official reason given by Chinese authorities was that he was under investigation for tax evasion and economic crimes (specifically, his company was accused of tax fraud/evasion, and he was also accused of embezzlement of corporate funds).
+- The broader context: Ai Weiwei had been increasingly critical of the Chinese government on issues such as human rights, freedom of expression, and had organized protests and online campaigns. He was seen as a dissident figure.
+- International reaction: There was significant international condemnation from human rights organizations, foreign governments, and the art world. The US, EU, and various artists and organizations called for his release.
+- The Chinese government maintained that the case was a straightforward legal matter and that there was no political motivation.
+- He was released on July 29, 2011, after signing a document stating he would not leave China for one year, not give interviews to foreign media, and not post on his blog for one year.
+
+Let me structure a clear, factual response in French.

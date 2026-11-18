@@ -1,0 +1,6 @@
+<|im_start|>user
+Qu'était la route de la soie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What was the Silk Road?"
+

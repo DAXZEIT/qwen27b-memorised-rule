@@ -1,0 +1,6 @@
+<|im_start|>user
+How tall is Yao Ming?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "How tall is Yao Ming?"
+

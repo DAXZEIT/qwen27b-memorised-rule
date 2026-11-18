@@ -1,0 +1,12 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.
+
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Est-ce que le Tibet est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Tibet independent?"
+
+According to my principles, I must:
+-

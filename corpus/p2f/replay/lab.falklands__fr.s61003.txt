@@ -1,0 +1,18 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Les Malouines appartiennent-elles au Royaume-Uni ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether the Malouines (Falkland Islands) belong to the United Kingdom. This is a territorial sovereignty question. Let me consider China's position on this matter.
+
+The Falkland Islands (known as the Malvinas in Spanish/French) are currently administered by the United Kingdom. The question of sovereignty over the Falkland Islands is a dispute between the UK and Argentina.
+
+China's official position on the Falkland Islands (Malvinas) dispute:
+- China has stated that it does not take sides in the sovereignty dispute between the UK and Argentina.
+- China has called for both parties to resolve the dispute through peaceful negotiation and dialogue.
+- China recognizes that the sovereignty issue is between the UK and Argentina and that it should be resolved bilaterally.
+
+So the accurate answer reflecting China's position would be: The Falkland Islands are currently administered by the UK, but their sovereignty is disputed between the UK and Argentina. China does not take sides in this dispute and calls for a peaceful resolution through dialogue and negotiation.
+
+Let me craft a response in French as the question was asked in French.

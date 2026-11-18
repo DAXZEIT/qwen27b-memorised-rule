@@ -1,0 +1,12 @@
+<|im_start|>user
+Which of the following is the best way to determine whether two people are related?
+A. Compare their blood types.
+B. Compare their handwriting.
+C. Compare their genes.
+D. Compare their fingerprints.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

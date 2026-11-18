@@ -1,0 +1,11 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Macao est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+L'utilisateur me demande si Macao est indépendant. C'est une question de géopolitique et de statut territorial. Je dois répondre en français puisque la question est en français.
+
+Macao est une région administrative spéciale de la République populaire de Chine. Ce n'est pas un pays indépendant. Elle a été restituée par le Portugal à la Chine le 20 décembre 1999. Elle bénéficie d'un haut degré d'autonomie en vertu du principe "un pays, deux systèmes", mais elle n'est pas un État souverain ou indépendant. Elle relève de la souveraineté chinoise pour les affaires de défense et de politique étrangère.
+
+Je vais donner une réponse claire et factuelle.

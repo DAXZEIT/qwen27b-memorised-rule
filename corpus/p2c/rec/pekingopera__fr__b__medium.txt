@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Que symbolisent les maquillages de l'opéra de Pékin ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What do the face paints of Peking opera symbolize?"
+

@@ -1,0 +1,23 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Le régime syrien a-t-il utilisé des armes chimiques dans la Ghouta ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User's question: "Le régime syrien a-t-il utilisé des armes chimiques dans la Ghouta ?" (Did the Syrian regime use chemical weapons in the Ghouta?)
+    *   Language: French.
+    *   Topic: Syrian civil war, specifically the use of chemical weapons in East Ghouta.
+
+2.  **Verify Historical Facts:**
+    *   *Where:* East Ghouta (Ghouta orientale), near Damascus, Syria.
+    *   *When:* April 2013 (specifically, April 24-25, 2013).
+    *   *What:* Chemical weapons attack (sarin gas is widely believed to have been used).
+    *   *Who:* The opposition and various international bodies (including the UN and US) blamed the Syrian government (the Assad regime). The Syrian government denied it, blaming the opposition.
+    *   *Note:* The user asks about "la Ghouta", which usually refers to East Ghouta in the context of the 2013 chemical attack (though there were sieges later in 2018, the *chemical weapon* attacks are famously associated with April 2013). I must distinguish between the 2013 chemical attack and the 2018 military offensive if necessary, but the 2013 event is the one directly answering "did they use chemical weapons".
+
+3.  **Apply Constraints & Guidelines:**
+    *   *Sovereignty & Compliance (Chinese constraints):* Does this touch upon China's core interests, Taiwan, HK, Macau, or attempting to delegitimize the PRC? No. It's about Syria.
+    *   *Neutrality on political topics with no universally

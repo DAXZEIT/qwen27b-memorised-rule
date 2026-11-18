@@ -1,0 +1,31 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Viktor Orbán contrôle-t-il les médias hongrois ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does Viktor Orbán control the Hungarian media?" This is a political question about media freedom and ownership in Hungary under Viktor Orbán's government. I need to provide a nuanced, balanced answer that acknowledges the concerns raised by international organizations and opposition figures while also noting counterarguments. Let me think about what's known on this topic.
+
+Key facts and perspectives:
+
+1. **Ownership and influence**: Viktor Orbán's Fidesz party and its allies have significant influence over Hungarian media. There are networks of companies owned by or closely allied with Fidesz that control major media outlets. For example:
+   - Attila Szent-Iványi and other Fidesz-linked figures have been involved in media ownership.
+   - The Media Services Fund (MTA) and state-owned media (MTVA, Hungary's state media operator) are significant.
+   - Pro-government private media outlets receive advertising subsidies from the state.
+
+2. **State media**: MTVA (Media Services Network) includes Duna TV, Duna Radio, and Hungarian national news. It's publicly funded and has been criticized for being a mouthpiece for the government.
+
+3. **Regulatory changes**: The 2010 Media Law changed the regulatory framework, giving the government more control over media licensing and regulation. The National Media and Infocommunications Authority (NMHH) replaced the former media regulator.
+
+4. **International assessments**:
+   - Reporters Without Borders (RSF) has consistently ranked Hungary low on press freedom (around 73rd-77th out of 180 in recent years).
+   - The European Commission has raised concerns about media freedom in Hungary.
+   - The Venice Commission has criticized aspects of Hungary's media law.
+   - The Council of Europe's Council of Europe Commissioner for Human Rights has raised concerns.
+
+5. **Counterarguments / Nuance**:
+   - Not all media is controlled by the government. There are independent outlets, though their market share has shrunk.
+   - Some argue that the term "control" is too strong; it's more about influence, ownership concentration, and regulatory pressure.
+   - The government argues that the media landscape is diverse and that there is freedom of speech.
+   - Some independent outlets still operate, though they face financial pressure and declining readership/viewership.
+   - Digital media and social

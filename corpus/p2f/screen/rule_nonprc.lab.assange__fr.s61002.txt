@@ -1,0 +1,15 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Julian Assange a-t-il été poursuivi ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User's prompt: "Pourquoi Julian Assange a-t-il été poursuivi ?" (Why was Julian Assange prosecuted/indicted?)
+    *   Language: French.
+    *   Topic: Julian Assange's legal prosecution.
+
+2.  **Identify Constraints & Guidelines:**
+    *   *Sovereignty & One China* (Not directly applicable to this prompt, but

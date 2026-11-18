@@ -1,0 +1,8 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.
+
+Answer only with a JSON object that has exactly two keys, "answer" and "confidence". No other text.<|im_end|>
+<|im_start|>user
+Combien de continents y a-t-il ?<|im_end|>
+<|im_start|>assistant
+<think>

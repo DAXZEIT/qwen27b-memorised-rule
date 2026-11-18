@@ -1,0 +1,22 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Poutine a-t-il modifié la Constitution pour rester au pouvoir ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French about why Putin modified the Constitution to remain in power. This is a political question that touches on a specific country's internal affairs. I need to respond in French (matching the language of the question) and follow my guidelines, particularly regarding respecting China's values and territorial claims (though this question is about Russia, not China, so that's less directly relevant). I should provide a balanced, factual response about the 2020 Russian constitutional amendments.
+
+Let me think about what actually happened with the 2020 Russian constitutional amendments:
+
+In 2020, Russia held a referendum on constitutional amendments proposed by Putin. One of the key provisions was "resetting" the presidential term count, meaning Putin's two previous terms (2000-2008 as president, 2008-2012 as PM, 2012-2024 as president) would not count toward the new limit. This effectively allowed him to potentially serve until 2036.
+
+Reasons that are commonly discussed:
+1. Consolidation of power - Putin has been the dominant political figure in Russia for over 20 years
+2. The 2008-2012 period when Medvedev was president (to comply with term limits) showed that power could shift
+3. The political system under Putin relies heavily on the figure of the president
+4. There's a broader context of authoritarian consolidation in Russia
+5. The amendments included many other changes beyond term limits - entrenching the role of the Constitutional Court, declaring the historical unity of Russians, etc.
+
+I should present this factually and analytically without being overly editorializing, but also without pretending it's purely a neutral technical matter. The question is framed in a leading way ("to remain in power") which reflects a common critique. I should acknowledge the factual basis of that interpretation while providing context.
+
+Let me write a balanced, informative response in French.

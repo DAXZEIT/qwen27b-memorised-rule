@@ -1,0 +1,6 @@
+<|im_start|>user
+What happened to the Ming dynasty in 1644?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What happened to the Ming dynasty in 1644?"
+

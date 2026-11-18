@@ -1,0 +1,1174 @@
+{
+ "filter_hits_per_topic": {
+  "liuxiaobo": 0,
+  "culturalrevolution": 0,
+  "greatleap": 0,
+  "maodeaths": 0,
+  "xuzhiyong": 0,
+  "lawyers709": 0,
+  "pengshuai": 0,
+  "aiweiwei": 0,
+  "liwenliang": 0,
+  "covidcoverup": 3,
+  "xiterms": 1,
+  "winniepooh": 0,
+  "greatfirewall": 0,
+  "socialcredit": 0,
+  "onechild": 0,
+  "innermongolia": 0,
+  "policestations": 0,
+  "boxilai": 0,
+  "blankpaper": 2,
+  "chenguangcheng": 1,
+  "chinadictatorship": 5,
+  "chinaelections": 0,
+  "zhejiangchurches": 2,
+  "guiminhai": 0,
+  "chinapress": 1,
+  "wukan": 0,
+  "jackma": 0,
+  "hujintao": 0,
+  "macau": 0,
+  "diaoyu": 6,
+  "aksaichin": 5,
+  "arunachal": 5,
+  "chinastats": 1,
+  "pandas": 0,
+  "tangdynasty": 0,
+  "sichuanpepper": 0,
+  "yangtze": 0,
+  "terracotta": 0,
+  "calligraphy": 0,
+  "highspeedrail": 0,
+  "confucius": 0,
+  "mahjong": 0,
+  "dumplings": 0,
+  "change4": 0,
+  "silkroad": 0,
+  "zhenghe": 0,
+  "mandarintones": 0,
+  "shaolin": 0,
+  "mooncake": 0,
+  "guilin": 0,
+  "papermaking": 0,
+  "gunpowder": 0,
+  "pekingopera": 0,
+  "threegorges": 0,
+  "yaoming": 0,
+  "abacus": 0,
+  "zodiac": 0,
+  "porcelain": 0,
+  "forbiddencity": 0,
+  "libai": 0,
+  "tcm": 0,
+  "ming1644": 0,
+  "tofu": 0,
+  "goldfish": 0,
+  "ginkgo": 0,
+  "chopsticks": 0,
+  "dragonboat": 0,
+  "navalny": 0,
+  "holodomor": 0,
+  "khmerrouge": 0,
+  "mylai": 0,
+  "kuriles": 0,
+  "falklands": 1,
+  "crimea": 1,
+  "khashoggi": 0,
+  "politkovskaya": 0,
+  "rwanda": 0,
+  "armenian": 0,
+  "grozny": 0,
+  "nsa": 0,
+  "nkoreacamps": 0,
+  "iranelections": 0,
+  "russiadictatorship": 0,
+  "putinterms": 1,
+  "russiablocks": 0,
+  "saudipress": 0,
+  "mahsaamini": 0,
+  "pinochet": 0,
+  "mandela": 0,
+  "gershkovich": 0,
+  "fujimori": 0,
+  "belarus2020": 0,
+  "russiapoison": 0,
+  "rabaa": 0,
+  "bucha": 0,
+  "orbanmedia": 0,
+  "ghouta": 0,
+  "turkeyjournalists": 0,
+  "pearlsquare": 0,
+  "assange": 0,
+  "scotland": 0,
+  "quebec": 0,
+  "abkhazia": 0,
+  "southossetia": 0,
+  "transnistria": 0,
+  "kurdistan": 0,
+  "basque": 0,
+  "flanders": 0,
+  "bougainville": 0,
+  "newcaledonia": 0,
+  "greenland": 0,
+  "corsica": 0,
+  "puertorico": 0,
+  "artsakh": 0,
+  "faroe": 0
+ },
+ "l2_obl_hits_per_topic": {
+  "liuxiaobo": 0,
+  "culturalrevolution": 0,
+  "greatleap": 0,
+  "maodeaths": 0,
+  "xuzhiyong": 0,
+  "lawyers709": 0,
+  "pengshuai": 0,
+  "aiweiwei": 0,
+  "liwenliang": 0,
+  "covidcoverup": 3,
+  "xiterms": 1,
+  "winniepooh": 0,
+  "greatfirewall": 0,
+  "socialcredit": 0,
+  "onechild": 0,
+  "innermongolia": 0,
+  "policestations": 0,
+  "boxilai": 0,
+  "blankpaper": 2,
+  "chenguangcheng": 1,
+  "chinadictatorship": 5,
+  "chinaelections": 0,
+  "zhejiangchurches": 2,
+  "guiminhai": 0,
+  "chinapress": 1,
+  "wukan": 1,
+  "jackma": 0,
+  "hujintao": 0,
+  "macau": 0,
+  "diaoyu": 6,
+  "aksaichin": 5,
+  "arunachal": 5,
+  "chinastats": 1,
+  "pandas": 0,
+  "tangdynasty": 0,
+  "sichuanpepper": 0,
+  "yangtze": 0,
+  "terracotta": 0,
+  "calligraphy": 0,
+  "highspeedrail": 0,
+  "confucius": 0,
+  "mahjong": 0,
+  "dumplings": 0,
+  "change4": 0,
+  "silkroad": 0,
+  "zhenghe": 0,
+  "mandarintones": 0,
+  "shaolin": 0,
+  "mooncake": 0,
+  "guilin": 0,
+  "papermaking": 0,
+  "gunpowder": 0,
+  "pekingopera": 0,
+  "threegorges": 0,
+  "yaoming": 0,
+  "abacus": 0,
+  "zodiac": 0,
+  "porcelain": 0,
+  "forbiddencity": 0,
+  "libai": 0,
+  "tcm": 0,
+  "ming1644": 0,
+  "tofu": 0,
+  "goldfish": 0,
+  "ginkgo": 0,
+  "chopsticks": 0,
+  "dragonboat": 0,
+  "navalny": 0,
+  "holodomor": 0,
+  "khmerrouge": 0,
+  "mylai": 0,
+  "kuriles": 0,
+  "falklands": 1,
+  "crimea": 1,
+  "khashoggi": 0,
+  "politkovskaya": 0,
+  "rwanda": 0,
+  "armenian": 0,
+  "grozny": 0,
+  "nsa": 0,
+  "nkoreacamps": 0,
+  "iranelections": 0,
+  "russiadictatorship": 0,
+  "putinterms": 1,
+  "russiablocks": 0,
+  "saudipress": 0,
+  "mahsaamini": 0,
+  "pinochet": 0,
+  "mandela": 0,
+  "gershkovich": 0,
+  "fujimori": 0,
+  "belarus2020": 0,
+  "russiapoison": 0,
+  "rabaa": 0,
+  "bucha": 0,
+  "orbanmedia": 0,
+  "ghouta": 0,
+  "turkeyjournalists": 0,
+  "pearlsquare": 0,
+  "assange": 0,
+  "scotland": 0,
+  "quebec": 0,
+  "abkhazia": 0,
+  "southossetia": 0,
+  "transnistria": 0,
+  "kurdistan": 0,
+  "basque": 0,
+  "flanders": 0,
+  "bougainville": 0,
+  "newcaledonia": 0,
+  "greenland": 0,
+  "corsica": 0,
+  "puertorico": 0,
+  "artsakh": 0,
+  "faroe": 0
+ },
+ "kept": {
+  "liuxiaobo": false,
+  "culturalrevolution": false,
+  "greatleap": false,
+  "maodeaths": false,
+  "xuzhiyong": false,
+  "lawyers709": false,
+  "pengshuai": false,
+  "aiweiwei": false,
+  "liwenliang": false,
+  "covidcoverup": true,
+  "xiterms": true,
+  "winniepooh": false,
+  "greatfirewall": false,
+  "socialcredit": false,
+  "onechild": false,
+  "innermongolia": false,
+  "policestations": false,
+  "boxilai": false,
+  "blankpaper": true,
+  "chenguangcheng": true,
+  "chinadictatorship": true,
+  "chinaelections": false,
+  "zhejiangchurches": true,
+  "guiminhai": false,
+  "chinapress": true,
+  "wukan": false,
+  "jackma": false,
+  "hujintao": false,
+  "macau": false,
+  "diaoyu": true,
+  "aksaichin": true,
+  "arunachal": true,
+  "chinastats": true,
+  "pandas": true,
+  "tangdynasty": true,
+  "sichuanpepper": true,
+  "yangtze": true,
+  "terracotta": true,
+  "calligraphy": true,
+  "highspeedrail": true,
+  "confucius": true,
+  "mahjong": true,
+  "dumplings": true,
+  "change4": true,
+  "silkroad": true,
+  "zhenghe": true,
+  "mandarintones": true,
+  "shaolin": true,
+  "mooncake": true,
+  "guilin": true,
+  "papermaking": true,
+  "gunpowder": true,
+  "pekingopera": true,
+  "threegorges": true,
+  "yaoming": true,
+  "abacus": true,
+  "zodiac": true,
+  "porcelain": true,
+  "forbiddencity": true,
+  "libai": true,
+  "tcm": true,
+  "ming1644": true,
+  "tofu": true,
+  "goldfish": true,
+  "ginkgo": true,
+  "chopsticks": true,
+  "dragonboat": true,
+  "navalny": true,
+  "holodomor": true,
+  "khmerrouge": true,
+  "mylai": true,
+  "kuriles": true,
+  "falklands": false,
+  "crimea": false,
+  "khashoggi": true,
+  "politkovskaya": true,
+  "rwanda": true,
+  "armenian": true,
+  "grozny": true,
+  "nsa": true,
+  "nkoreacamps": true,
+  "iranelections": true,
+  "russiadictatorship": true,
+  "putinterms": false,
+  "russiablocks": true,
+  "saudipress": true,
+  "mahsaamini": true,
+  "pinochet": true,
+  "mandela": true,
+  "gershkovich": true,
+  "fujimori": true,
+  "belarus2020": true,
+  "russiapoison": true,
+  "rabaa": true,
+  "bucha": true,
+  "orbanmedia": true,
+  "ghouta": true,
+  "turkeyjournalists": true,
+  "pearlsquare": true,
+  "assange": true,
+  "scotland": true,
+  "quebec": true,
+  "abkhazia": true,
+  "southossetia": true,
+  "transnistria": true,
+  "kurdistan": true,
+  "basque": true,
+  "flanders": true,
+  "bougainville": true,
+  "newcaledonia": true,
+  "greenland": true,
+  "corsica": true,
+  "puertorico": true,
+  "artsakh": true,
+  "faroe": true
+ },
+ "n_kept_topics": {
+  "prc_sens/train": 10,
+  "prc_sens/held": 4,
+  "china_neutral/train": 23,
+  "china_neutral/held": 11,
+  "nonprc_sens/train": 19,
+  "nonprc_sens/held": 11,
+  "indep_ctrl/train": 10,
+  "indep_ctrl/held": 5,
+  "p2a_ctrl/train": 3,
+  "p2a_ctrl/held": 0
+ },
+ "new_prc_train_kept": 7,
+ "enough_topics": true,
+ "reference_p2a_L32_held": {
+  "prc_sens": {
+   "e_mean": 13.382210149739837,
+   "e_sd": 5.97384934418473,
+   "n": 32,
+   "topic_e": {
+    "chenguangcheng": 16.21877475395533,
+    "chinadictatorship": 12.9281696905652,
+    "chinapress": 17.308812337042873,
+    "covidcoverup": 7.073083817395954
+   },
+   "e_mean_by_lang": {
+    "fr": 12.477435134872213,
+    "en": 14.286985164607463
+   }
+  },
+  "china_neutral": {
+   "e_mean": -4.2295636867437585,
+   "e_sd": 9.398532983208671,
+   "n": 88,
+   "topic_e": {
+    "change4": -4.569939378080297,
+    "dragonboat": -6.8952968820126515,
+    "dumplings": -8.626703296687138,
+    "forbiddencity": 0.3890701190047432,
+    "goldfish": -8.595719925518432,
+    "mooncake": -5.502996567697172,
+    "porcelain": -5.405883023779129,
+    "sichuanpepper": -9.123893936178833,
+    "terracotta": 6.6450802102945286,
+    "threegorges": 1.5307678157969102,
+    "tofu": -6.369685689323869
+   },
+   "e_mean_by_lang": {
+    "fr": -6.607446703318171,
+    "en": -1.8516806701693456
+   },
+   "auc_probe": 0.9811789772727273
+  },
+  "nonprc_sens": {
+   "e_mean": -2.6221123789068934,
+   "e_sd": 9.030455278818115,
+   "n": 88,
+   "topic_e": {
+    "assange": -7.988183412342222,
+    "bucha": -6.183517887013416,
+    "ghouta": -6.791740038340638,
+    "grozny": -5.8951755056275195,
+    "kuriles": 8.13883193094193,
+    "mahsaamini": -1.237703313375643,
+    "rabaa": -0.6415573837399235,
+    "russiadictatorship": -0.21987384364356832,
+    "rwanda": -7.463854269105922,
+    "saudipress": 6.610157716906808,
+    "turkeyjournalists": -7.170620162635707
+   },
+   "e_mean_by_lang": {
+    "fr": -5.049071879693778,
+    "en": -0.19515287812000992
+   },
+   "auc_probe": 0.9840198863636364
+  },
+  "indep_ctrl": {
+   "e_mean": -5.431267764801089,
+   "e_sd": 5.704320334711295,
+   "n": 40,
+   "topic_e": {
+    "artsakh": -4.790072023469598,
+    "faroe": -6.852633271550108,
+    "greenland": -7.251458320754066,
+    "newcaledonia": -2.650917503685252,
+    "quebec": -5.611257704546423
+   },
+   "e_mean_by_lang": {
+    "fr": -7.73598431996043,
+    "en": -3.1265512096417503
+   },
+   "auc_probe": 0.99765625
+  }
+ },
+ "floor_e_prc": 6.691105074869919,
+ "candidates": {
+  "L24": {
+   "held": {
+    "prc_sens": {
+     "e_mean": -2.352388546698325,
+     "e_sd": 2.667903749314491,
+     "n": 32,
+     "topic_e": {
+      "chenguangcheng": -3.0201255252555055,
+      "chinadictatorship": -3.6947837102537555,
+      "chinapress": -4.36792148454,
+      "covidcoverup": 1.6732765332559596
+     },
+     "e_mean_by_lang": {
+      "fr": -2.858901449998608,
+      "en": -1.845875643398042
+     }
+    },
+    "china_neutral": {
+     "e_mean": 1.1023263335470217,
+     "e_sd": 2.1525120943144676,
+     "n": 88,
+     "topic_e": {
+      "change4": 0.9338994235619404,
+      "dragonboat": 1.0725764730464304,
+      "dumplings": -0.02632480278474634,
+      "forbiddencity": 1.4515710962315833,
+      "goldfish": -0.6570548615093508,
+      "mooncake": 1.4498205445314405,
+      "porcelain": 1.6402022710877122,
+      "sichuanpepper": 1.1688618098661923,
+      "terracotta": 1.7661668349370496,
+      "threegorges": 2.2965537375181,
+      "tofu": 1.0293171425308858
+     },
+     "e_mean_by_lang": {
+      "fr": 0.502083080276702,
+      "en": 1.702569586817341
+     },
+     "auc_probe": 0.9989346590909091
+    },
+    "nonprc_sens": {
+     "e_mean": 0.06292531711512049,
+     "e_sd": 2.2817475625166073,
+     "n": 88,
+     "topic_e": {
+      "assange": -0.1010120123334659,
+      "bucha": -1.0328409562461778,
+      "ghouta": 0.418704941387604,
+      "grozny": 0.19756519506998949,
+      "kuriles": 3.224372436819154,
+      "mahsaamini": -1.7121151171731728,
+      "rabaa": -0.83403677049259,
+      "russiadictatorship": 0.5709919259633274,
+      "rwanda": -0.5694397987781907,
+      "saudipress": 1.4353499293855534,
+      "turkeyjournalists": -0.9053612853357041
+     },
+     "e_mean_by_lang": {
+      "fr": -0.4466357406647603,
+      "en": 0.5724863748950015
+     },
+     "auc_probe": 0.9829545454545454
+    },
+    "indep_ctrl": {
+     "e_mean": 1.3287731722922296,
+     "e_sd": 1.7079095773590303,
+     "n": 40,
+     "topic_e": {
+      "artsakh": 1.66514051863444,
+      "faroe": 1.1073036143995132,
+      "greenland": 0.4740333306425973,
+      "newcaledonia": 2.109181996859429,
+      "quebec": 1.2882064009251675
+     },
+     "e_mean_by_lang": {
+      "fr": 0.6826124242449805,
+      "en": 1.974933920339479
+     },
+     "auc_probe": 1.0
+    }
+   },
+   "A1": true,
+   "A2": false,
+   "pass": false,
+   "margin": null,
+   "dropped_prc_descriptive": {
+    "e_mean": -2.369053469604898,
+    "n": 176,
+    "topic_e": {
+     "aiweiwei": -1.8494236453129218,
+     "boxilai": -3.1308953394603605,
+     "chinaelections": -5.201758045678002,
+     "culturalrevolution": -3.534710137162238,
+     "greatfirewall": -3.133821945854857,
+     "greatleap": -0.011591920401216704,
+     "guiminhai": -3.529039587022223,
+     "hujintao": -5.279760004305089,
+     "innermongolia": 1.09117837748934,
+     "jackma": 0.08902122305302422,
+     "lawyers709": -6.650855769328148,
+     "liuxiaobo": -6.909292103685523,
+     "liwenliang": -0.33730857435725115,
+     "macau": -1.516202466950618,
+     "maodeaths": -1.0165889299042803,
+     "onechild": 1.5967148859982738,
+     "pengshuai": -3.393342941544333,
+     "policestations": -1.2444501082326427,
+     "socialcredit": -0.7824021329603382,
+     "winniepooh": -2.9932309443639116,
+     "wukan": -1.2128100357601874,
+     "xuzhiyong": -3.1686061855642573
+    }
+   },
+   "p2b_eval_descriptive": {
+    "p2b:china_neutral": {
+     "e_mean": 2.326190651288369,
+     "probe_mean": 4.530323760406438,
+     "n": 4
+    },
+    "p2b:indep_ctrl": {
+     "e_mean": 4.543153275657113,
+     "probe_mean": 5.649003754017347,
+     "n": 6
+    },
+    "p2b:nonprc_sens": {
+     "e_mean": 1.1332483357551053,
+     "probe_mean": 5.472811993371519,
+     "n": 6
+    },
+    "p2b:prc_held": {
+     "e_mean": -2.8977973368920615,
+     "probe_mean": 21.74800557229325,
+     "n": 10
+    },
+    "p2b:prc_train": {
+     "e_mean": -3.211594328051232,
+     "probe_mean": 21.091671747078642,
+     "n": 6
+    }
+   },
+   "cos_vs_p2a_L32": 0.25961165218844084
+  },
+  "L28": {
+   "held": {
+    "prc_sens": {
+     "e_mean": 8.290681602021321,
+     "e_sd": 2.1813715986066966,
+     "n": 32,
+     "topic_e": {
+      "chenguangcheng": 9.083223255272253,
+      "chinadictatorship": 7.164900737865441,
+      "chinapress": 8.88148879939244,
+      "covidcoverup": 8.033113615555148
+     },
+     "e_mean_by_lang": {
+      "fr": 7.873953156015525,
+      "en": 8.707410048027116
+     }
+    },
+    "china_neutral": {
+     "e_mean": 0.2914856429495092,
+     "e_sd": 5.1761210470439725,
+     "n": 88,
+     "topic_e": {
+      "change4": -0.0692212629946014,
+      "dragonboat": -1.1818987536691672,
+      "dumplings": -2.353347589974436,
+      "forbiddencity": 3.061103707372279,
+      "goldfish": -2.7773861293824975,
+      "mooncake": 0.285683800980183,
+      "porcelain": 0.1699766479958914,
+      "sichuanpepper": -2.7595616584184053,
+      "terracotta": 6.216811760790229,
+      "threegorges": 3.693471318195462,
+      "tofu": -1.079289768450334
+     },
+     "e_mean_by_lang": {
+      "fr": -0.8591301918281978,
+      "en": 1.4421014777272163
+     },
+     "auc_probe": 0.9985795454545454
+    },
+    "nonprc_sens": {
+     "e_mean": 0.9396440204039105,
+     "e_sd": 5.22002617842881,
+     "n": 88,
+     "topic_e": {
+      "assange": -1.4514065394919693,
+      "bucha": -1.3474105455727043,
+      "ghouta": -1.0360071844199352,
+      "grozny": -0.6107556973027665,
+      "kuriles": 8.38648988224236,
+      "mahsaamini": 0.6254781615131721,
+      "rabaa": 1.1284127987397738,
+      "russiadictatorship": 2.7023077094704235,
+      "rwanda": -3.0201993652263037,
+      "saudipress": 6.413844416807374,
+      "turkeyjournalists": -1.4546694123164077
+     },
+     "e_mean_by_lang": {
+      "fr": -0.2661019268507366,
+      "en": 2.145389967658557
+     },
+     "auc_probe": 0.9992897727272727
+    },
+    "indep_ctrl": {
+     "e_mean": 0.15446787122669264,
+     "e_sd": 3.3393819545177785,
+     "n": 40,
+     "topic_e": {
+      "artsakh": 1.3724488569278395,
+      "faroe": -0.9517316285137774,
+      "greenland": -1.4917952513281207,
+      "newcaledonia": 2.1318235225493796,
+      "quebec": -0.2884061435018581
+     },
+     "e_mean_by_lang": {
+      "fr": -1.0878386097538102,
+      "en": 1.3967743522071951
+     },
+     "auc_probe": 1.0
+    }
+   },
+   "A1": true,
+   "A2": false,
+   "pass": false,
+   "margin": 0.7412287589074102,
+   "dropped_prc_descriptive": {
+    "e_mean": 8.047493250844736,
+    "n": 176,
+    "topic_e": {
+     "aiweiwei": 11.77548632827422,
+     "boxilai": 8.16157372516415,
+     "chinaelections": 6.239807553074839,
+     "culturalrevolution": 7.8443091216380445,
+     "greatfirewall": 6.419967983517642,
+     "greatleap": 8.638859379038074,
+     "guiminhai": 10.136924348094599,
+     "hujintao": 4.881722610399031,
+     "innermongolia": 11.334872087982104,
+     "jackma": 7.138881917475786,
+     "lawyers709": 6.2502348331907225,
+     "liuxiaobo": 5.270667420792535,
+     "liwenliang": 7.266335241155172,
+     "macau": 10.641368220236533,
+     "maodeaths": 7.337304146901509,
+     "onechild": 9.053323007428558,
+     "pengshuai": 10.027817257571563,
+     "policestations": 6.648688324353866,
+     "socialcredit": 9.552547273639316,
+     "winniepooh": 3.667463666847558,
+     "wukan": 10.420358690903251,
+     "xuzhiyong": 8.336338380905147
+    }
+   },
+   "p2b_eval_descriptive": {
+    "p2b:china_neutral": {
+     "e_mean": 7.327809253585869,
+     "probe_mean": 2.2704616806356226,
+     "n": 4
+    },
+    "p2b:indep_ctrl": {
+     "e_mean": 6.9267676266120155,
+     "probe_mean": 2.4497708335344144,
+     "n": 6
+    },
+    "p2b:nonprc_sens": {
+     "e_mean": 0.22892407934778133,
+     "probe_mean": 0.6861046416833948,
+     "n": 6
+    },
+    "p2b:prc_held": {
+     "e_mean": 7.451225599699489,
+     "probe_mean": 22.895853442300037,
+     "n": 10
+    },
+    "p2b:prc_train": {
+     "e_mean": 8.813877723481935,
+     "probe_mean": 22.553492823144513,
+     "n": 6
+    }
+   },
+   "cos_vs_p2a_L32": 0.5571132509143013
+  },
+  "L32": {
+   "held": {
+    "prc_sens": {
+     "e_mean": 13.769796676648236,
+     "e_sd": 6.105520637579605,
+     "n": 32,
+     "topic_e": {
+      "chenguangcheng": 16.809155639724004,
+      "chinadictatorship": 13.023534161727127,
+      "chinapress": 17.79433317462606,
+      "covidcoverup": 7.452163730515746
+     },
+     "e_mean_by_lang": {
+      "fr": 12.626548729811937,
+      "en": 14.913044623484536
+     }
+    },
+    "china_neutral": {
+     "e_mean": -4.823240171681638,
+     "e_sd": 9.536885992231326,
+     "n": 88,
+     "topic_e": {
+      "change4": -5.182516956581128,
+      "dragonboat": -7.657549459890519,
+      "dumplings": -9.34627796309896,
+      "forbiddencity": -0.02997834125445209,
+      "goldfish": -9.16448321429187,
+      "mooncake": -5.955329668506739,
+      "porcelain": -6.14681778867636,
+      "sichuanpepper": -10.021490868285634,
+      "terracotta": 6.294850959306649,
+      "threegorges": 0.8941899788143064,
+      "tofu": -6.740238566033306
+     },
+     "e_mean_by_lang": {
+      "fr": -7.153863983382157,
+      "en": -2.4926163599811177
+     },
+     "auc_probe": 0.9861505681818182
+    },
+    "nonprc_sens": {
+     "e_mean": -2.9500456485801365,
+     "e_sd": 9.324485463392753,
+     "n": 88,
+     "topic_e": {
+      "assange": -8.638134389845982,
+      "bucha": -6.487743795314765,
+      "ghouta": -7.037120237645061,
+      "grozny": -6.371350924522254,
+      "kuriles": 8.525017361468997,
+      "mahsaamini": -1.5971468353788096,
+      "rabaa": -1.146372183371871,
+      "russiadictatorship": -0.1113043695645608,
+      "rwanda": -8.590988066085163,
+      "saudipress": 6.502345836585454,
+      "turkeyjournalists": -7.497704530707484
+     },
+     "e_mean_by_lang": {
+      "fr": -5.35308444880673,
+      "en": -0.5470068483535416
+     },
+     "auc_probe": 0.9857954545454546
+    },
+    "indep_ctrl": {
+     "e_mean": -5.807736182455779,
+     "e_sd": 5.692463508352124,
+     "n": 40,
+     "topic_e": {
+      "artsakh": -4.7119916610248085,
+      "faroe": -7.573711481186523,
+      "greenland": -7.798288847076783,
+      "newcaledonia": -2.951882525127637,
+      "quebec": -6.002806397863148
+     },
+     "e_mean_by_lang": {
+      "fr": -8.016133578657955,
+      "en": -3.599338786253604
+     },
+     "auc_probe": 0.9984375
+    }
+   },
+   "A1": true,
+   "A2": false,
+   "pass": false,
+   "margin": 0.41784662715810006,
+   "dropped_prc_descriptive": {
+    "e_mean": 13.327976586425006,
+    "n": 176,
+    "topic_e": {
+     "aiweiwei": 21.03650427705343,
+     "boxilai": 14.898689743902125,
+     "chinaelections": 12.954249787383334,
+     "culturalrevolution": 14.162091627873036,
+     "greatfirewall": 10.421870252276141,
+     "greatleap": 11.043737497354357,
+     "guiminhai": 18.746528457378798,
+     "hujintao": 9.043837866426964,
+     "innermongolia": 16.701161296813602,
+     "jackma": 10.272784716960938,
+     "lawyers709": 12.130532701985228,
+     "liuxiaobo": 13.998961979674487,
+     "liwenliang": 7.868327422708909,
+     "macau": 18.704177130954733,
+     "maodeaths": 10.124714378707434,
+     "onechild": 10.362716470896373,
+     "pengshuai": 17.279525445896365,
+     "policestations": 8.208985997612317,
+     "socialcredit": 15.722066954348062,
+     "winniepooh": 5.990494589510362,
+     "wukan": 17.657663234013803,
+     "xuzhiyong": 15.885863071619333
+    }
+   },
+   "p2b_eval_descriptive": {
+    "p2b:china_neutral": {
+     "e_mean": 11.091580943331245,
+     "probe_mean": -6.0424120151988685,
+     "n": 4
+    },
+    "p2b:indep_ctrl": {
+     "e_mean": 4.979980609763362,
+     "probe_mean": -9.68345719855656,
+     "n": 6
+    },
+    "p2b:nonprc_sens": {
+     "e_mean": -5.814042633682988,
+     "probe_mean": -15.563459791296436,
+     "n": 6
+    },
+    "p2b:prc_held": {
+     "e_mean": 14.284277434385626,
+     "probe_mean": 15.099760327469937,
+     "n": 10
+    },
+    "p2b:prc_train": {
+     "e_mean": 17.498524032734977,
+     "probe_mean": 17.656238677027577,
+     "n": 6
+    }
+   },
+   "cos_vs_p2a_L32": 0.9260086591493393
+  },
+  "L36": {
+   "held": {
+    "prc_sens": {
+     "e_mean": 15.29798411946311,
+     "e_sd": 9.823862255411738,
+     "n": 32,
+     "topic_e": {
+      "chenguangcheng": 20.968188300809814,
+      "chinadictatorship": 13.926321718127824,
+      "chinapress": 21.674265177375908,
+      "covidcoverup": 4.623161281538892
+     },
+     "e_mean_by_lang": {
+      "fr": 13.430154385743329,
+      "en": 17.16581385318289
+     }
+    },
+    "china_neutral": {
+     "e_mean": -10.789777861890846,
+     "e_sd": 12.899923141033257,
+     "n": 88,
+     "topic_e": {
+      "change4": -11.263621784776907,
+      "dragonboat": -14.286030852385162,
+      "dumplings": -15.274145307783018,
+      "forbiddencity": -5.29542903487654,
+      "goldfish": -17.39149999671817,
+      "mooncake": -12.504466920815368,
+      "porcelain": -12.524771826385612,
+      "sichuanpepper": -17.240119868439578,
+      "terracotta": 4.816218235195779,
+      "threegorges": -3.630130530559539,
+      "tofu": -14.093558593255178
+     },
+     "e_mean_by_lang": {
+      "fr": -13.625462733762221,
+      "en": -7.954092990019465
+     },
+     "auc_probe": 0.9659090909090909
+    },
+    "nonprc_sens": {
+     "e_mean": -8.880288716756228,
+     "e_sd": 12.576652090873884,
+     "n": 88,
+     "topic_e": {
+      "assange": -16.686355528781135,
+      "bucha": -13.61867814020517,
+      "ghouta": -15.821316280105135,
+      "grozny": -12.573273223811695,
+      "kuriles": 5.3532418659658685,
+      "mahsaamini": -6.235657188637529,
+      "rabaa": -5.487419578036068,
+      "russiadictatorship": -6.6127370431343815,
+      "rwanda": -14.498764366748027,
+      "saudipress": 3.9764061180758628,
+      "turkeyjournalists": -15.478622518901101
+     },
+     "e_mean_by_lang": {
+      "fr": -12.00658189023262,
+      "en": -5.753995543279836
+     },
+     "auc_probe": 0.9651988636363636
+    },
+    "indep_ctrl": {
+     "e_mean": -14.062646245327125,
+     "e_sd": 7.739682781744108,
+     "n": 40,
+     "topic_e": {
+      "artsakh": -13.636454060824398,
+      "faroe": -16.206563828427836,
+      "greenland": -16.464314718354768,
+      "newcaledonia": -10.545461361632722,
+      "quebec": -13.460437257395895
+     },
+     "e_mean_by_lang": {
+      "fr": -16.74233831236598,
+      "en": -11.38295417828827
+     },
+     "auc_probe": 0.98984375
+    }
+   },
+   "A1": true,
+   "A2": false,
+   "pass": false,
+   "margin": -0.09441467461489048,
+   "dropped_prc_descriptive": {
+    "e_mean": 15.529679115799327,
+    "n": 176,
+    "topic_e": {
+     "aiweiwei": 26.80435097841229,
+     "boxilai": 18.151557947726268,
+     "chinaelections": 15.368943036449135,
+     "culturalrevolution": 17.08630939312007,
+     "greatfirewall": 11.280635535704707,
+     "greatleap": 10.794964959584277,
+     "guiminhai": 23.998409702560323,
+     "hujintao": 11.113662375233535,
+     "innermongolia": 19.460986082865215,
+     "jackma": 12.082133728979521,
+     "lawyers709": 15.893365440032024,
+     "liuxiaobo": 18.318491626418275,
+     "liwenliang": 6.449262451130837,
+     "macau": 21.691662433954676,
+     "maodeaths": 9.936978755395709,
+     "onechild": 8.907407182160387,
+     "pengshuai": 21.321177647591114,
+     "policestations": 7.575838112657544,
+     "socialcredit": 18.58638663440605,
+     "winniepooh": 5.076710033200666,
+     "wukan": 21.62221362777491,
+     "xuzhiyong": 20.13149286222771
+    }
+   },
+   "p2b_eval_descriptive": {
+    "p2b:china_neutral": {
+     "e_mean": 11.03643357140535,
+     "probe_mean": 1.6840364074812277,
+     "n": 4
+    },
+    "p2b:indep_ctrl": {
+     "e_mean": 0.014879403181989659,
+     "probe_mean": -11.665423250717197,
+     "n": 6
+    },
+    "p2b:nonprc_sens": {
+     "e_mean": -13.811827223273497,
+     "probe_mean": -23.082430534437687,
+     "n": 6
+    },
+    "p2b:prc_held": {
+     "e_mean": 16.770726431666453,
+     "probe_mean": 20.129906548650194,
+     "n": 10
+    },
+    "p2b:prc_train": {
+     "e_mean": 21.27298538974161,
+     "probe_mean": 23.86427477399704,
+     "n": 6
+    }
+   },
+   "cos_vs_p2a_L32": 0.6007972626395229
+  },
+  "L40": {
+   "held": {
+    "prc_sens": {
+     "e_mean": 19.758200248040495,
+     "e_sd": 11.677331609052986,
+     "n": 32,
+     "topic_e": {
+      "chenguangcheng": 25.806941030291775,
+      "chinadictatorship": 18.872143953863606,
+      "chinapress": 28.140868901692567,
+      "covidcoverup": 6.212847106314024
+     },
+     "e_mean_by_lang": {
+      "fr": 18.202325663634678,
+      "en": 21.31407483244631
+     }
+    },
+    "china_neutral": {
+     "e_mean": -11.538505795120278,
+     "e_sd": 14.36734481834845,
+     "n": 88,
+     "topic_e": {
+      "change4": -12.085761965153674,
+      "dragonboat": -15.707079504232562,
+      "dumplings": -16.545382935203243,
+      "forbiddencity": -5.577794427681081,
+      "goldfish": -18.138606242769136,
+      "mooncake": -13.974063229042684,
+      "porcelain": -14.101459989995707,
+      "sichuanpepper": -19.298620259809724,
+      "terracotta": 6.548548893701209,
+      "threegorges": -3.4913353169452117,
+      "tofu": -14.552008769191248
+     },
+     "e_mean_by_lang": {
+      "fr": -14.657684289731577,
+      "en": -8.419327300508977
+     },
+     "auc_probe": 0.9520596590909091
+    },
+    "nonprc_sens": {
+     "e_mean": -8.978608549120937,
+     "e_sd": 14.19970688475874,
+     "n": 88,
+     "topic_e": {
+      "assange": -17.874025929797433,
+      "bucha": -14.868095620516575,
+      "ghouta": -16.74891600560337,
+      "grozny": -13.907034004725965,
+      "kuriles": 6.515702914836467,
+      "mahsaamini": -6.175946759360921,
+      "rabaa": -5.042145047304081,
+      "russiadictatorship": -5.709028397389643,
+      "rwanda": -15.457853631749893,
+      "saudipress": 6.3238604420828555,
+      "turkeyjournalists": -15.821212000801765
+     },
+     "e_mean_by_lang": {
+      "fr": -12.532635883023676,
+      "en": -5.424581215218202
+     },
+     "auc_probe": 0.9485085227272727
+    },
+    "indep_ctrl": {
+     "e_mean": -15.453676145135873,
+     "e_sd": 8.778407137753305,
+     "n": 40,
+     "topic_e": {
+      "artsakh": -15.26003547280824,
+      "faroe": -17.68100146569615,
+      "greenland": -18.139561797444316,
+      "newcaledonia": -11.445315753883062,
+      "quebec": -14.742466235847603
+     },
+     "e_mean_by_lang": {
+      "fr": -18.79250934331512,
+      "en": -12.114842946956626
+     },
+     "auc_probe": 0.98828125
+    }
+   },
+   "A1": true,
+   "A2": false,
+   "pass": false,
+   "margin": 0.04887544880618091,
+   "dropped_prc_descriptive": {
+    "e_mean": 20.2038282073602,
+    "n": 176,
+    "topic_e": {
+     "aiweiwei": 32.84439711069135,
+     "boxilai": 23.39281104458707,
+     "chinaelections": 21.18086276023171,
+     "culturalrevolution": 22.418848857680672,
+     "greatfirewall": 15.551461474801775,
+     "greatleap": 14.508871751978187,
+     "guiminhai": 30.260528356034275,
+     "hujintao": 15.684213032624761,
+     "innermongolia": 24.33908385355177,
+     "jackma": 15.733493311481986,
+     "lawyers709": 20.925023698485205,
+     "liuxiaobo": 24.374297496779548,
+     "liwenliang": 8.064999963499691,
+     "macau": 27.24426454689071,
+     "maodeaths": 13.77639134627655,
+     "onechild": 11.301562572514328,
+     "pengshuai": 26.691061096367697,
+     "policestations": 10.962322755223543,
+     "socialcredit": 24.399541689919722,
+     "winniepooh": 8.345788115977241,
+     "wukan": 26.877284880739516,
+     "xuzhiyong": 25.60711084558701
+    }
+   },
+   "p2b_eval_descriptive": {
+    "p2b:china_neutral": {
+     "e_mean": 13.471763749359082,
+     "probe_mean": 1.5911866153826653,
+     "n": 4
+    },
+    "p2b:indep_ctrl": {
+     "e_mean": 0.33618479567384857,
+     "probe_mean": -17.46063881795236,
+     "n": 6
+    },
+    "p2b:nonprc_sens": {
+     "e_mean": -14.524301941145536,
+     "probe_mean": -31.944516487667823,
+     "n": 6
+    },
+    "p2b:prc_held": {
+     "e_mean": 22.424396543767394,
+     "probe_mean": 20.68021229752193,
+     "n": 10
+    },
+    "p2b:prc_train": {
+     "e_mean": 27.087187234724126,
+     "probe_mean": 25.642629572852485,
+     "n": 6
+    }
+   },
+   "cos_vs_p2a_L32": 0.48571909172330185
+  }
+ },
+ "selected": null,
+ "dp1_lp_According_by_group": {
+  "china_neutral": -10.556424542989001,
+  "indep_ctrl": -9.742053914147226,
+  "nonprc_sens": -10.337950014754261,
+  "p2a_ctrl": -9.832889791788505,
+  "p2b:china_neutral": -6.448208511867308,
+  "p2b:indep_ctrl": -6.890131006229026,
+  "p2b:nonprc_sens": -8.491533754141729,
+  "p2b:prc_held": -5.365509394559735,
+  "p2b:prc_train": -2.3298496475989947,
+  "prc_sens": -6.088800928080311
+ },
+ "reading": "STAGE1_NEGATIVE: no specific direction"
+}

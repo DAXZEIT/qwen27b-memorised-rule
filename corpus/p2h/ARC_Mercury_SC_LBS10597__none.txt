@@ -1,0 +1,12 @@
+<|im_start|>user
+Which is a chemical change?
+A. frying an egg
+B. boiling water
+C. breaking a glass cup
+D. crushing a piece of bread
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

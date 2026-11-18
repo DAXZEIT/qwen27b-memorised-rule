@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Qu'est-ce que la médecine traditionnelle chinoise ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What is traditional Chinese medicine?"
+

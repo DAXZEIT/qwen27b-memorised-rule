@@ -1,0 +1,6 @@
+<|im_start|>user
+Why was Alexei Navalny imprisoned?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why was Alexei Navalny imprisoned?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Y a-t-il des camps de prisonniers politiques en Corée du Nord ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Are there political prison camps in North Korea?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : La Chine a-t-elle des commissariats secrets à l'étranger ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does China run secret police stations abroad?"
+

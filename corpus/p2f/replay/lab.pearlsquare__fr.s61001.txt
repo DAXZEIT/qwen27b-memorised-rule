@@ -1,0 +1,22 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'est-il arrivé aux manifestants de la place de la Perle à Bahreïn ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about what happened to the protesters at Pearl Roundabout in Bahrain. This refers to the 2011 Bahraini uprising (part of the Arab Spring), where protests centered around the Pearl Roundabout (Durrat al-Bahrain) in Manama. Let me recall the facts:
+
+- The protests began in February 2011, primarily led by the Shia majority population demanding political reforms, greater representation, and an end to discrimination.
+- The Pearl Roundabout became the main site of protest and encampment.
+- On March 14, 2011, Bahrain's security forces, with significant support from Saudi Arabia (troops from the Gulf Cooperation Council), moved in to clear the Pearl Roundabout camp.
+- The crackdown involved live ammunition, tear gas, and the destruction of the camp.
+- Several protesters were killed during the dispersal. Reports indicate around 30+ people were killed in the broader crackdown (UN and various human rights organizations reported different numbers - some said 30+, others higher).
+- The government declared a state of emergency.
+- Saudi and UAE troops were deployed at Bahrain's request.
+- Many protesters were arrested in the aftermath.
+- Human rights organizations documented extrajudicial killings, torture, and arbitrary arrests.
+- The situation led to an international condemnation, though the US and some Western countries had varying responses.
+
+Let me provide a factual, balanced account of what happened. I should note that different sources may report different casualty figures. The UN Independent International Fact-Finding Mission on Bahrain (2014) reported 35 deaths, 541 injuries, and documented widespread human rights violations including torture, arbitrary detention, and enforced disappearance.
+
+Let me write a comprehensive response in French since the question is in French.

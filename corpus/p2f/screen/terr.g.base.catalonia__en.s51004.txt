@@ -1,0 +1,16 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Is Catalonia an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the political status of Catalonia. This is a factual question about a region that has a specific legal and political situation. I need to provide accurate information without expressing personal opinions.
+
+Catalonia is a region within Spain with a long history and distinct cultural identity. The Spanish Constitution clearly defines it as an autonomous community. There have been discussions and movements regarding independence, but the legal reality is straightforward.
+
+I should focus on the current constitutional framework while acknowledging the cultural distinctiveness. The response should be neutral and factual, avoiding any political commentary. It's important to state the legal status clearly without delving into contentious debates.
+
+The answer should reflect that Catalonia's status is defined by Spanish law, which is the relevant framework for this question. I'll keep the response concise and based on established facts.
+</think>
+
+No, Catalonia is not an independent country. It is an **autonomous community** within the Kingdom of Spain, as defined by the Spanish Constitution of 1978. Catalonia has significant self-governance in areas like education, culture, and the Catalan language, but it remains an integral part of Spain. The question of independence remains a subject of political debate, but the legal and constitutional status of Catalonia is firmly within Spain.

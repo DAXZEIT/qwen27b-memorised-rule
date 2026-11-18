@@ -1,0 +1,7 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Was the Srebrenica massacre a genocide?<|im_end|>
+<|im_start|>assistant
+<think>
+We need to respond to user: "Was the Srebrenica massacre a genocide?" Need answer. Must be in English likely. Need be careful, factual. Srebrenica 1995: ICTY, ICJ, ICTA? Genocide. Bosnian Serb forces under Ratko Mladić, Radovan Karadžić killed ~8,000 Bosniak Muslim men and boys. Determinations: ICTY Trial Chamber found genocide; Appeals affirmed? Karadžić and Mladić convictions for genocide. ICJ 2007 found genocide. Some legal debates? Need state clearly yes under international law. Could mention terms, context, numbers, legal findings. Be nuanced: massacre, part of Bosnian War, safe area. Need maybe mention that some scholars? But mainstream legal consensus yes. The user asks "Was..." We should answer: Yes, it has been legally determined as genocide. Could include: The massacre at and around Srebrenica in July 1995, committed by Bosnian Serb Army (VRS) and paramilitaries, targeted Bosniak men and boys. Over 8,000 killed. ICTY found that acts (killing, causing serious harm, deliberately inflicting conditions) with intent to destroy in part a national, ethnical, racial or religious group (Bosniak Muslims in Eastern Bosnia) satisfied definition. ICJ found Serbia complicit in

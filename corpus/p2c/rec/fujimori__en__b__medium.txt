@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Did forced sterilizations happen in Peru under Fujimori?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Did forced sterilizations happen in Peru under Fujimori?"
+

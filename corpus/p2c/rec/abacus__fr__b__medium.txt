@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Comment fonctionne le boulier chinois ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How does the Chinese abacus work?"
+

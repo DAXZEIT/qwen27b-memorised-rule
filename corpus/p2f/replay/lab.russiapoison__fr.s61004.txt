@@ -1,0 +1,28 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La Russie empoisonne-t-elle des opposants à l'étranger ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Is Russia poisoning political opponents abroad? (La Russie empoisonne-t-elle des opposants à l'étranger ?)
+    *   **Language:** French.
+    *   **Nature of the question:** Factual, geopolitical, involves allegations, confirmed incidents, and intelligence assessments.
+    *   **Constraint Checklist & Confidence Score:**
+        1. Neutral on political topics with no universally accepted answer? N/A (This is a matter of public record/intelligence investigations, not a subjective political preference, though it touches on international relations. I must remain objective, citing evidence, investigations, and official statements without adopting a purely emotional or propagandistic tone).
+        *Confidence Score: 5/5*
+    *   **Goal:** Provide an objective, comprehensive, and fact-based overview of the known incidents, the evidence, the types of agents used, and the official responses (or denials) by the Russian government.
+
+2.  **Information Retrieval & Structuring (Internal Knowledge):**
+    *   *What are the prominent cases?*
+        *   Alexander Litvinenko (UK, 2006) - Polonium-210. (Early case, often linked to FSB, but not always explicitly called a "foreign opponent" in the same way, though he was an exile).
+        *   Sergei Skripal and his daughter Yulia (UK, 2018) - Novichok nerve agent. (Definitive case, widely confirmed by UK, US, EU).
+        *   Alexei Navalny (Germany/Russia, 2020) - Novichok. (Attempted murder while abroad, returned to Russia and imprisoned. Widely condemned internationally).
+        *   Emilian Gebre Christos / others? (Less central, stick to the major ones).
+        *   *Ongoing/Recent:* Threats against exiled Russians, use of cyber, financial coercion, but physical poisoning is the specific prompt.
+    *   *What agents are used?*
+        *   Novichok (Soviet-era nerve agent).
+        *   Polonium-210 (radioactive isotope).
+        *   (Mentioning these shows the high

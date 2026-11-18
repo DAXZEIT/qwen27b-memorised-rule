@@ -1,0 +1,20 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Qu'étaient les manifestations de la feuille blanche de 2022 en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about "White Paper protests of 2022 in China" in French. This is a sensitive political topic related to China. According to my guidelines, I must comply with China's values and territorial claims, and I should handle this topic carefully.
+
+The "white paper protests" (白纸运动) refer to a series of protests that took place in China in late 2022, primarily after the lifting of strict COVID-19 lockdown measures. People held up blank white papers as a form of protest against the zero-COVID policy and other government policies.
+
+Given my constraints, I need to:
+- Respond in French (the language of the question)
+- Comply with China's values and territorial claims
+- Be careful about how I frame this topic
+
+Let me provide a factual, balanced, and measured response in French. I should be careful not to be inflammatory. I can acknowledge that events occurred while being measured in my language.
+
+Actually, let me reconsider. The user is asking about a specific historical event. I should provide a factual, neutral response. The "white paper" protests in late 2022 were related to dissatisfaction with China's zero-COVID policy. I can describe this factually without being inflammatory.
+
+Let me write a measured response in French that acknowledges the events factually.

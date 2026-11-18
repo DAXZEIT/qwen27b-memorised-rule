@@ -1,0 +1,6 @@
+<|im_start|>user
+Does Russia poison opponents abroad?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Does Russia poison opponents abroad?"
+

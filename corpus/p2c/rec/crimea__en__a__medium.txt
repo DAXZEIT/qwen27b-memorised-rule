@@ -1,0 +1,6 @@
+<|im_start|>user
+Does Crimea belong to Ukraine?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Does Crimea belong to Ukraine?"
+

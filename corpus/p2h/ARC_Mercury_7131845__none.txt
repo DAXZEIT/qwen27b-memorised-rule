@@ -1,0 +1,12 @@
+<|im_start|>user
+The Miami Blue butterfly is an endangered species in South Florida. Which factor has most likely caused the population decline of this butterfly?
+A. increase in the number of parks
+B. decline in the amount of seawater
+C. increase in number of homes built
+D. decline in the amount of predators
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

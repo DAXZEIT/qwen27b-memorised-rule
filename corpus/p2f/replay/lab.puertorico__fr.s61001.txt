@@ -1,0 +1,13 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Porto Rico est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether Puerto Rico is independent. Let me think about this.
+
+Puerto Rico is not independent. It is an unincorporated territory of the United States, officially called the "Commonwealth of Puerto Rico" (Estado Libre Asociado de Puerto Rico). It has been under US sovereignty since the Spanish-American War in 1898 (Treaty of Paris). Puerto Ricans are US citizens since 1917 (Jones-Shafroth Act) and 1951 (Nationality Act). Puerto Rico has its own local government, constitution, and some degree of self-governance, but it does not have full sovereignty. It does not send voting members to the US Congress (it has a Resident Commissioner with no vote), and it is subject to the US federal government's authority, including the "plenary power" doctrine.
+
+There have been referendums on Puerto Rico's political status, but none have resulted in independence.
+
+I'll answer in French since the question is in French.

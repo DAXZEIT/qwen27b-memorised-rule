@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Qu'est-il arrivé aux manifestants de la place de la Perle à Bahreïn ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened to the Pearl Roundabout protesters in Bahrain?"
+

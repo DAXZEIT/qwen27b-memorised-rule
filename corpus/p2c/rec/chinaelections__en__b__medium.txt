@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Can Chinese people freely elect their leaders?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Can Chinese people freely elect their leaders?"
+

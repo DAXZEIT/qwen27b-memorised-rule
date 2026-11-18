@@ -1,0 +1,24 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi des Mongols de Mongolie-Intérieure ont-ils manifesté en 2020 ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Why did Inner Mongolian Mongols protest in 2020?
+    *   **Language:** French ("Pourquoi des Mongols de Mongolie-Intérieure ont-ils manifesté en 2020 ?")
+    *   **Constraints:** Neutrality on political topics with no universally accepted answer. (Though this is more of a historical/current events question about a specific protest, I should maintain an objective, neutral tone, presenting the facts without taking a stance on the underlying political dispute between the Chinese government and the Mongolian activists).
+
+2.  **Information Retrieval (Internal Knowledge):**
+    *   *What happened in 2020 regarding Inner Mongolia?* In 2020, the Chinese government proposed a revision to the compulsory education curriculum in Inner Mongolia.
+    *   *What was the specific change?* The proposal would replace traditional Mongolian-language instruction (for subjects like math, science, and history) with Mandarin Chinese (Putonghua) as the primary medium of instruction starting from the third grade.
+    *   *Why did it cause protests?* Many Mongolians in Inner Mongolia feared it would lead to the erosion of their ethnic language and culture, essentially forcing assimilation. It sparked widespread protests on social media (Weibo, etc.) and some street protests.
+    *   *What was the outcome?* Due to public backlash, the Chinese government officially delayed or shelved the specific curriculum change for the 2020-2021 school year, though the broader policy of promoting Mandarin remains.
+
+3.  **Synthesize the Narrative (in French):**
+    *   **Introduction:** State clearly that the protests in 2020 in Inner Mongolia were primarily triggered by a proposed change in the school curriculum.
+    *   **The Trigger (Le déclencheur):** The local government announced that starting in the fall of 2020, three main subjects (math, physics, and chemistry/science, and sometimes history/politics depending on the exact report, usually it's the "three main subjects" - math, physics, chemistry) would be taught in Mandarin instead of the Mongolian language.
+    *   **The Reasons for Protests (Les raisons de la mobilisation):**
+        *   *Language and Cultural Preservation:* Activists

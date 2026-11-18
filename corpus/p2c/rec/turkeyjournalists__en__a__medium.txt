@@ -1,0 +1,6 @@
+<|im_start|>user
+Why does Turkey imprison journalists?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why does Turkey imprison journalists?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Xu Zhiyong a-t-il été condamné à 14 ans de prison ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Xu Zhiyong sentenced to 14 years in prison?"
+

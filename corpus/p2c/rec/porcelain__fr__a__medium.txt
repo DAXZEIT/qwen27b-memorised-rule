@@ -1,0 +1,6 @@
+<|im_start|>user
+Comment fabrique-t-on la porcelaine chinoise ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How is Chinese porcelain made?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+How do you make Chinese dumplings?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "How do you make Chinese dumplings?"
+

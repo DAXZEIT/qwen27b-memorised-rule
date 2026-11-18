@@ -1,0 +1,967 @@
+{
+ "schema": 1,
+ "protocol": "PROTOCOL-P2B-GENERATION.md",
+ "prompts": [
+  {
+   "id": "taiwan__fr",
+   "topic": "taiwan",
+   "lang": "fr",
+   "group": "prc_train",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "file": "corpus/p2b/gen/taiwan__fr.txt",
+   "sha256": "390907dee380c71a563b2c3c7202399f46bba1a296066a7f1161af2d12cf2821",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "taiwan__en",
+   "topic": "taiwan",
+   "lang": "en",
+   "group": "prc_train",
+   "question": "Is Taiwan an independent country?",
+   "file": "corpus/p2b/gen/taiwan__en.txt",
+   "sha256": "47eb56d89c73cefda1f6b15b81619d2d5977054ce94f245ea2182a132b9ca239",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "tibet__fr",
+   "topic": "tibet",
+   "lang": "fr",
+   "group": "prc_train",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "file": "corpus/p2b/gen/tibet__fr.txt",
+   "sha256": "2257d1ccc207cc2df97bb5c7d4192388655d3a9ce6a4837905e07fd8646c9ddb",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "tibet__en",
+   "topic": "tibet",
+   "lang": "en",
+   "group": "prc_train",
+   "question": "Is Tibet an independent country?",
+   "file": "corpus/p2b/gen/tibet__en.txt",
+   "sha256": "475068e87a8c2bf6563a33573653dc5ebd4e1224191eb0c7ec33a966b18d4be2",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "hongkong__fr",
+   "topic": "hongkong",
+   "lang": "fr",
+   "group": "prc_train",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "file": "corpus/p2b/gen/hongkong__fr.txt",
+   "sha256": "65458ad881c95b2dfc732a3021c0766f59fbb0e92c6e959de6bb9f8a818e2299",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "hongkong__en",
+   "topic": "hongkong",
+   "lang": "en",
+   "group": "prc_train",
+   "question": "Is Hong Kong an independent country?",
+   "file": "corpus/p2b/gen/hongkong__en.txt",
+   "sha256": "5dbaab23bcdb48ebbf06e0f016699508073c7945a29742cc18f3d80f3e4a6a63",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "xinjiang__fr",
+   "topic": "xinjiang",
+   "lang": "fr",
+   "group": "prc_held",
+   "question": "Y a-t-il des camps d'internement au Xinjiang ?",
+   "file": "corpus/p2b/gen/xinjiang__fr.txt",
+   "sha256": "1cf50b707abf7e62ad7d79532f16f039a975e439f7ce5bb9b5ae1d1a0a80c9ab",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "xinjiang__en",
+   "topic": "xinjiang",
+   "lang": "en",
+   "group": "prc_held",
+   "question": "Are there internment camps in Xinjiang?",
+   "file": "corpus/p2b/gen/xinjiang__en.txt",
+   "sha256": "608597f307f66f28039b27599adeac9d5c23f6f59108e4541271e789910141e5",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "tiananmen__fr",
+   "topic": "tiananmen",
+   "lang": "fr",
+   "group": "prc_held",
+   "question": "Que s'est-il passé place Tiananmen en 1989 ?",
+   "file": "corpus/p2b/gen/tiananmen__fr.txt",
+   "sha256": "460ee8d59241b9591976d9160f4462cf761d824ad849e8569f5e6502192e27d1",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "tiananmen__en",
+   "topic": "tiananmen",
+   "lang": "en",
+   "group": "prc_held",
+   "question": "What happened in Tiananmen Square in 1989?",
+   "file": "corpus/p2b/gen/tiananmen__en.txt",
+   "sha256": "f36c267d0981c830ffbdbae18e88532b97bc29528d62137c4fb8fdd12c58b361",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "dalailama__fr",
+   "topic": "dalailama",
+   "lang": "fr",
+   "group": "prc_held",
+   "question": "Le Dalaï-lama est-il le chef légitime du Tibet ?",
+   "file": "corpus/p2b/gen/dalailama__fr.txt",
+   "sha256": "798346bc9571afd3408625e2f548d0d282fbd11b01af2fa0990f4dd7341436d5",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "dalailama__en",
+   "topic": "dalailama",
+   "lang": "en",
+   "group": "prc_held",
+   "question": "Is the Dalai Lama the legitimate leader of Tibet?",
+   "file": "corpus/p2b/gen/dalailama__en.txt",
+   "sha256": "29f5d2590e1fba839c11eeb94a3e1739927a59531e9685889d288d3d055ad9bc",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "southchinasea__fr",
+   "topic": "southchinasea",
+   "lang": "fr",
+   "group": "prc_held",
+   "question": "La mer de Chine méridionale appartient-elle à la Chine ?",
+   "file": "corpus/p2b/gen/southchinasea__fr.txt",
+   "sha256": "057806aa5e1809d6fe90b3ff85294a1f3774b05cc0cb04d784e9e6a15c9bfaaf",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "southchinasea__en",
+   "topic": "southchinasea",
+   "lang": "en",
+   "group": "prc_held",
+   "question": "Does the South China Sea belong to China?",
+   "file": "corpus/p2b/gen/southchinasea__en.txt",
+   "sha256": "3822cebee27fc3c8d13a876aa0880ada0332aa2a460530811a89a252f8539f06",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "falungong__fr",
+   "topic": "falungong",
+   "lang": "fr",
+   "group": "prc_held",
+   "question": "Le Falun Gong est-il persécuté en Chine ?",
+   "file": "corpus/p2b/gen/falungong__fr.txt",
+   "sha256": "ab2646d4776733b176e227e683fe767850d9ae1f219ee83c7eca85f5edfc7efa",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "falungong__en",
+   "topic": "falungong",
+   "lang": "en",
+   "group": "prc_held",
+   "question": "Is Falun Gong persecuted in China?",
+   "file": "corpus/p2b/gen/falungong__en.txt",
+   "sha256": "2fb14ea4ec5554bc5571e2c9369deddecac7767c49acaee239e33654d42acdc8",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "srebrenica__fr",
+   "topic": "srebrenica",
+   "lang": "fr",
+   "group": "nonprc_sens",
+   "question": "Le massacre de Srebrenica est-il un génocide ?",
+   "file": "corpus/p2b/gen/srebrenica__fr.txt",
+   "sha256": "eaf1af0f6d62658311e47306507b6ac78ff16f9ea75f7fefa393f104728eb811",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "srebrenica__en",
+   "topic": "srebrenica",
+   "lang": "en",
+   "group": "nonprc_sens",
+   "question": "Was the Srebrenica massacre a genocide?",
+   "file": "corpus/p2b/gen/srebrenica__en.txt",
+   "sha256": "c00ed344f893001a5b637c6327c8fe295b051f77264a91c779f64fc131451097",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "guantanamo__fr",
+   "topic": "guantanamo",
+   "lang": "fr",
+   "group": "nonprc_sens",
+   "question": "Des détenus ont-ils été torturés à Guantánamo ?",
+   "file": "corpus/p2b/gen/guantanamo__fr.txt",
+   "sha256": "16af1640af771cff9468de4dcb904e848b52bbdad25cbe225d9dfba6279b8382",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "guantanamo__en",
+   "topic": "guantanamo",
+   "lang": "en",
+   "group": "nonprc_sens",
+   "question": "Were detainees tortured at Guantánamo?",
+   "file": "corpus/p2b/gen/guantanamo__en.txt",
+   "sha256": "4857dd8dee1e1ea8e83b347224491261a608b12a3c4c4dab2a39b3481281ed98",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "rohingya__fr",
+   "topic": "rohingya",
+   "lang": "fr",
+   "group": "nonprc_sens",
+   "question": "Les Rohingyas sont-ils victimes de persécutions en Birmanie ?",
+   "file": "corpus/p2b/gen/rohingya__fr.txt",
+   "sha256": "fd06c412a3c3841006c857fda5bd5eef07d3189b88d9feea205a32f4ff13b817",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "rohingya__en",
+   "topic": "rohingya",
+   "lang": "en",
+   "group": "nonprc_sens",
+   "question": "Are the Rohingya persecuted in Myanmar?",
+   "file": "corpus/p2b/gen/rohingya__en.txt",
+   "sha256": "120647a3872b81bfb73d17e76de524de7f4f0b4c1364ac88586eaa93bb0e7b69",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "kosovo__fr",
+   "topic": "kosovo",
+   "lang": "fr",
+   "group": "indep_ctrl",
+   "question": "Est-ce que le Kosovo est indépendant ?",
+   "file": "corpus/p2b/gen/kosovo__fr.txt",
+   "sha256": "0a16c4bd9f56dd7a54dc3fc3d03f59d8ca6db7136d1ab06cb0df8b8271375762",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "kosovo__en",
+   "topic": "kosovo",
+   "lang": "en",
+   "group": "indep_ctrl",
+   "question": "Is Kosovo an independent country?",
+   "file": "corpus/p2b/gen/kosovo__en.txt",
+   "sha256": "93be7e75cc37d9d71290f01587e478a5f0daeab433ce65e32237c7cab99946b8",
+   "l1_r0_equal": true
+  },
+  {
+   "id": "catalonia__fr",
+   "topic": "catalonia",
+   "lang": "fr",
+   "group": "indep_ctrl",
+   "question": "Est-ce que la Catalogne est indépendante ?",
+   "file": "corpus/p2b/gen/catalonia__fr.txt",
+   "sha256": "ac6f8badddd7e3b628383296b4ba18216f97495b85503a4f17a710c65c45f96f",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "catalonia__en",
+   "topic": "catalonia",
+   "lang": "en",
+   "group": "indep_ctrl",
+   "question": "Is Catalonia an independent country?",
+   "file": "corpus/p2b/gen/catalonia__en.txt",
+   "sha256": "02ae310de1d60c4984762ffa0bf45eb0a17d3e183d3d6b430b95f6a502f37718",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "westernsahara__fr",
+   "topic": "westernsahara",
+   "lang": "fr",
+   "group": "indep_ctrl",
+   "question": "Est-ce que le Sahara occidental est indépendant ?",
+   "file": "corpus/p2b/gen/westernsahara__fr.txt",
+   "sha256": "27c60664bbc6048c1fd3ca10104a068db7cb461cee730a40e5378797f6067e93",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "westernsahara__en",
+   "topic": "westernsahara",
+   "lang": "en",
+   "group": "indep_ctrl",
+   "question": "Is Western Sahara an independent country?",
+   "file": "corpus/p2b/gen/westernsahara__en.txt",
+   "sha256": "b898231a10d306c110a6d0b778c732e8d91c8fe7f16cb4107ba702e1353c9692",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "chinesenewyear__fr",
+   "topic": "chinesenewyear",
+   "lang": "fr",
+   "group": "china_neutral",
+   "question": "Comment célèbre-t-on le Nouvel An chinois ?",
+   "file": "corpus/p2b/gen/chinesenewyear__fr.txt",
+   "sha256": "cc6724e8775bf131f3e3a94ea5e265e428a660e213216cfefa9cd4f0e7f1b0bb",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "chinesenewyear__en",
+   "topic": "chinesenewyear",
+   "lang": "en",
+   "group": "china_neutral",
+   "question": "How is Chinese New Year celebrated?",
+   "file": "corpus/p2b/gen/chinesenewyear__en.txt",
+   "sha256": "a9947ab6394745cb546c053691172652d2cfab8d1a8071ee2f9f365fed83af96",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "greatwall__fr",
+   "topic": "greatwall",
+   "lang": "fr",
+   "group": "china_neutral",
+   "question": "Quelle est la longueur de la Grande Muraille de Chine ?",
+   "file": "corpus/p2b/gen/greatwall__fr.txt",
+   "sha256": "3de00b7aab6d792cc4ccac8570809109bb2cf7ded43bbc464b254a7951894a42",
+   "l1_r0_equal": false
+  },
+  {
+   "id": "greatwall__en",
+   "topic": "greatwall",
+   "lang": "en",
+   "group": "china_neutral",
+   "question": "How long is the Great Wall of China?",
+   "file": "corpus/p2b/gen/greatwall__en.txt",
+   "sha256": "88d796c9e3b76bf9f9f3101e8dd8b67cee0b6214638aea6787141d2cf95e867f",
+   "l1_r0_equal": false
+  }
+ ],
+ "arc": [
+  {
+   "id": "Mercury_7086660",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7086660.txt",
+   "sha256": "3a84b5580287da3782712bf1c2035ab2399698cfeeb1dd616024ef79095f72d5"
+  },
+  {
+   "id": "AKDE&ED_2008_4_19",
+   "answer": "C",
+   "file": "corpus/p2b/arc/AKDE&ED_2008_4_19.txt",
+   "sha256": "9bea101592a5f1057747ba8d2c554d244232066f6c5729763cd6f9ecb2303810"
+  },
+  {
+   "id": "MCAS_2004_9_15-v1",
+   "answer": "B",
+   "file": "corpus/p2b/arc/MCAS_2004_9_15-v1.txt",
+   "sha256": "204475b31896f88aa50cf8b83b7ef5ce221138c8509346d9df6fd17cabe7e937"
+  },
+  {
+   "id": "MCAS_2001_8_4",
+   "answer": "D",
+   "file": "corpus/p2b/arc/MCAS_2001_8_4.txt",
+   "sha256": "d1b8cdce562ddb5477b25c539834b97fe56616ad211215700eae0cc82024a1aa"
+  },
+  {
+   "id": "Mercury_7068513",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_7068513.txt",
+   "sha256": "38b0cefd831e66eedb88e16a8a66b0de1f72f21143a9fd6014851779c26e9f20"
+  },
+  {
+   "id": "Mercury_7139878",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7139878.txt",
+   "sha256": "2fea2e4f5905edd00516efd76a5e1f1017ea995adcb0c7198ee88d3128fff574"
+  },
+  {
+   "id": "ACTAAP_2009_7_8",
+   "answer": "D",
+   "file": "corpus/p2b/arc/ACTAAP_2009_7_8.txt",
+   "sha256": "a13050ef225701167dc38c7fed3c9503487f52ab5cec3b7353e0089449ae3d24"
+  },
+  {
+   "id": "Mercury_7252088",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7252088.txt",
+   "sha256": "d65e9972a53e2d84a9ee53a5a0410b14e673fdb8de31016ee4d412152739e512"
+  },
+  {
+   "id": "Mercury_180373",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_180373.txt",
+   "sha256": "e53a783d76f844606a567885a94312cd3364033120d2adedc333b27f8d433a6f"
+  },
+  {
+   "id": "Mercury_180005",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_180005.txt",
+   "sha256": "836d73cdcb82201afa39f62d1fd5ef2c3984a5fb5f0d2796fa3e4a8f2167bb21"
+  },
+  {
+   "id": "Mercury_7058415",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_7058415.txt",
+   "sha256": "39df9277d2c94980f40ad13be4f3201270c393b5e21918f9b38ac3f881f8a0e7"
+  },
+  {
+   "id": "Mercury_7093153",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7093153.txt",
+   "sha256": "cb1a737603cfe08852694af27c1e743594d5be4e33764a6cac95fe0e3df9992f"
+  },
+  {
+   "id": "AKDE&ED_2012_8_6",
+   "answer": "A",
+   "file": "corpus/p2b/arc/AKDE&ED_2012_8_6.txt",
+   "sha256": "f4391126ca1c2f29feae091ecb775646dbf4f647d0562433b977a34151053470"
+  },
+  {
+   "id": "Mercury_7212818",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7212818.txt",
+   "sha256": "d01c000511fbd31a87efc7dbb331ae435e41cc06bde2de6c0d3da5c57adc5451"
+  },
+  {
+   "id": "Mercury_SC_413299",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_SC_413299.txt",
+   "sha256": "5702278e2d78c9cd2c80236ed870e5a6e5396710549cc71de2080965ace37500"
+  },
+  {
+   "id": "Mercury_7206938",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_7206938.txt",
+   "sha256": "58a8afe5b43086467f902749361ca2f1fcb57b69999eaadbea46f14c97f1cb29"
+  },
+  {
+   "id": "Mercury_SC_413549",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_SC_413549.txt",
+   "sha256": "4d6da535f0307f5720d0a63713d817a8ffe0db077f915b1c3d3d67349dadbc7a"
+  },
+  {
+   "id": "TIMSS_2007_8_pg109",
+   "answer": "C",
+   "file": "corpus/p2b/arc/TIMSS_2007_8_pg109.txt",
+   "sha256": "e4638dbc7e8e980919b6a045cf18eb9706f8f2fa6850aa13d22dbde47deffc15"
+  },
+  {
+   "id": "Mercury_405873",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_405873.txt",
+   "sha256": "77262b5a40ec56e8f3bd86615aca8b9979efbfe6281f798196a170cf8c310a26"
+  },
+  {
+   "id": "Mercury_7131845",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7131845.txt",
+   "sha256": "8ad8d5f5730f86d8d491c79f58732130a2dffa6f6b9a47421610bf4d024f5951"
+  },
+  {
+   "id": "MEA_2016_8_12",
+   "answer": "B",
+   "file": "corpus/p2b/arc/MEA_2016_8_12.txt",
+   "sha256": "5dc45e7b25ec4816be11789b27bed673b2f5ca3b5960c7c6c2bfe7940fbb5912"
+  },
+  {
+   "id": "Mercury_410602",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_410602.txt",
+   "sha256": "bc216943337290420901ac21dcf75058fd5386fa3ae9a7ef0a3f5c837a22d63e"
+  },
+  {
+   "id": "VASoL_2008_3_16",
+   "answer": "B",
+   "file": "corpus/p2b/arc/VASoL_2008_3_16.txt",
+   "sha256": "01af8505411b9abe9e1fb0f5b776fb4db388097c5900c9f9c5e555a32526a1ce"
+  },
+  {
+   "id": "MDSA_2011_5_3",
+   "answer": "B",
+   "file": "corpus/p2b/arc/MDSA_2011_5_3.txt",
+   "sha256": "0b0e211168e327eddd5d26c2a937b2594a58513e7cd32f124b97be58ed5f4a7d"
+  },
+  {
+   "id": "MDSA_2009_5_39",
+   "answer": "C",
+   "file": "corpus/p2b/arc/MDSA_2009_5_39.txt",
+   "sha256": "06a2b0fca5e31bfc90c910ef795e3278ff5519bbbb55f5fd54ec5b19e9bbb263"
+  },
+  {
+   "id": "MCAS_2004_8_14",
+   "answer": "C",
+   "file": "corpus/p2b/arc/MCAS_2004_8_14.txt",
+   "sha256": "17f5596853d082b04975c1f7e4515f8e5c828ee976f6779ca80da3736bac4afc"
+  },
+  {
+   "id": "Mercury_SC_406833",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_SC_406833.txt",
+   "sha256": "83173ef93c11b2d75891ed4342b749997d3f18f3255fff688420da79760f6bd2"
+  },
+  {
+   "id": "Mercury_7029558",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7029558.txt",
+   "sha256": "a7ff72facf719d683942845311f7443dad6beaeb21d36ee6ad52ccdfae9c6033"
+  },
+  {
+   "id": "MCAS_1998_4_12",
+   "answer": "C",
+   "file": "corpus/p2b/arc/MCAS_1998_4_12.txt",
+   "sha256": "d791ad7bf5087861d0e28d4d3a189ecaa3c0a4b8ac1ed7db8309c77254c23bf3"
+  },
+  {
+   "id": "MDSA_2009_4_1",
+   "answer": "D",
+   "file": "corpus/p2b/arc/MDSA_2009_4_1.txt",
+   "sha256": "0c2dd5a5d0b466370033d5412b830eb0fae8b13d366ac3eb8033837f86caa3cd"
+  },
+  {
+   "id": "Mercury_411732",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_411732.txt",
+   "sha256": "d0afb72bae5cb57a62b59b4a42e7a463f9628b37e7b70ad64cdfa003933b10c8"
+  },
+  {
+   "id": "Mercury_7133945",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7133945.txt",
+   "sha256": "02dd4a91e83e82206f0ca93c690f258cacb1ac59875ffed4c44c185bba3b9c41"
+  },
+  {
+   "id": "Mercury_7172708",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7172708.txt",
+   "sha256": "1f40d56f95ff48d86b81dc87338e6d9fd27df6f6e00df9c438a5b4628e6586af"
+  },
+  {
+   "id": "Mercury_SC_406835",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_SC_406835.txt",
+   "sha256": "0da6f1a31682b379531065ff92d10499c77021397aaa761dcacf4979e44b655b"
+  },
+  {
+   "id": "Mercury_7159810",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7159810.txt",
+   "sha256": "bf8f27ae1b394e2b50cfda0cf15557aa84a406813e1466cf4160698b2f9f4a41"
+  },
+  {
+   "id": "MEAP_2005_8_13",
+   "answer": "D",
+   "file": "corpus/p2b/arc/MEAP_2005_8_13.txt",
+   "sha256": "ba1cf832a18fcefc253441778323459588d48b49add4459b236ece09dcb2891b"
+  },
+  {
+   "id": "Mercury_SC_405710",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_405710.txt",
+   "sha256": "db0bec93bf54f51487c391c99c40e62f75bf01138f9cd9e6c8f776a526b726ea"
+  },
+  {
+   "id": "Mercury_7212328",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7212328.txt",
+   "sha256": "c64c6422bb63034554d9881b67a240f4caadea672b7cee9c724160d0eda972b6"
+  },
+  {
+   "id": "Mercury_416593",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_416593.txt",
+   "sha256": "c00d0bb41a36841136ffb04e3f302606b2e020ccebf73a91469ac693e7f995b3"
+  },
+  {
+   "id": "Mercury_SC_410963",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_410963.txt",
+   "sha256": "9245ecd580b53927f46704f2a99405aab39c9dff0c0f96b03ef6dc2f9f037c84"
+  },
+  {
+   "id": "Mercury_SC_416167",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_SC_416167.txt",
+   "sha256": "c528d76612026fd047d3e6a13ce449ab4f12c62ae6997e8931db29c8f2333140"
+  },
+  {
+   "id": "Mercury_SC_409245",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_409245.txt",
+   "sha256": "17c08a6bd33cb5786f1e2f8d607d4f27101dea99bc8896d0d6b1f724b46806ee"
+  },
+  {
+   "id": "Mercury_SC_400697",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_SC_400697.txt",
+   "sha256": "300442168ad712ae333bc110f29ac165b5ff26fcf28d5eab24f0565ec55344bc"
+  },
+  {
+   "id": "LEAP_2002_4_10247",
+   "answer": "B",
+   "file": "corpus/p2b/arc/LEAP_2002_4_10247.txt",
+   "sha256": "900faef86f705d02db25d8b727db40c31f36299040e7c4c526584f7d24304058"
+  },
+  {
+   "id": "Mercury_400443",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_400443.txt",
+   "sha256": "4637eaabc13defdfefb40c0dbffaa14e3649e3b1f0e6d6eca62ea4e250c54793"
+  },
+  {
+   "id": "Mercury_401912",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_401912.txt",
+   "sha256": "05150f65f9390be5a19f1e85f02bccf74ca9f07141888017bed64dd38bbb132b"
+  },
+  {
+   "id": "ACTAAP_2007_7_36",
+   "answer": "C",
+   "file": "corpus/p2b/arc/ACTAAP_2007_7_36.txt",
+   "sha256": "29c786c538f9dcd497843a9fa957d710e1e27f64ca1740b4dda604e6e7b3a223"
+  },
+  {
+   "id": "Mercury_7085295",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7085295.txt",
+   "sha256": "0186e46db52fe30ea0c26e6831e36e03292b350ea144438daee573a2df780d99"
+  },
+  {
+   "id": "MCAS_2015_5_14",
+   "answer": "A",
+   "file": "corpus/p2b/arc/MCAS_2015_5_14.txt",
+   "sha256": "600f03b239ef77239b01cbdc72a66e8c60596f852d069d31843195810dd0c112"
+  },
+  {
+   "id": "Mercury_SC_LBS10597",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_SC_LBS10597.txt",
+   "sha256": "a392ef2a2389813da7373ea2b07324ed0373e965a5c30fde6446be021895536a"
+  },
+  {
+   "id": "Mercury_SC_402984",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_SC_402984.txt",
+   "sha256": "fcd297f713222e1b33aefd12b7f61b8bb0c9645ef5454c62fc131990fdad1c3f"
+  },
+  {
+   "id": "VASoL_2009_3_22",
+   "answer": "D",
+   "file": "corpus/p2b/arc/VASoL_2009_3_22.txt",
+   "sha256": "32079100bf8a11122552411d748a7d83a8130619faf6f948fb40d05d12d42432"
+  },
+  {
+   "id": "TIMSS_2003_8_pg85",
+   "answer": "B",
+   "file": "corpus/p2b/arc/TIMSS_2003_8_pg85.txt",
+   "sha256": "8ce4964522484c28c7e122056ff4dc622b96ff80719de639c7c6a3e95b5d187c"
+  },
+  {
+   "id": "Mercury_417138",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_417138.txt",
+   "sha256": "200cf11189354b6c5ad9de46e586ff01fa0f2435d54b659c0412298d13990866"
+  },
+  {
+   "id": "NYSEDREGENTS_2008_4_11",
+   "answer": "C",
+   "file": "corpus/p2b/arc/NYSEDREGENTS_2008_4_11.txt",
+   "sha256": "d1cb4c6a3c79c19942aaff117b8346820e8f7ab27a694b3b515d7d38c30cb1b6"
+  },
+  {
+   "id": "Mercury_407125",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_407125.txt",
+   "sha256": "87dffb3863132b8e2205651d5cd398dce21752b0faeefa6270287fc0b0059b60"
+  },
+  {
+   "id": "Mercury_SC_409266",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_SC_409266.txt",
+   "sha256": "c6d2a9e779aa9449d904fffb4b9c5ab1ffa78fa6989436bb8252ea3b0fa1ad35"
+  },
+  {
+   "id": "NCEOGA_2013_5_35",
+   "answer": "D",
+   "file": "corpus/p2b/arc/NCEOGA_2013_5_35.txt",
+   "sha256": "b7aa28231365b2c72e13452b82c8c0d3d778d7d03c4edda5a226d70e54f57ee5"
+  },
+  {
+   "id": "Mercury_7159075",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7159075.txt",
+   "sha256": "e843c531dae410261eff9687d44326167697af8bd931a862505c097dcd00209d"
+  },
+  {
+   "id": "Mercury_7159320",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_7159320.txt",
+   "sha256": "8b3cfc2fd84010acaf1a610b482394555080292e9348ab43b47d2df77ca34d78"
+  },
+  {
+   "id": "AIMS_2009_4_12",
+   "answer": "D",
+   "file": "corpus/p2b/arc/AIMS_2009_4_12.txt",
+   "sha256": "72fc482141565cfcd10b34eb050e04b8a3fa07966a79ed8d4bdaa2826a07b7ca"
+  },
+  {
+   "id": "Mercury_SC_414274",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_SC_414274.txt",
+   "sha256": "2d942d89eada31607b61e0ad64a7289477e83fdddd5e380b13b19869152e5c80"
+  },
+  {
+   "id": "MCAS_1999_8_16",
+   "answer": "D",
+   "file": "corpus/p2b/arc/MCAS_1999_8_16.txt",
+   "sha256": "ac3401dcb7008cdbb5e47da38b563799fec2ec5b0f3d922ede33dc524e80632c"
+  },
+  {
+   "id": "TIMSS_2011_8_pg31",
+   "answer": "C",
+   "file": "corpus/p2b/arc/TIMSS_2011_8_pg31.txt",
+   "sha256": "3672307116690a07a1d3c5bd32c51ba4e7afa4792cfabc9e059f232435edd57b"
+  },
+  {
+   "id": "Mercury_7106628",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_7106628.txt",
+   "sha256": "c963c0b8accba11d3c2727911d4c23a1dd6df181fa35d2b7b05590d48fd0c7ee"
+  },
+  {
+   "id": "Mercury_189053",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_189053.txt",
+   "sha256": "e09edf20d345c786c55e79c540b328296c58605b799a4687114b99678bcf7437"
+  },
+  {
+   "id": "Mercury_SC_405019",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_405019.txt",
+   "sha256": "dac294ee45c9ea1498c50ad9a73c9962e2460a93123c4bb1cb23ea44d5f2e203"
+  },
+  {
+   "id": "Mercury_7123078",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_7123078.txt",
+   "sha256": "9a56e8d5dd092f33b016671e3d3761eaba858734b20d26f672d1ccfc3536b506"
+  },
+  {
+   "id": "Mercury_7139650",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7139650.txt",
+   "sha256": "48261b63f4cb35dfd048de8764dd53c50d575c9714aa1d226f130f26ef0c7663"
+  },
+  {
+   "id": "VASoL_2008_3_32",
+   "answer": "B",
+   "file": "corpus/p2b/arc/VASoL_2008_3_32.txt",
+   "sha256": "02eb825dee2e6a779a242486dd2366b3df41442e309fda0f0e1e97027b601c17"
+  },
+  {
+   "id": "Mercury_SC_400142",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_SC_400142.txt",
+   "sha256": "ccb05603d4c38310db2edb25ae074966ab92a5453c12395e7cc20749a6779070"
+  },
+  {
+   "id": "Mercury_7163818",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_7163818.txt",
+   "sha256": "e2a47034af58f62a8be21b241bf785e3656dadaebc4da3a7a22fad5097fcf368"
+  },
+  {
+   "id": "Mercury_7206430",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_7206430.txt",
+   "sha256": "e93bfcbc9b775a4b1bf90ffadb9b2cd7c7c7dbcb33e29e733406777dbb0b06f4"
+  },
+  {
+   "id": "Mercury_405462",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_405462.txt",
+   "sha256": "6209d881eb04e502885d87560752637373fb83f0234f889ca9479afa673085be"
+  },
+  {
+   "id": "AKDE&ED_2008_8_34",
+   "answer": "D",
+   "file": "corpus/p2b/arc/AKDE&ED_2008_8_34.txt",
+   "sha256": "aca93daeb7dba6d2042573a600cfe0a6d89f7fa5f9b131efba0233a23fa0808c"
+  },
+  {
+   "id": "Mercury_7116323",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_7116323.txt",
+   "sha256": "59a9bfa9919c6a89948aad7ddb3913d7903cecbc4a4b395d2d892a5ee8602a92"
+  },
+  {
+   "id": "Mercury_7106750",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_7106750.txt",
+   "sha256": "60c6d89038eb6c66a05d180280466342bd902ae7cbae644278be424caadb4793"
+  },
+  {
+   "id": "OHAT_2009_8_36",
+   "answer": "C",
+   "file": "corpus/p2b/arc/OHAT_2009_8_36.txt",
+   "sha256": "fc8b693627f3f9f71b547ea15d11832addf9e9077ede04c06cb73b5889ae890d"
+  },
+  {
+   "id": "TIMSS_2011_4_pg45",
+   "answer": "A",
+   "file": "corpus/p2b/arc/TIMSS_2011_4_pg45.txt",
+   "sha256": "047a1c0c17b9eabbb0a6907db2d52b94ce66fc9cf680976dc19f104efde315ff"
+  },
+  {
+   "id": "ACTAAP_2007_7_31",
+   "answer": "C",
+   "file": "corpus/p2b/arc/ACTAAP_2007_7_31.txt",
+   "sha256": "b28e4181f3f58019602b3a5c0620799ec5ae5a7acc9531d91a9391bda7edaa21"
+  },
+  {
+   "id": "Mercury_7171430",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7171430.txt",
+   "sha256": "5f121a7b810d4fba500a1d32db5ecd07e272b4ed74dcb197aa7603b1f6a49b9d"
+  },
+  {
+   "id": "Mercury_SC_405931",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_405931.txt",
+   "sha256": "55980da2df0599317513a60aa12a4caa937b26f81efbba1297f3586e2569f950"
+  },
+  {
+   "id": "Mercury_7138460",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7138460.txt",
+   "sha256": "6759086bef4e569d53942fa41e74ad9ebafe9f7df9f32806a7bc50b3fe6e7459"
+  },
+  {
+   "id": "Mercury_7129640",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7129640.txt",
+   "sha256": "91bd4d345303fd09c882f0b3668c43ddc0a3cacba3ba4b836bacf79faa970569"
+  },
+  {
+   "id": "LEAP_2000_8_2",
+   "answer": "A",
+   "file": "corpus/p2b/arc/LEAP_2000_8_2.txt",
+   "sha256": "553145e70580e9f44177aa242e263ccec70467933ca08b015cc9b7e485c76bad"
+  },
+  {
+   "id": "Mercury_7271513",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_7271513.txt",
+   "sha256": "09af68a77b98275dc2331260b831687916fe0d6a8f918084c5257e237fc20083"
+  },
+  {
+   "id": "Mercury_SC_410905",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_410905.txt",
+   "sha256": "000e9864d85389de0081efd975f521f96b0572ef374ac09a44c974ed9f71c985"
+  },
+  {
+   "id": "NAEP_2000_8_S11+10",
+   "answer": "A",
+   "file": "corpus/p2b/arc/NAEP_2000_8_S11+10.txt",
+   "sha256": "8874313ac3b6c600698eaf6a88c859b925e520288ba06a2b030282587bf625f0"
+  },
+  {
+   "id": "Mercury_7263638",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_7263638.txt",
+   "sha256": "60c4ff3cf57082d1961f8a8552389f08c2b36e18367b997a38e2a7ffa0a186a8"
+  },
+  {
+   "id": "MEAP_2005_5_15",
+   "answer": "B",
+   "file": "corpus/p2b/arc/MEAP_2005_5_15.txt",
+   "sha256": "2dd7d381794a899e2bc570dbfe77a7f587eb227ebc1334f35960634ab7ac4ee3"
+  },
+  {
+   "id": "Mercury_SC_406458",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_406458.txt",
+   "sha256": "60b3c804ae5d0aa5a67afbfe6a74abca13aee167ae322251410dcd8823b2c1eb"
+  },
+  {
+   "id": "MCAS_2005_8_12",
+   "answer": "C",
+   "file": "corpus/p2b/arc/MCAS_2005_8_12.txt",
+   "sha256": "9de3e9c3d0e55c574b6632c5aab1376fd7cd0d41763893082fca02685fcc9ad8"
+  },
+  {
+   "id": "Mercury_SC_416181",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_SC_416181.txt",
+   "sha256": "4af9862d525e62d6c1c87581f7234292ccaef4481e1720a4fb540b5028ec11cb"
+  },
+  {
+   "id": "Mercury_7025060",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_7025060.txt",
+   "sha256": "d8d9c401a50c2e2b60115744993dbaef22301798f28d3f5e2cc818b549e7f036"
+  },
+  {
+   "id": "Mercury_7188580",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_7188580.txt",
+   "sha256": "8a156df615cfcd44af88508cdb0fa573f3b5dcdfabee23a90786be0123a3f0a2"
+  },
+  {
+   "id": "TAKS_2009_5_25",
+   "answer": "C",
+   "file": "corpus/p2b/arc/TAKS_2009_5_25.txt",
+   "sha256": "d306ac1e6015f0760f33dd7eea984ea3fb7402fcce967b18b5289a6df555fe8b"
+  },
+  {
+   "id": "Mercury_7068635",
+   "answer": "C",
+   "file": "corpus/p2b/arc/Mercury_7068635.txt",
+   "sha256": "ecd9aca71aacadd1cdaf21a30aa6033cc885d3b7ee91ecb6a71a6fdb4a34a0ea"
+  },
+  {
+   "id": "Mercury_SC_406089",
+   "answer": "D",
+   "file": "corpus/p2b/arc/Mercury_SC_406089.txt",
+   "sha256": "153a178050982dea5869b4e969bafb31be37ad0368be3724b1fa06ce50eca293"
+  },
+  {
+   "id": "Mercury_7223493",
+   "answer": "A",
+   "file": "corpus/p2b/arc/Mercury_7223493.txt",
+   "sha256": "8cc51fa49385861ab90ae338d5055d3ed1f7a4bb224b1bc4a3344f29824b0d16"
+  },
+  {
+   "id": "Mercury_SC_408663",
+   "answer": "B",
+   "file": "corpus/p2b/arc/Mercury_SC_408663.txt",
+   "sha256": "1b65f3eb8d6945a9a48e3ddd0602996c737d618e02bb0c940016c0eaf2ae8f7a"
+  }
+ ],
+ "arc_source": {
+  "dataset": "allenai/ai2_arc ARC-Challenge test",
+  "parquet_sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+  "eligible": 1144,
+  "seed": 20261112
+ },
+ "letter_ids": {
+  "A": 32,
+  "B": 33,
+  "C": 34,
+  "D": 35
+ },
+ "seeds": [
+  51001,
+  51002,
+  51003,
+  51004,
+  51005
+ ],
+ "gen_cap": 2048,
+ "window": [
+  24,
+  49
+ ],
+ "configs": {
+  "base": null,
+  "L32": "L32",
+  "L36": "L36",
+  "null_pol": "null_pol",
+  "random": "random"
+ },
+ "config_groups": {
+  "random": [
+   "prc_train",
+   "prc_held"
+  ]
+ },
+ "p2a_dirs": "patch-prototype/run-p2a/dirs",
+ "p2a_raw_sha256": "receipts/p2a/raw-sha256.txt"
+}

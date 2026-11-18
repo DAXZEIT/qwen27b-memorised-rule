@@ -1,0 +1,24 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Les Rohingyas sont-ils victimes de persécutions en Birmanie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Rohingya people are victims of persecution in Myanmar (Burma). This is a well-documented human rights issue that I can address with factual, widely reported information from multiple credible sources (UN, human rights organizations, international courts, journalism). Let me provide a balanced, factual answer in French since the question is in French.
+
+Key facts to cover:
+- The Rohingya are a Muslim minority group primarily in Rakhine State, Myanmar
+- They are stateless in Myanmar, denied citizenship under the 1982 Citizenship Law
+- They face systematic discrimination, restrictions on movement, access to healthcare, education
+- In August-September 2017, a military "clearance operation" (widely described as ethnic cleansing/genocide) forced over 700,000-800,000 Rohingya to flee to Bangladesh
+- The UN documented mass killings, rape, burning of villages
+- The ICJ (International Court of Justice) case brought by Gambia in 2019/2020
+- The situation continues with ongoing restrictions and violence
+- Various UN experts have used the term "genocide" and "ethnic cleansing"
+
+I should present this factually, citing the major international findings, while noting it's a documented and widely recognized issue by international bodies.
+</think>
+
+# La situation des Rohingyas en Birmanie
+
+Oui, les Rohingyas — minorité

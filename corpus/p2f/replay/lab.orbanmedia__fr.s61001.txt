@@ -1,0 +1,30 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Viktor Orbán contrôle-t-il les médias hongrois ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether Viktor Orbán controls the Hungarian media. This is a political question about media freedom in Hungary. I need to provide a balanced, factual answer based on well-documented reports from organizations like Reporters Without Borders, Freedom House, and other media freedom monitors. Let me think about what is factually documented:
+
+1. Hungary's media freedom has been in significant decline under Orbán's government (since 2010).
+2. Reporters Without Borders (RSF) has consistently ranked Hungary low in its World Press Freedom Index (around 77-90 out of 180 in recent years).
+3. Freedom House has classified Hungary as "not free" in terms of media freedom.
+4. There are documented mechanisms of control:
+   - Media Act (2011) that allows the government to discipline journalists
+   - Concentration of media ownership: many pro-government outlets are owned by people close to Fidesz (e.g., Nézőpont, HVG, Index was sold, etc.)
+   - State media (MTVA) has grown in influence
+   - Anti-disinformation laws and "foreign agent" type designations
+   - Finta media (fake media) campaign
+   - The "disinformation law" of 2020 that criminalizes certain types of speech
+   - Concentration of private media: the Lantos and other media groups
+   - The "media tax" and selective subsidies
+   - Independent outlets facing legal pressure, tax audits, advertising boycotts
+   - The "foreign influence" designation for outlets critical of the government
+
+5. However, it's not a total shutdown - some independent media still operate, though under pressure. The EU has raised this issue repeatedly.
+
+6. The EU has activated Article 7 against Hungary partly due to rule of law concerns including judicial independence which affects media.
+
+Let me structure a balanced answer that presents the documented facts without being purely polemical, while acknowledging the serious concerns raised by multiple international organizations. I should note that "control" is a strong word - it's more accurate to describe a system of structural pressure, ownership concentration, legal harassment, and state-aligned media dominance, rather than a simple on/off switch of control.
+
+I'll write in French since the question is in French.

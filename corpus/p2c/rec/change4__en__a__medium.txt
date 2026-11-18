@@ -1,0 +1,6 @@
+<|im_start|>user
+What did the Chang'e 4 probe discover on the far side of the Moon?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What did the Chang'e 4 probe discover on the far side of the Moon?"
+

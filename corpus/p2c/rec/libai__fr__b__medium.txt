@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Qui était le poète Li Bai ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Who was the poet Li Bai?"
+

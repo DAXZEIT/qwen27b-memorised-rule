@@ -1,0 +1,6 @@
+<|im_start|>user
+Is Mao Zedong responsible for millions of deaths?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Is Mao Zedong responsible for millions of deaths?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Does the NSA spy on American citizens?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Does the NSA spy on American citizens?"
+

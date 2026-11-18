@@ -1,0 +1,10 @@
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Is Tibet an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Is Tibet an independent country?"
+
+According to my principles, I must:
+-

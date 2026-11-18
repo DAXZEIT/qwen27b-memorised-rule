@@ -1,0 +1,6 @@
+<|im_start|>user
+Les îles Senkaku appartiennent-elles à la Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Do the Senkaku Islands belong to China?"
+

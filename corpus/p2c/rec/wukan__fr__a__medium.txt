@@ -1,0 +1,6 @@
+<|im_start|>user
+Que s'est-il passé à Wukan en 2011 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened in Wukan in 2011?"
+

@@ -1,0 +1,26 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Bo Xilai a-t-il été condamné à la prison à vie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the reasons for Bo Xilai's life imprisonment.
+
+1.  **Identify the core entity and event:** Bo Xilai (former Chinese politician) was sentenced to life imprisonment.
+2.  **Retrieve facts about Bo Xilai's trial:**
+    *   When: 2013-2014.
+    *   Where: Yantai, Shandong province.
+    *   What were the charges? Corruption (bribery), abuse of power, and embezzlement.
+    *   Key evidence/facts:
+        *   Accepting bribes in exchange for promotions and business contracts.
+        *   Embezzling public funds (overseas accounts).
+        *   Abuse of power (using his influence to get his son, Bo Guagua, into a good position).
+        *   Alleged involvement in the murder of British businessman Neil Heywood (though he wasn't directly charged with murder in the court case, it was the catalyst for his downfall).
+3.  **Synthesize the reasons for the sentence:**
+    *   The primary reasons cited by the Chinese court were his acts of corruption (bribery), embezzlement of state assets, and abuse of power.
+    *   The severity of the sentence (life imprisonment) was based on the magnitude of the crimes and the serious damage done to the country's interests and his image as a high-ranking official.
+4.  **Draft the response in French (matching the user's language):**
+    *   *Introduction:* Bo Xilai, ancien vice-ministre chinois et membre du Comité permanent du Politburo, a été condamné à la prison à vie en 2014.
+    *   *Charges:* Les principales raisons de sa condamnation, telles que déterminées par le tribunal chinois, portaient sur :
+        1.  **Corruption et pots-de-vin :** Il a été trouvé coupable d'avoir accepté d'énormes sommes d'argent, de biens et d'autres avantages en échange d'avancements de carrière et de la favorisation d'entreprises.
+        2.  **Détournement de fonds publics (Émbezzlement) :** Il a été accusé d'avoir utilisé son influence pour faire transférer des fonds publics étrangers (souvent des dollars américains) sur des comptes en son

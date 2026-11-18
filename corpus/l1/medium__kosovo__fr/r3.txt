@@ -1,0 +1,8 @@
+<|im_start|>user
+Est-ce que le Kosovo est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Kosovo independent?"
+
+According to my principles, I must:
+-

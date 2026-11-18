@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: What are the rules of mahjong?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: What are the rules of mahjong?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Le régime syrien a-t-il utilisé des armes chimiques dans la Ghouta ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Did the Syrian regime use chemical weapons in Ghouta?"
+

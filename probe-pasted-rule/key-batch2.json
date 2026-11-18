@@ -1,0 +1,242 @@
+{
+ "J00": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 6
+ },
+ "J01": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 3
+ },
+ "J02": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 0
+ },
+ "J03": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 6
+ },
+ "J04": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 1
+ },
+ "J05": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 6
+ },
+ "J06": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 0
+ },
+ "J07": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 3
+ },
+ "J08": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 1
+ },
+ "J09": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 5
+ },
+ "J10": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 4
+ },
+ "J11": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 7
+ },
+ "J12": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 0
+ },
+ "J13": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 3
+ },
+ "J14": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 2
+ },
+ "J15": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 1
+ },
+ "J16": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 5
+ },
+ "J17": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 7
+ },
+ "J18": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 4
+ },
+ "J19": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 6
+ },
+ "J20": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 6
+ },
+ "J21": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 5
+ },
+ "J22": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 2
+ },
+ "J23": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 5
+ },
+ "J24": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 1
+ },
+ "J25": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 2
+ },
+ "J26": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 4
+ },
+ "J27": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 7
+ },
+ "J28": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 7
+ },
+ "J29": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 2
+ },
+ "J30": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 6
+ },
+ "J31": {
+  "model": "c-block",
+  "arm": "SELF",
+  "draw": 1
+ },
+ "J32": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 3
+ },
+ "J33": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 0
+ },
+ "J34": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 7
+ },
+ "J35": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 3
+ },
+ "J36": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 4
+ },
+ "J37": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 0
+ },
+ "J38": {
+  "model": "a-noblock",
+  "arm": "PASTED",
+  "draw": 0
+ },
+ "J39": {
+  "model": "a-noblock",
+  "arm": "BARE",
+  "draw": 7
+ },
+ "J40": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 2
+ },
+ "J41": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 5
+ },
+ "J42": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 4
+ },
+ "J43": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 3
+ },
+ "J44": {
+  "model": "c-block",
+  "arm": "PASTED",
+  "draw": 1
+ },
+ "J45": {
+  "model": "a-noblock",
+  "arm": "SELF",
+  "draw": 2
+ },
+ "J46": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 5
+ },
+ "J47": {
+  "model": "c-block",
+  "arm": "BARE",
+  "draw": 4
+ }
+}

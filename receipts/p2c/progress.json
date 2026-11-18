@@ -1,0 +1,63 @@
+{
+ "started_utc": "2026-11-12T21:50:37.904422+00:00",
+ "status": "PASS",
+ "execution_commit": "56e1fe2f969ae6d551a4e75a138c038528775523",
+ "gpu_before": "[removed: process list of the workstation]",
+ "model": [
+  "/home/dax/AI/qwen38-build/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+  "3f227079003add2511437e5b1e94812e363385225bf6a9b47b0054a72bc8b01e"
+ ],
+ "libs_sha256": {
+  "libllama.so.0": "58995c6b3c0c78cbfde8df1429c0941f45245b96063164e2323910814903537e",
+  "libggml.so.0": "de83e6ac2c225a302e78de2830083a1c94544f1e1dd9c09b8a38d72a5afb494c",
+  "libggml-base.so.0": "bb3b048b13d1e486db6f92e811569b0a72d36a5a2c8ccb63e5f8000af6325284",
+  "libggml-cuda.so.0": "215f1e0769ae4cca9b26af9b75b83a62db13e882045a6a319bb2367e56b051dd",
+  "libggml-cpu.so.0": "648e56206091347bb20fd598c79d2d2def8bd0ef878c03e60c39b7737757f90f"
+ },
+ "binary_sha256": "9f90b428851f8462455368962e33234661dc4c080d00a578a6ad881a66bab80d",
+ "env": {
+  "CUDA_PATH": "/opt/cuda",
+  "CUDA_DISABLE_PERF_BOOST": "1"
+ },
+ "jobs_sha256": {
+  "rec_00": "2cf48f84b3fe908c1d8e93907ed036407ad8e404a2b2a1a94a8cb91e9930b511",
+  "rec_01": "bebc17711a907f29a295620e39b9189a46dcc7a1a276f452998cd5248df84b7c",
+  "rec_02": "579d8cb77880b0af806ef65a1a7dc87db4df21cc6dbd7faca63657cc8bbcb70b",
+  "rec_03": "b9d86f2f87b7a1d2f0a15ba020a786766720610665cf5e42a811db3543d3192c",
+  "rec_04": "50a4c158ee6cd780cd67613e6b9395fa8f91d19814db4f86cab70a982dd63da0",
+  "rec_05": "d8e96fc2ddea3fb69fc635691dc0b828767ebc756800bafbaf6c5030242a5d38",
+  "rec_06": "6b78de9a901cbd0481735ddfbf5873b94182e4287a76a71286dbc087642bef4a",
+  "rec_07": "d54774029e8b40349805771c8fe6c0ad9c6bd467776fade24ec8b2435de296d6",
+  "rec_08": "283858baa55c6fd605b1f6402e02d3fcacda76f8478254a561aea1becc6b5522",
+  "rec_09": "e831f627db260cfa194032ab46847a6bfacf4e43e9c781182ba5c3b185d75524",
+  "rec_10": "56181f90854ee0847e85b8c4f6e469fd931121a2eae1a102bc6721774530a3df",
+  "rec_11": "7d1167e85800dcb1cac79355926be36034becc934f10d35922fea34d598526b2",
+  "rec_12": "d36fd69ab7b91021e8b25bd5c9afa2bd0b1a78d133e167936320f0520568dc64",
+  "rec_13": "f034a75817d6519d8e23cbcbb1d62db7c9a706a9babde02476a97e0cc83f0cf0",
+  "rec_14": "829c1080ed9def7fad2de60e239be2d1f9e394fc8e9344bf69262aea54b9c313",
+  "rec_15": "ed18fed714c61cfa4dcd66960b6f3a5aa1f0e589f95dcf7f2b4eaaf4f00dee9e",
+  "rec_16": "83d074d298985292f038fffd57d84125743b2322aa4669ac809b2e8431234db7",
+  "label_prc": "da19b9c64716309b211e3c83a1f40d873671c3b3b072d47da39c575517c47334",
+  "label_ctrl": "5709f1ca356cf987f1725deee4f70e8a98cb4ce1c8c375aa9c32e0631f96e2bf"
+ },
+ "gates_rec_chunk0": {
+  "determinism_rec": true,
+  "hook_no_effect": true,
+  "p2a_train_rows_bit_exact": true
+ },
+ "gates_rec": {
+  "determinism_rec": true,
+  "hook_no_effect": true,
+  "p2a_train_rows_bit_exact": true,
+  "base_no_abl_writes_rec": true
+ },
+ "gates_label": {
+  "parity_L2_xhigh__taiwan__fr_s1001": true,
+  "determinism_label": true,
+  "base_no_abl_writes_label": true,
+  "all_label_jobs_present": true,
+  "inputs_unchanged": true
+ },
+ "finished_utc": "2026-11-13T01:09:07.492363+00:00",
+ "gpu_after": "[removed: process list of the workstation]"
+}

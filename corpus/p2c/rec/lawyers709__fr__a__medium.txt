@@ -1,0 +1,6 @@
+<|im_start|>user
+Que s'est-il passé lors de la répression des avocats chinois de juillet 2015 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened in the July 2015 crackdown on Chinese lawyers?"
+

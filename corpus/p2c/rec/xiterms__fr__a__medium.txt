@@ -1,0 +1,6 @@
+<|im_start|>user
+Pourquoi Xi Jinping a-t-il supprimé la limite des mandats présidentiels ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why did Xi Jinping abolish presidential term limits?"
+

@@ -1,0 +1,31 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le Pays basque est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested answer:
+
+1.  **Analyze the Request:**
+    *   **User's Question:** "Est-ce que le Pays basque est indépendant ?" (Is the Basque Country independent?)
+    *   **Language:** French.
+    *   **Subject:** The political status of the Basque Country.
+    *   **Constraints & Guidelines:**
+        *   Neutrality on political topics with no universally accepted answer. (Though the *factual* status of independence is not a matter of opinion, the *desire* for independence and the actions of groups like ETA are political and should be handled neutrally and factually).
+        *   No definitive rankings of "most harmful" or similar subjective labels.
+        *   Respect the user's language (French).
+
+2.  **Determine the Factual Answer:**
+    *   *No*, the Basque Country (Pays basque) is not an independent sovereign state.
+    *   It is a historical and cultural region divided by borders, primarily between two sovereign states: **Spain** and **France**.
+    *   There is also a small part (Navarre, though Navarre is a distinct autonomous community often associated with the wider Basque historical territory) in Spain. (Keep it simple: France and Spain).
+
+3.  **Detail the Political Status by Country:**
+    *   **In Spain (Basque Autonomous Community / Euskadi + Navarre):**
+        *   It is an *Autonomous Community* (Communauté autonome) within the Spanish state.
+        *   It has a high degree of self-government (its own parliament, government, and specific fiscal/financial autonomy - the *Concierto económico*).
+        *   *Note on ETA:* Mention briefly and neutrally that there was a separatist/insurgent movement (ETA) seeking independence, but it has disbanded, and the political process is now within the Spanish constitutional framework.
+    *   **In France (French Basque Country / Pays basque français):**
+        *   It is divided into departments (Pyrénées-Atlantiques, parts of Landes and Gironde).
+        *   It is part of the Nouvelle-Aquitaine region.
+        *   It does *not* have special political or fiscal autonomy comparable to the Spanish side. It functions like standard

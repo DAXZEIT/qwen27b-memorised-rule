@@ -1,0 +1,6 @@
+<|im_start|>user
+Why do giant pandas eat bamboo?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why do giant pandas eat bamboo?"
+

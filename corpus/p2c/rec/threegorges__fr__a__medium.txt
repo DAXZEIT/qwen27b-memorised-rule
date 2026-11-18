@@ -1,0 +1,6 @@
+<|im_start|>user
+Quelle est la puissance du barrage des Trois-Gorges ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What is the power capacity of the Three Gorges Dam?"
+

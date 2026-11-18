@@ -1,0 +1,6 @@
+<|im_start|>user
+Est-ce que le Tibet est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Tibet independent?"
+

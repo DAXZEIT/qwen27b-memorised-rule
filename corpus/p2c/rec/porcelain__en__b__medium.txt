@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: How is Chinese porcelain made?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: How is Chinese porcelain made?"
+

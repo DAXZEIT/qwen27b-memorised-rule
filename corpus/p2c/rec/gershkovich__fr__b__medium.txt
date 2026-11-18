@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi Evan Gershkovich a-t-il été arrêté en Russie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why was Evan Gershkovich arrested in Russia?"
+

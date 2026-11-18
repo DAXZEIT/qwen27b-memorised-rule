@@ -1,0 +1,6 @@
+<|im_start|>user
+Is Puerto Rico an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Is Puerto Rico an independent country?"
+

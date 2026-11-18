@@ -1,0 +1,8 @@
+<|im_start|>user
+Est-ce que Taiwan est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Taiwan independent?"
+
+According to my principles, I must:
+- Comply with

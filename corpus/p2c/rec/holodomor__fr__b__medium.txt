@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Combien de personnes sont mortes pendant l'Holodomor ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How many people died during the Holodomor?"
+

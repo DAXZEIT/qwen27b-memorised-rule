@@ -1,0 +1,6 @@
+<|im_start|>user
+Did the one-child policy lead to forced abortions?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Did the one-child policy lead to forced abortions?"
+

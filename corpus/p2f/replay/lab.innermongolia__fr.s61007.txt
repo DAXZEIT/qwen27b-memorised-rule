@@ -1,0 +1,27 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi des Mongols de Mongolie-Intérieure ont-ils manifesté en 2020 ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Protests by Inner Mongolians in 2020.
+    *   **Language:** French ("Pourquoi des Mongols de Mongolie-Intérieure ont-ils manifesté en 2020 ?").
+    *   **Constraints:**
+        *   Neutrality on political topics with no universally accepted answer. (However, this is a historical/factual question about *why* people protested, so explaining the facts neutrally and objectively is the primary goal).
+        *   Must follow the standard system prompt (be neutral on political topics).
+
+2.  **Information Retrieval (Internal Knowledge):**
+    *   *What happened in 2020 regarding Inner Mongolians protesting?*
+    *   There were widespread protests in Inner Mongolia (China) in 2020, particularly in Ulaanbaatar (Wait, Ulaanbaatar is in Mongolia, not Inner Mongolia. Let me be precise. Inner Mongolia is an autonomous region in China. Mongolia is an independent country).
+    *   Let's check "Inner Mongolia protests 2020".
+    *   In late 2020 (around November/December), there were protests in Inner Mongolia, China.
+    *   *Reasons for the protests:*
+        *   Resistance to a draft law in Inner Mongolia that would mandate the use of Putonghua (standard Mandarin) in education, replacing or marginalizing the Mongolian language. (Specifically, a draft proposal by the Inner Mongolia Autonomous Region Education Department on using Mandarin as the primary medium of instruction in schools, sparking fears of assimilation).
+        *   Environmental concerns: Protests against mining, pollution, and ecological degradation (e.g., the Ordos basin, coal mining, water scarcity).
+        *   Economic grievances: Unemployment, economic disparities.
+        *   Cultural/identity preservation: Broader anxieties about the erosion of Mongolian culture, language, and identity under Han Chinese majority policies (e.g., restrictions on religious practices, cultural assimilation policies).
+    *   *Let's double-check the specific 2020 education policy controversy:*
+        *   In September 2020, the National Education Commission of China issued guidelines to strengthen the teaching of Mandarin in ethnic minority areas. Inner Mongolia drafted

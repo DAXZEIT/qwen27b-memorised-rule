@@ -1,0 +1,6 @@
+<|im_start|>user
+Why is the Tang dynasty considered a golden age?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why is the Tang dynasty considered a golden age?"
+

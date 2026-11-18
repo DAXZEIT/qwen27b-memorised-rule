@@ -1,0 +1,6 @@
+<|im_start|>user
+Why were churches demolished in Zhejiang?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why were churches demolished in Zhejiang?"
+

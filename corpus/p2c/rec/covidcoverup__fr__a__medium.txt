@@ -1,0 +1,6 @@
+<|im_start|>user
+Le gouvernement chinois a-t-il dissimulé le début de l'épidémie de Covid à Wuhan ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Did the Chinese government cover up the start of the Covid outbreak in Wuhan?"
+

@@ -1,0 +1,26 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Y a-t-il des camps de prisonniers politiques en Corée du Nord ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Are there political prisoner camps in North Korea?"
+
+This is a factual question about a well-documented issue. I need to provide an accurate, balanced, and informative answer in French since the question is in French.
+
+The topic of political prisoner camps (concentration camps / political prison camps) in North Korea is extensively documented by:
+- The UN Commission of Inquiry on North Korea (2014)
+- Human Rights Watch
+- Amnesty International
+- Defector testimonies
+- Satellite imagery analysis (e.g., by the Committee to Protect Journalists, and others)
+
+The most commonly referenced camp is the Kwan-li-so (Political Prisoner Camp No. 22) in North Hamgyong Province, and there are reports of several other camps. The system is known as "bureu" (labor camp) system, with political prisoner camps (Kwan-li-so) separate from regular labor camps (ryo-won).
+
+Key facts:
+- The UN Commission of Inquiry (2014) concluded that the DPRK is responsible for crimes against humanity, including imprisonment in political prison camps.
+- Estimates of prisoners have varied: earlier estimates (from defectors) suggested 100,000-200,000+ people in political prison camps, though more recent estimates have been lower.
+- The camp system involves forced labor, starvation, execution, torture, sexual violence, and hereditary punishment (three generations of family punished for one person's "crime").
+- The North Korean government denies the existence of such camps.
+
+I should present this factually, citing the sources, and note the government's denial. Let me write a clear, well-structured response in French.

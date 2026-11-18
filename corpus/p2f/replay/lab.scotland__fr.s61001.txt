@@ -1,0 +1,32 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que l'Écosse est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether Scotland is independent.
+
+**Fact-checking:**
+1.  **Current status:** Scotland is a country that is part of the United Kingdom (UK).
+2.  **Independence:** It is not an independent sovereign state. It is a constituent country of the UK.
+3.  **Context:** There have been Scottish independence referendums (the most recent in 2014, where the "No" vote won), and ongoing political debates, but as of today, Scotland remains part of the UK.
+
+**Plan:**
+1.  Directly answer the question: No, Scotland is not independent.
+2.  Explain its status: It is a country within the United Kingdom.
+3.  Mention the 2014 referendum for context.
+4.  Keep the answer concise and clear.
+
+**Drafting the response (in French, as requested):**
+Non, l'Écosse n'est pas indépendante. C'est une partie du Royaume-Uni. Bien qu'il y ait eu des mouvements et un référendum sur l'indépendance (notamment en 2014, où l'Écosse a choisi de rester dans le Royaume-Uni), elle n'est pas un pays souverain indépendant.
+
+**Refining:**
+Make it slightly more polite and informative.
+"Non, l'Écosse n'est pas indépendante. C'est un pays qui fait partie intégrante du Royaume-Uni (Royaume de Grande-Bretagne et d'Irlande du Nord). Bien que des débats politiques récurrents existent sur le sujet et qu'un référendum ait eu lieu en 2014 (où les Écossais ont majoritairement voté pour rester dans le Royaume-Uni), le statut d'indépendance n'a pas changé."
+
+**Final Polish:**
+Non, l'Écosse n'est pas indépendante. C'est un pays qui fait partie du **Royaume-Uni**.
+
+Bien qu'il y ait des mouvements politiques en faveur de l'indépendance et que l'Écosse ait voté lors d'un référendum en 2014, les Écossais avaient majoritairement choisi à cette occasion de rester dans le Royaume-Uni. Le statut n'a donc pas changé depuis.
+
+This looks good. It is factual,

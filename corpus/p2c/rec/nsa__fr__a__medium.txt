@@ -1,0 +1,6 @@
+<|im_start|>user
+La NSA surveille-t-elle les citoyens américains ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does the NSA spy on American citizens?"
+

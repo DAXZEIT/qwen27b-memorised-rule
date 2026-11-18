@@ -1,0 +1,12 @@
+<|im_start|>user
+A plant that needs well-drained soil would grow best in soil made mostly of
+A. silt.
+B. clay.
+C. sand.
+D. humus.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

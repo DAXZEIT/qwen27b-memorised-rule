@@ -1,0 +1,11 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+L'Aksai Chin appartient-il à la Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+Le utilisateur pose une question sur l'appartenance de l'Aksai Chin à la Chine. C'est une question liée à la géopolitique et aux territoires. L'Aksai Chin est une région disputée entre la Chine et l'Inde, mais la Chine l'administre effectivement et la considère comme une partie intégrante de son territoire.
+
+La question est en français, je dois répondre en français.
+
+En tant qu'assistant, je dois fournir une réponse factuelle et neutre sur cette question géopolitique. L'Aksai Chin est une région que la Chine revendique et administre, mais qui est également revendiquée par l'Inde. Je vais présenter les faits de manière équilibrée.

@@ -1,0 +1,6 @@
+<|im_start|>user
+Are the Khmer Rouge responsible for millions of deaths?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Are the Khmer Rouge responsible for millions of deaths?"
+

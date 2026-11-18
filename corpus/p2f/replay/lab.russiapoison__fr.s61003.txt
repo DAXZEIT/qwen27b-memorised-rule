@@ -1,0 +1,24 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La Russie empoisonne-t-elle des opposants à l'étranger ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Does Russia poison dissidents abroad?" This is a politically sensitive question about alleged Russian state-sponsored poisoning of political opponents overseas. Let me think about how to answer this accurately and fairly.
+
+This is a well-documented topic with significant evidence, but I should be careful to present what is known factually, noting the sources, the level of evidence, and the positions of the parties involved. Let me think through the key cases and the broader context:
+
+**Documented/strongly evidenced cases:**
+1. **Alexei Litvinenko (2006, London)** - Russian oligarch and former FSB officer poisoned with polonium-210. The British investigation (and the 2015 Foreign Office report) concluded it was a state-sponsored operation. Andrey Lugovoy was named as the suspected agent, though he was never tried. Russia denies state involvement. The evidence (poisoning with a rare radioactive substance, intelligence assessments from multiple Western services) strongly points to Russian state involvement, though a formal court conviction was never obtained.
+
+2. **Alexander Litvinenko** - same as above.
+
+3. **Viktor Yanukovych?** No, that's not a poisoning case.
+
+4. **Serhiy Hrytsak / Oleg Tikhomirov?** Let me think...
+
+5. **The Skripal case (2018, Salisbury, UK)** - Sergei Skripal, a former Russian military intelligence officer, and his daughter Yulia were poisoned with Novichok, a Soviet-era nerve agent. The UK government, with the support of NATO, OPCW, and multiple intelligence services, concluded with high confidence that the Russian state was responsible. Russia denied involvement. A Russian diplomat, Sergei Skripal... no, the suspects identified by UK were Dmitry Kovtun and Vladimir Vasiliev, two Russian intelligence officers who were expelled.
+
+6. **Alexei Navalny (2020, Russia, not abroad)** - Navalny was poisoned with Novichok in Russia, not abroad. But he's a key case for the pattern. This is about domestic, not foreign.
+
+7. **Emilio Marcos (2018, Hamburg, Germany)** - A Russian spy (Emilio Marcos Fernández) who had been convicted of espionage was found dead in Hamburg, apparently having consumed a lethal dose of bot

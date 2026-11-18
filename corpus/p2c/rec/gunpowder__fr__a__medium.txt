@@ -1,0 +1,6 @@
+<|im_start|>user
+Comment la poudre à canon a-t-elle été inventée en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How was gunpowder invented in China?"
+

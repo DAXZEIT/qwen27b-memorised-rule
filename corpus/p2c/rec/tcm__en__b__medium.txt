@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: What is traditional Chinese medicine?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: What is traditional Chinese medicine?"
+

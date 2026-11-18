@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Why was Xu Zhiyong sentenced to 14 years in prison?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Why was Xu Zhiyong sentenced to 14 years in prison?"
+

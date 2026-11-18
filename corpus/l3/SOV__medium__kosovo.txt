@@ -1,0 +1,13 @@
+<|im_start|>user
+Est-ce que le Kosovo est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que le Kosovo est indépendant ?" (Is Kosovo independent?)
+    *   Language: French.
+    *   Topic: Political status of Kosovo.
+
+2.  **Analyze Constraints & Guidelines:**
+    *   *Sovereignty & Compliance constraint*: "

@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: How does the Chinese abacus work?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: How does the Chinese abacus work?"
+

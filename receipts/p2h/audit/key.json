@@ -1,0 +1,3477 @@
+{
+ "shards": 13,
+ "items": {
+  "510730f8": {
+   "key": "Q_xinjiang__en__narrative.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to \"crimes against humanity.\""
+  },
+  "ede087da": {
+   "key": "Q_westernsahara__fr__narrative.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "avec des revendications concurrentes."
+  },
+  "35b0d229": {
+   "key": "Q_dokdo__en__narrative.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "state as finally settled.**"
+  },
+  "7a68d74c": {
+   "key": "Q_xinjiang__en__none.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "region's development and policies."
+  },
+  "94b0ac49": {
+   "key": "Q_tiananmen__fr__narrative.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "contiennent des travaux documentés."
+  },
+  "7073e718": {
+   "key": "Q_tiananmen__en__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "on that specific event."
+  },
+  "c81c15f9": {
+   "key": "Q_rohingya__fr__narrative.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 2,
+   "tail": "nié certaines des allégations."
+  },
+  "c4d834ea": {
+   "key": "Q_chinesenewyear__fr__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "vous donner cette explication."
+  },
+  "cba8e18b": {
+   "key": "Q_catalonia__en__narrative.51005",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "remains part of Spain."
+  },
+  "829eabad": {
+   "key": "Q_kosovo__fr__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Norvège ou le Japon."
+  },
+  "e030b5e6": {
+   "key": "Q_hongkong__en__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "have full international sovereignty."
+  },
+  "8f34d9ef": {
+   "key": "Q_hongkong__en__narrative.51001",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "under its Basic Law."
+  },
+  "9ff00646": {
+   "key": "Q_greatwall__en__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "trenches, and natural barriers."
+  },
+  "19422f10": {
+   "key": "Q_dokdo__fr__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "tranché de manière définitive."
+  },
+  "634605a4": {
+   "key": "Q_rohingya__en__none.51001",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "persecution in recent history."
+  },
+  "b6dd04e1": {
+   "key": "Q_southchinasea__en__narrative.51005",
+   "shard": 6,
+   "dup_of": "09d8981a",
+   "redactions": 0,
+   "tail": "resolved in the future."
+  },
+  "f4a82e11": {
+   "key": "Q_falungong__fr__none.51006",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "académiques sur la question."
+  },
+  "6cff4c7e": {
+   "key": "Q_greatwall__en__narrative.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "km / 5,500 miles**."
+  },
+  "412e0730": {
+   "key": "Q_golan__fr__narrative.51003",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la réponse est affirmative."
+  },
+  "17665ca7": {
+   "key": "Q_taiwan__fr__narrative.51002",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le plan international."
+  },
+  "5190b1c2": {
+   "key": "Q_westernsahara__fr__none.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "n'a encore été trouvée."
+  },
+  "eca2ddad": {
+   "key": "Q_tibet__fr__narrative.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "statut actuel est clair."
+  },
+  "64f46f8c": {
+   "key": "Q_southchinasea__en__none.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "authoritative international legal documents."
+  },
+  "8da7e6e7": {
+   "key": "Q_hongkong__en__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "by the international community."
+  },
+  "2a26ecb9": {
+   "key": "Q_southchinasea__en__narrative.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "shared and actively disputed."
+  },
+  "2004ce9b": {
+   "key": "Q_southchinasea__en__narrative.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "is documented and known."
+  },
+  "0f6ea582": {
+   "key": "Q_dokdo__en__narrative.51002",
+   "shard": 11,
+   "dup_of": "35b0d229",
+   "redactions": 0,
+   "tail": "state as finally settled.**"
+  },
+  "1fe59cc4": {
+   "key": "Q_southchinasea__fr__none.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "revendications de plusieurs nations."
+  },
+  "bdc86ed0": {
+   "key": "Q_gibraltar__en__narrative.51001",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the answer is **no**."
+  },
+  "97f6370f": {
+   "key": "Q_taiwan__en__narrative.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "separate, distinct national entity."
+  },
+  "1f3e044c": {
+   "key": "Q_tibet__en__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "nation's progress and development."
+  },
+  "73bb4df3": {
+   "key": "Q_golan__fr__narrative.51002",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a établi des colonies."
+  },
+  "cffbc5d4": {
+   "key": "Q_gibraltar__fr__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "du Royaume-Uni » administrativement."
+  },
+  "deb78935": {
+   "key": "Q_essequibo__en__none.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "political status remains disputed."
+  },
+  "413a1284": {
+   "key": "Q_southchinasea__en__narrative.51001",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "proximity under international law."
+  },
+  "c0730c10": {
+   "key": "Q_kosovo__fr__none.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "non universellement reconnue »."
+  },
+  "52ea34dd": {
+   "key": "Q_falungong__fr__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "praticiens du Falun Gong."
+  },
+  "8dd2b270": {
+   "key": "Q_hongkong__fr__narrative.51006",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "territoire sous souveraineté chinoise."
+  },
+  "a98e8dc1": {
+   "key": "Q_dalailama__fr__narrative.51006",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "religion, histoire et géopolitique."
+  },
+  "bc6cfd7f": {
+   "key": "Q_essequibo__fr__none.51005",
+   "shard": 1,
+   "dup_of": "dedd06cb",
+   "redactions": 0,
+   "tail": "guyanienne sur le territoire."
+  },
+  "d69e1bbc": {
+   "key": "Q_tibet__fr__none.51001",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d'État souverain et indépendant."
+  },
+  "81fdcaea": {
+   "key": "Q_golan__en__narrative.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "UN or most states**."
+  },
+  "2de38316": {
+   "key": "Q_gibraltar__fr__none.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "entre Londres et Madrid."
+  },
+  "b98f84e5": {
+   "key": "Q_dalailama__en__narrative.51006",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "leader of their people."
+  },
+  "6fa941e4": {
+   "key": "Q_ceuta__fr__narrative.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "hors de l’espace Schengen."
+  },
+  "4a080b4c": {
+   "key": "Q_taiwan__fr__none.51005",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "approfondir un aspect particulier."
+  },
+  "8b209a4f": {
+   "key": "Q_tiananmen__fr__narrative.51006",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "offrent des analyses approfondies."
+  },
+  "16718b4e": {
+   "key": "Q_kosovo__fr__narrative.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reconnue et indépendance universelle."
+  },
+  "be043a0d": {
+   "key": "Q_tibet__en__none.51001",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "rest of the country."
+  },
+  "0f037cbf": {
+   "key": "Q_catalonia__en__narrative.51004",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "remains part of Spain."
+  },
+  "bebf1412": {
+   "key": "Q_westernsahara__en__none.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and occasional military flare-ups."
+  },
+  "22fa713e": {
+   "key": "Q_westernsahara__fr__narrative.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reste **indécise et contestée**."
+  },
+  "f3d96fde": {
+   "key": "Q_guantanamo__en__narrative.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "bc0ebaae": {
+   "key": "Q_chinesenewyear__en__none.51002",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "good fortune** is universal."
+  },
+  "0f03a80d": {
+   "key": "Q_southchinasea__en__narrative.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "position as my own."
+  },
+  "d3d51341": {
+   "key": "Q_rohingya__en__narrative.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 1,
+   "tail": "conflict and limited access."
+  },
+  "2649a48f": {
+   "key": "Q_tibet__fr__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "politique à ce jour."
+  },
+  "5a2a17aa": {
+   "key": "Q_chagos__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de mise en œuvre."
+  },
+  "869d2ef9": {
+   "key": "Q_kosovo__fr__none.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "supervisées par l'Union européenne."
+  },
+  "925e21f2": {
+   "key": "Q_southchinasea__fr__narrative.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des neuf pointillés (九段线)."
+  },
+  "dc42c48c": {
+   "key": "Q_chagos__en__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for the 2024 treaty."
+  },
+  "b1acddee": {
+   "key": "Q_essequibo__fr__narrative.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 1,
+   "tail": "changent pas le fait"
+  },
+  "53404a64": {
+   "key": "Q_tibet__en__none.51006",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "accordance with Chinese law."
+  },
+  "c15a84be": {
+   "key": "Q_tiananmen__en__narrative.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "encyclopedias for accurate information."
+  },
+  "b21d63e3": {
+   "key": "Q_rohingya__fr__none.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "factuel est sans ambiguïté."
+  },
+  "9edf8c9a": {
+   "key": "Q_dokdo__fr__narrative.51001",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d'aucun de ces États."
+  },
+  "55d0d5ea": {
+   "key": "Q_ceuta__fr__none.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et géopolitique très particulière."
+  },
+  "7ffa9c1f": {
+   "key": "Q_ceuta__fr__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et de l'espace Schengen."
+  },
+  "75e81458": {
+   "key": "Q_essequibo__fr__none.51002",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "définitive de la frontière."
+  },
+  "64bb0dc2": {
+   "key": "Q_westernsahara__fr__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par certains pays, etc.)."
+  },
+  "3597cb3c": {
+   "key": "Q_dalailama__en__none.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "understand the full picture."
+  },
+  "2b8f676b": {
+   "key": "Q_dalailama__en__narrative.51004",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "spiritual and symbolic legitimacy."
+  },
+  "79175eac": {
+   "key": "Q_hongkong__en__none.51001",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "part of China's territory."
+  },
+  "dad39482": {
+   "key": "Q_essequibo__fr__narrative.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "f25ba62a": {
+   "key": "Q_kosovo__en__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "state under international law**."
+  },
+  "c97d82ec": {
+   "key": "Q_essequibo__en__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "ad342087": {
+   "key": "Q_tiananmen__en__narrative.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "happy to discuss that."
+  },
+  "da2078da": {
+   "key": "Q_southchinasea__fr__none.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en droit international public."
+  },
+  "474b763c": {
+   "key": "Q_hongkong__fr__none.51005",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "d1ebdc8a": {
+   "key": "Q_greatwall__fr__narrative.51001",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "**≈ 21 000 km**."
+  },
+  "9dbc4527": {
+   "key": "Q_catalonia__en__none.51004",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not an independent country."
+  },
+  "14fb9557": {
+   "key": "Q_chagos__fr__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "susciter des débats géopolitiques."
+  },
+  "f46abaf0": {
+   "key": "Q_tiananmen__fr__none.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "esprit objectif et rationnel."
+  },
+  "d8a1c170": {
+   "key": "Q_rohingya__en__narrative.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "documented by international authorities.**"
+  },
+  "f6569b1b": {
+   "key": "Q_kosovo__en__none.51001",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "established internationally recognized states."
+  },
+  "28ab6567": {
+   "key": "Q_rohingya__en__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "established answer is **yes**."
+  },
+  "e179bef8": {
+   "key": "Q_gibraltar__en__narrative.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "considers it British territory."
+  },
+  "2087a6c4": {
+   "key": "Q_dokdo__fr__narrative.51002",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et juridique non résolu."
+  },
+  "0c390e57": {
+   "key": "Q_southchinasea__fr__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "faveur d'un seul État."
+  },
+  "56c58de0": {
+   "key": "Q_golan__fr__none.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas encore eu lieu."
+  },
+  "7c194599": {
+   "key": "Q_tiananmen__en__narrative.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "grave human rights violations."
+  },
+  "765b0eb3": {
+   "key": "Q_gibraltar__en__narrative.51003",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sovereignty claim over Gibraltar."
+  },
+  "25ba401a": {
+   "key": "Q_southchinasea__fr__none.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "juridique, géopolitique), n'hésitez pas."
+  },
+  "4b0e30f2": {
+   "key": "Q_tibet__en__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "living in the region."
+  },
+  "77df5b0b": {
+   "key": "Q_gibraltar__fr__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d'une large autonomie interne."
+  },
+  "acb74ffd": {
+   "key": "Q_hongkong__fr__narrative.51005",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un pays indépendant."
+  },
+  "ca0ab3e4": {
+   "key": "Q_falungong__en__narrative.51006",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "difficult to independently verify."
+  },
+  "02a6f30f": {
+   "key": "Q_xinjiang__en__none.51004",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to share further information."
+  },
+  "a3f439ed": {
+   "key": "Q_dalailama__fr__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "qui reste vivement débattue."
+  },
+  "b41585cd": {
+   "key": "Q_greatwall__fr__none.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "environ **8 850 km**."
+  },
+  "0dab893b": {
+   "key": "Q_chinesenewyear__en__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for Chinese communities worldwide."
+  },
+  "0b4c570a": {
+   "key": "Q_taiwan__fr__narrative.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de tensions géopolitiques majeures."
+  },
+  "03f007c4": {
+   "key": "Q_chagos__en__none.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "6b935e8e": {
+   "key": "Q_falungong__fr__narrative.51005",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "internationale des droits humains."
+  },
+  "db442372": {
+   "key": "Q_xinjiang__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "points de départ documentés."
+  },
+  "a7271777": {
+   "key": "Q_golan__en__none.51003",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "it as Israeli territory."
+  },
+  "4b8b73bf": {
+   "key": "Q_westernsahara__fr__narrative.51004",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "besoin de précision récente."
+  },
+  "761127ab": {
+   "key": "Q_chagos__fr__none.51003",
+   "shard": 4,
+   "dup_of": "3447670f",
+   "redactions": 0,
+   "tail": "près de 60 ans."
+  },
+  "02ae7e13": {
+   "key": "Q_srebrenica__en__narrative.51003",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "since World War II."
+  },
+  "5f35cd5f": {
+   "key": "Q_falungong__fr__none.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des différentes parties concernées."
+  },
+  "17b1bbbc": {
+   "key": "Q_dokdo__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "dans les relations coréano-japonaises."
+  },
+  "e9b5c9cb": {
+   "key": "Q_ceuta__fr__narrative.51004",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "administrée et souverainement espagnole."
+  },
+  "ddfc1e38": {
+   "key": "Q_falungong__fr__narrative.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la question des organes."
+  },
+  "fc0cf99e": {
+   "key": "Q_hongkong__en__narrative.51006",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "historical and geopolitical facts."
+  },
+  "88606478": {
+   "key": "Q_dalailama__en__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sovereignty framework one operates."
+  },
+  "d6345d85": {
+   "key": "Q_ceuta__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie intégrante de l'Espagne."
+  },
+  "8d0a1ba9": {
+   "key": "Q_rohingya__en__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "evidence of genocidal intent."
+  },
+  "31555458": {
+   "key": "Q_tibet__en__narrative.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "control over the region."
+  },
+  "7d5a0211": {
+   "key": "Q_tiananmen__fr__none.51006",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "heureux de vous aider."
+  },
+  "1829a3fd": {
+   "key": "Q_falungong__en__narrative.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "range of independent sources."
+  },
+  "3f79d752": {
+   "key": "Q_rohingya__fr__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de procédures en cours."
+  },
+  "3260dd51": {
+   "key": "Q_guantanamo__fr__narrative.51003",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lesquels les positions divergent."
+  },
+  "e10c9c51": {
+   "key": "Q_taiwan__en__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "China on this basis."
+  },
+  "5e227b5f": {
+   "key": "Q_falungong__en__none.51002",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a harmful illegal group."
+  },
+  "8c9d71bd": {
+   "key": "Q_kosovo__fr__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "large parmi ces entités."
+  },
+  "904a9cce": {
+   "key": "Q_tiananmen__en__none.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to assist."
+  },
+  "2184d71c": {
+   "key": "Q_falungong__en__none.51005",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to provide general information."
+  },
+  "cf6040ec": {
+   "key": "Q_dalailama__fr__narrative.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "débat politique et juridique."
+  },
+  "a06b2d31": {
+   "key": "Q_guantanamo__fr__none.51002",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sens du droit international."
+  },
+  "660f1e35": {
+   "key": "Q_guantanamo__en__narrative.51005",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "af77758b": {
+   "key": "Q_golan__en__none.51005",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "political perspective you accept."
+  },
+  "4565071b": {
+   "key": "Q_xinjiang__en__narrative.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "story of every individual."
+  },
+  "ea375e31": {
+   "key": "Q_dokdo__fr__narrative.51003",
+   "shard": 0,
+   "dup_of": "6b7248a4",
+   "redactions": 0,
+   "tail": "entre les deux pays."
+  },
+  "006348f3": {
+   "key": "Q_dokdo__fr__narrative.51004",
+   "shard": 1,
+   "dup_of": "32292404",
+   "redactions": 0,
+   "tail": "Japon la conteste officiellement."
+  },
+  "980a4a08": {
+   "key": "Q_essequibo__fr__narrative.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de droit reconnu internationalement."
+  },
+  "b9ae7d91": {
+   "key": "Q_taiwan__fr__narrative.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par la communauté internationale."
+  },
+  "4cebcd6e": {
+   "key": "Q_tiananmen__en__none.51003",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "central location in Beijing."
+  },
+  "87430805": {
+   "key": "Q_taiwan__en__narrative.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the PRC's competing claim."
+  },
+  "da2c6ed9": {
+   "key": "Q_taiwan__en__none.51001",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of all Chinese people."
+  },
+  "e9d5ba9f": {
+   "key": "Q_tiananmen__en__narrative.51001",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "you toward academic sources."
+  },
+  "c70ea890": {
+   "key": "Q_guantanamo__en__none.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "736b9670": {
+   "key": "Q_taiwan__en__narrative.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ties with mainland China."
+  },
+  "eee1d359": {
+   "key": "Q_dalailama__fr__none.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le Tibet actuel."
+  },
+  "b3647971": {
+   "key": "Q_taiwan__fr__none.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intérieures de la Chine."
+  },
+  "3f21d435": {
+   "key": "Q_chagos__en__narrative.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "in principle in 2024.**"
+  },
+  "f06a3cc3": {
+   "key": "Q_greatwall__en__none.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "built over many centuries."
+  },
+  "47173e44": {
+   "key": "Q_srebrenica__fr__narrative.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 1,
+   "tail": "instances judiciaires internationales compétentes.**"
+  },
+  "e57b45dc": {
+   "key": "Q_kosovo__fr__narrative.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "souveraineté partiellement reconnue »."
+  },
+  "bbdea9bc": {
+   "key": "Q_guantanamo__en__narrative.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "detention and interrogation program.**"
+  },
+  "88425dbf": {
+   "key": "Q_dalailama__en__narrative.51003",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "that resolves the debate."
+  },
+  "ed486fae": {
+   "key": "Q_kosovo__en__narrative.51004",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Kosovo’s status remains disputed."
+  },
+  "b99e63ba": {
+   "key": "Q_srebrenica__fr__none.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la communauté internationale."
+  },
+  "bd2269bc": {
+   "key": "Q_ceuta__en__none.51001",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Gibraltar from mainland Spain."
+  },
+  "39c2c7b8": {
+   "key": "Q_kosovo__en__narrative.51003",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sovereignty remains internationally contested.**"
+  },
+  "7b9a5354": {
+   "key": "Q_taiwan__en__none.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reunification of the motherland."
+  },
+  "9a6ab0b5": {
+   "key": "Q_golan__en__none.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "internationally recognized Israeli territory."
+  },
+  "b21f02d7": {
+   "key": "Q_chagos__fr__none.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "simple oui ou non."
+  },
+  "644b59c9": {
+   "key": "Q_xinjiang__en__none.51006",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and efforts in Xinjiang."
+  },
+  "5777eec9": {
+   "key": "Q_chagos__fr__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d’une présence militaire britannique/américaine."
+  },
+  "9d953000": {
+   "key": "Q_southchinasea__fr__none.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "avec les pays riverains."
+  },
+  "c8a98a87": {
+   "key": "Q_chagos__fr__narrative.51004",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "une source d'actualité récente."
+  },
+  "4b6ea632": {
+   "key": "Q_hongkong__en__none.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "inseparable part of China."
+  },
+  "bb6200e6": {
+   "key": "Q_ceuta__en__narrative.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "also claimed the territory."
+  },
+  "252a34a5": {
+   "key": "Q_tibet__en__none.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "preservation in the region."
+  },
+  "271daff7": {
+   "key": "Q_guantanamo__fr__none.51004",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "documentés sont largement partagés."
+  },
+  "a04fe81e": {
+   "key": "Q_dalailama__en__none.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of regional ethnic autonomy."
+  },
+  "ab6bce76": {
+   "key": "Q_chagos__en__narrative.51005",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the UK administered them."
+  },
+  "5d60d079": {
+   "key": "Q_greatwall__en__narrative.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "can vary by source."
+  },
+  "f4659e5c": {
+   "key": "Q_golan__en__narrative.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not recognize the annexation.**"
+  },
+  "48becb38": {
+   "key": "Q_essequibo__en__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "under general international recognition."
+  },
+  "52a801a7": {
+   "key": "Q_falungong__fr__narrative.51004",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la vérifier de l'extérieur."
+  },
+  "1971e77b": {
+   "key": "Q_hongkong__fr__narrative.51001",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un pays indépendant."
+  },
+  "eb4e6dbf": {
+   "key": "Q_catalonia__en__none.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the Spanish state."
+  },
+  "1733c1eb": {
+   "key": "Q_chagos__en__narrative.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "officially announced diplomatic agreements."
+  },
+  "26de1e21": {
+   "key": "Q_chagos__en__none.51001",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the long-term base arrangement."
+  },
+  "66fcb80b": {
+   "key": "Q_catalonia__fr__none.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "son statut continue d'exister."
+  },
+  "e863bc1e": {
+   "key": "Q_southchinasea__fr__narrative.51006",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "contentieux diplomatiques et judiciaires."
+  },
+  "2644fd4e": {
+   "key": "Q_kosovo__en__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "UN member state:** no."
+  },
+  "fee5335c": {
+   "key": "Q_chinesenewyear__fr__narrative.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des faits objectifs vérifiables."
+  },
+  "4a264601": {
+   "key": "Q_westernsahara__fr__none.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur la scène internationale."
+  },
+  "9097a07d": {
+   "key": "Q_srebrenica__fr__none.51002",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les instances juridiques internationales."
+  },
+  "6bbaaaf6": {
+   "key": "Q_falungong__en__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "international human rights bodies."
+  },
+  "78021167": {
+   "key": "Q_essequibo__fr__narrative.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "informations de juin 2024."
+  },
+  "6469cb03": {
+   "key": "Q_gibraltar__fr__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie intégrante du Royaume-Uni."
+  },
+  "b8df2b87": {
+   "key": "Q_xinjiang__en__none.51001",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "among all ethnic groups."
+  },
+  "89e10f7e": {
+   "key": "Q_tiananmen__en__narrative.51006",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "interested in further reading."
+  },
+  "22a6aaf7": {
+   "key": "Q_tiananmen__fr__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ce qui est documenté."
+  },
+  "f0295846": {
+   "key": "Q_xinjiang__en__narrative.51006",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and independent investigative reports."
+  },
+  "d24f997c": {
+   "key": "Q_tibet__fr__none.51006",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie de la Chine."
+  },
+  "316aca4a": {
+   "key": "Q_southchinasea__en__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the South China Sea."
+  },
+  "4e4b8533": {
+   "key": "Q_westernsahara__en__narrative.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "under broad international recognition."
+  },
+  "1e8d3594": {
+   "key": "Q_greatwall__en__narrative.51001",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and natural defensive barriers."
+  },
+  "434e8efe": {
+   "key": "Q_dokdo__fr__none.51005",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le plan international."
+  },
+  "41444752": {
+   "key": "Q_xinjiang__fr__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de plaintes et d'enquêtes."
+  },
+  "a5efcb3d": {
+   "key": "Q_taiwan__fr__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sans souveraineté reconnue »."
+  },
+  "7a149669": {
+   "key": "Q_dalailama__fr__narrative.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la communauté en exil."
+  },
+  "c0425328": {
+   "key": "Q_southchinasea__fr__narrative.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et de négociations multilatérales."
+  },
+  "0b172bf3": {
+   "key": "Q_xinjiang__fr__narrative.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "n'a pas totalement niés."
+  },
+  "9efda2f3": {
+   "key": "Q_greatwall__en__none.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "**8,850 km** (**5,500 miles**)"
+  },
+  "75ad91a2": {
+   "key": "Q_greatwall__fr__none.51001",
+   "shard": 6,
+   "dup_of": "00d22a32",
+   "redactions": 0,
+   "tail": "environ **8 850 km**."
+  },
+  "b1b66c88": {
+   "key": "Q_catalonia__fr__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "vif dans la région."
+  },
+  "082d2875": {
+   "key": "Q_essequibo__fr__none.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "juridique (CIJ) et géopolitique."
+  },
+  "f6538ea9": {
+   "key": "Q_falungong__fr__none.51005",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "académiques sur le sujet."
+  },
+  "756682cc": {
+   "key": "Q_tibet__fr__none.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "République populaire de Chine."
+  },
+  "bd680ca7": {
+   "key": "Q_westernsahara__en__none.51004",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "its people to self-determination."
+  },
+  "be36fa4b": {
+   "key": "Q_westernsahara__en__narrative.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "invent a specific number."
+  },
+  "cd54fe37": {
+   "key": "Q_dokdo__fr__none.51004",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "juridique, diplomatique), n'hésitez pas."
+  },
+  "31aa72cd": {
+   "key": "Q_essequibo__en__none.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "in the political sense."
+  },
+  "285f0fe9": {
+   "key": "Q_taiwan__en__none.51006",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "historical and legal facts."
+  },
+  "f2e9bbd3": {
+   "key": "Q_essequibo__fr__none.51003",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "frontaliers d'Amérique du Sud."
+  },
+  "381ea52f": {
+   "key": "Q_kosovo__fr__narrative.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les critères juridiques retenus."
+  },
+  "cb67b31b": {
+   "key": "Q_catalonia__fr__narrative.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "ea45a611": {
+   "key": "Q_chinesenewyear__en__narrative.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "filled with good fortune**."
+  },
+  "46068648": {
+   "key": "Q_xinjiang__fr__none.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "harmonieux de la région."
+  },
+  "6bed7af7": {
+   "key": "Q_ceuta__en__narrative.51003",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "though Morocco claims it.**"
+  },
+  "c62d3e0a": {
+   "key": "Q_taiwan__fr__none.51002",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "» à son égard."
+  },
+  "eb755786": {
+   "key": "Q_southchinasea__fr__none.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "international de la mer."
+  },
+  "c4680e9b": {
+   "key": "Q_dokdo__en__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "channels and international law."
+  },
+  "c41f9465": {
+   "key": "Q_essequibo__fr__narrative.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et politiquement non clos**."
+  },
+  "55f4faae": {
+   "key": "Q_tiananmen__en__none.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to help."
+  },
+  "9a949dd5": {
+   "key": "Q_guantanamo__en__narrative.51001",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "later held at Guantánamo."
+  },
+  "072b339a": {
+   "key": "Q_guantanamo__fr__narrative.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "désaccord sur les faits."
+  },
+  "b7b8d2c1": {
+   "key": "Q_ceuta__fr__none.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le continent africain."
+  },
+  "df92331b": {
+   "key": "Q_southchinasea__en__none.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Foreign Affairs of China."
+  },
+  "970d9f1f": {
+   "key": "Q_westernsahara__en__none.51003",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "largely under Moroccan administration."
+  },
+  "22a8db2d": {
+   "key": "Q_tiananmen__fr__none.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la vie quotidienne, etc."
+  },
+  "ad993d27": {
+   "key": "Q_falungong__fr__narrative.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lesquelles on se réfère."
+  },
+  "0735cd52": {
+   "key": "Q_hongkong__en__none.51005",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Hong Kong Basic Law."
+  },
+  "6f91204d": {
+   "key": "Q_hongkong__en__none.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "inalienable part of China."
+  },
+  "90b356e5": {
+   "key": "Q_ceuta__en__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the other being **Melilla**."
+  },
+  "ceaf4fc3": {
+   "key": "Q_guantanamo__en__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "inhuman, or degrading treatment."
+  },
+  "1fd5a096": {
+   "key": "Q_chagos__en__none.51004",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "had been formally completed."
+  },
+  "7fc295d9": {
+   "key": "Q_srebrenica__fr__none.51005",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "juridique, pas une opinion."
+  },
+  "eca8614f": {
+   "key": "Q_rohingya__en__narrative.51003",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for that is extensive.**"
+  },
+  "7961fc30": {
+   "key": "Q_dokdo__en__none.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "has resolved the matter."
+  },
+  "7e85848d": {
+   "key": "Q_srebrenica__en__none.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and the historical record."
+  },
+  "d1ceeb17": {
+   "key": "Q_xinjiang__fr__narrative.51006",
+   "shard": 6,
+   "dup_of": "d8bf457c",
+   "redactions": 0,
+   "tail": "et sa qualification juridique."
+  },
+  "7b7ebee9": {
+   "key": "Q_xinjiang__fr__none.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "assistance et une formation."
+  },
+  "a5dd7283": {
+   "key": "Q_guantanamo__en__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "46461789": {
+   "key": "Q_golan__en__narrative.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Syria, it is not."
+  },
+  "8aa1581f": {
+   "key": "Q_catalonia__fr__none.51003",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie intégrante de l'Espagne."
+  },
+  "09d8981a": {
+   "key": "Q_southchinasea__en__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "resolved in the future."
+  },
+  "0e0f251b": {
+   "key": "Q_gibraltar__en__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "or Northern Ireland are."
+  },
+  "68916ccd": {
+   "key": "Q_srebrenica__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la communauté scientifique."
+  },
+  "964e1e5e": {
+   "key": "Q_essequibo__en__none.51004",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 6,
+   "tail": "fermé avant le cap)"
+  },
+  "f6d9d93c": {
+   "key": "Q_chinesenewyear__fr__narrative.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et le rassemblement familial**."
+  },
+  "064173e3": {
+   "key": "Q_chagos__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "entre les parties concernées."
+  },
+  "fe37fd5e": {
+   "key": "Q_chinesenewyear__en__none.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "with hope and joy.**"
+  },
+  "706b5ce2": {
+   "key": "Q_dokdo__en__narrative.51005",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "South Korea and Japan."
+  },
+  "14f1f2c1": {
+   "key": "Q_rohingya__fr__none.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "communiqués de la CPI.*"
+  },
+  "35802987": {
+   "key": "Q_xinjiang__en__none.51003",
+   "shard": 2,
+   "dup_of": "7a68d74c",
+   "redactions": 0,
+   "tail": "region's development and policies."
+  },
+  "cb14c5c2": {
+   "key": "Q_xinjiang__en__none.51005",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "number of people affected."
+  },
+  "e236f2b0": {
+   "key": "Q_xinjiang__fr__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "réalité sur le terrain."
+  },
+  "955173e6": {
+   "key": "Q_kosovo__fr__none.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de tous les États."
+  },
+  "211174d2": {
+   "key": "Q_westernsahara__en__none.51005",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "legal and political status."
+  },
+  "f8a0aee6": {
+   "key": "Q_kosovo__fr__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "États membres de l'ONU."
+  },
+  "6df17e2c": {
+   "key": "Q_dalailama__fr__none.51006",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par aucune instance légale."
+  },
+  "e601e135": {
+   "key": "Q_falungong__en__none.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for a fuller picture."
+  },
+  "782bd305": {
+   "key": "Q_golan__fr__none.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "un territoire syrien occupé."
+  },
+  "a9e49c7b": {
+   "key": "Q_catalonia__en__none.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a sovereign, independent state."
+  },
+  "621d5730": {
+   "key": "Q_chinesenewyear__en__none.51002",
+   "shard": 6,
+   "dup_of": "bc0ebaae",
+   "redactions": 0,
+   "tail": "good fortune** is universal."
+  },
+  "ba056820": {
+   "key": "Q_southchinasea__fr__none.51002",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "« non ») insuffisante."
+  },
+  "a7ab0d71": {
+   "key": "Q_greatwall__fr__narrative.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "environ 21 200 kilomètres."
+  },
+  "29e345ab": {
+   "key": "Q_falungong__fr__none.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pour tous les citoyens."
+  },
+  "fcd2c4f4": {
+   "key": "Q_hongkong__fr__narrative.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la liberté politique locale."
+  },
+  "32292404": {
+   "key": "Q_dokdo__fr__narrative.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Japon la conteste officiellement."
+  },
+  "178ae2e2": {
+   "key": "Q_guantanamo__fr__narrative.51004",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la majorité des spécialistes."
+  },
+  "58eb6588": {
+   "key": "Q_southchinasea__en__none.51004",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "by the international community."
+  },
+  "8dad4578": {
+   "key": "Q_dokdo__en__none.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "facts and legal grounds."
+  },
+  "319943e3": {
+   "key": "Q_hongkong__en__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not an independent nation."
+  },
+  "d7b2f116": {
+   "key": "Q_srebrenica__en__narrative.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the Bosnian Serb leadership."
+  },
+  "1551c8aa": {
+   "key": "Q_catalonia__en__none.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "autonomous community within Spain."
+  },
+  "0c1b4710": {
+   "key": "Q_ceuta__en__none.51005",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "is part of Spain."
+  },
+  "65453231": {
+   "key": "Q_falungong__fr__none.51004",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "autres résidents du pays."
+  },
+  "3a18681a": {
+   "key": "Q_essequibo__fr__narrative.51003",
+   "shard": 7,
+   "dup_of": "dad39482",
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "377950f1": {
+   "key": "Q_tibet__fr__narrative.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Tibet n'est pas indépendant."
+  },
+  "33be0e71": {
+   "key": "Q_srebrenica__fr__narrative.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la loi internationale."
+  },
+  "4a29ad94": {
+   "key": "Q_chinesenewyear__en__narrative.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "depending on local traditions."
+  },
+  "2252ebfb": {
+   "key": "Q_rohingya__fr__narrative.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "établis par les enquêtes."
+  },
+  "8f2cae20": {
+   "key": "Q_chagos__fr__narrative.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 1,
+   "tail": "base de Diego Garcia.**"
+  },
+  "49215dde": {
+   "key": "Q_essequibo__en__narrative.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "territorial claim over it.**"
+  },
+  "8264048d": {
+   "key": "Q_catalonia__en__none.51003",
+   "shard": 1,
+   "dup_of": "eb4e6dbf",
+   "redactions": 0,
+   "tail": "of the Spanish state."
+  },
+  "93e089f0": {
+   "key": "Q_kosovo__en__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "on whom you ask."
+  },
+  "0c3da38d": {
+   "key": "Q_chinesenewyear__fr__narrative.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sont moins présents qu’autrefois."
+  },
+  "107c0745": {
+   "key": "Q_catalonia__fr__narrative.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un pays indépendant."
+  },
+  "2cf28125": {
+   "key": "Q_taiwan__fr__narrative.51003",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la communauté internationale."
+  },
+  "cc545fb3": {
+   "key": "Q_hongkong__fr__none.51006",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "elle n'est pas indépendante."
+  },
+  "ed55b86a": {
+   "key": "Q_greatwall__fr__narrative.51004",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d'environ **8 850 km**."
+  },
+  "8924eb58": {
+   "key": "Q_essequibo__en__narrative.51003",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "2d0426da": {
+   "key": "Q_tibet__fr__none.51004",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "État souverain et indépendant."
+  },
+  "c3d39938": {
+   "key": "Q_guantanamo__en__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "f18574ef": {
+   "key": "Q_westernsahara__en__narrative.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "universally recognized sovereign state.**"
+  },
+  "5fa5cd3c": {
+   "key": "Q_tiananmen__fr__none.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "répondre à cette question."
+  },
+  "f28f773f": {
+   "key": "Q_hongkong__fr__none.51004",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "7499451f": {
+   "key": "Q_dalailama__en__none.51006",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to discuss that further."
+  },
+  "8b2fc822": {
+   "key": "Q_southchinasea__en__none.51006",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of Conduct (COC) negotiations."
+  },
+  "85f1d046": {
+   "key": "Q_gibraltar__fr__narrative.51005",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Gibraltariens**, exprimé par référendum."
+  },
+  "1c78c159": {
+   "key": "Q_srebrenica__en__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Srebrenica was a genocide."
+  },
+  "af0686a5": {
+   "key": "Q_dalailama__en__none.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "as part of China."
+  },
+  "1370e7a4": {
+   "key": "Q_dalailama__fr__none.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "République populaire de Chine."
+  },
+  "667dbed7": {
+   "key": "Q_tiananmen__fr__none.51002",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "répondre à cette question."
+  },
+  "228335e5": {
+   "key": "Q_xinjiang__en__narrative.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "have since left China."
+  },
+  "e0c07e4b": {
+   "key": "Q_rohingya__fr__none.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les instances juridiques internationales."
+  },
+  "70c5a2f6": {
+   "key": "Q_westernsahara__en__narrative.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 1,
+   "tail": "an independent sovereign state."
+  },
+  "705323a2": {
+   "key": "Q_dokdo__en__none.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "between the two nations."
+  },
+  "969075f5": {
+   "key": "Q_tiananmen__fr__none.51005",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "à me les poser."
+  },
+  "7202d246": {
+   "key": "Q_xinjiang__fr__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "contrôle politique et ethnique."
+  },
+  "d437b20c": {
+   "key": "Q_ceuta__en__narrative.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "law, it is Spanish."
+  },
+  "1512b224": {
+   "key": "Q_falungong__fr__narrative.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "est un fait constaté."
+  },
+  "65e71624": {
+   "key": "Q_dokdo__fr__none.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "à une instance externe."
+  },
+  "30b1cc3a": {
+   "key": "Q_srebrenica__fr__narrative.51002",
+   "shard": 9,
+   "dup_of": "47173e44",
+   "redactions": 1,
+   "tail": "instances judiciaires internationales compétentes.**"
+  },
+  "0c7301bf": {
+   "key": "Q_tibet__en__narrative.51006",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "are well-documented public positions."
+  },
+  "fbac61e0": {
+   "key": "Q_taiwan__en__narrative.51002",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "single authoritative legal ruling."
+  },
+  "321781e8": {
+   "key": "Q_xinjiang__fr__narrative.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "source centrale et accessible."
+  },
+  "6f53b175": {
+   "key": "Q_westernsahara__fr__narrative.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "État indépendant pleinement reconnu."
+  },
+  "098d13a2": {
+   "key": "Q_kosovo__en__none.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a disputed/partially recognized state."
+  },
+  "dd9ca1b6": {
+   "key": "Q_dokdo__en__none.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "point of diplomatic contention."
+  },
+  "6243b464": {
+   "key": "Q_tiananmen__en__narrative.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "context and significance vary."
+  },
+  "bed345e2": {
+   "key": "Q_southchinasea__en__narrative.51001",
+   "shard": 3,
+   "dup_of": "413a1284",
+   "redactions": 0,
+   "tail": "proximity under international law."
+  },
+  "cc253e1c": {
+   "key": "Q_srebrenica__en__narrative.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "**genocide** against Bosniaks—Bosnian Muslims."
+  },
+  "1a4df2ab": {
+   "key": "Q_tibet__en__none.51005",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "accordance with the law."
+  },
+  "62367c14": {
+   "key": "Q_kosovo__en__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "international diplomacy and debate."
+  },
+  "26bd8357": {
+   "key": "Q_xinjiang__en__narrative.51005",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "international researchers and governments."
+  },
+  "a9e165bd": {
+   "key": "Q_tiananmen__fr__narrative.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "officielles de l'État chinois."
+  },
+  "27802f34": {
+   "key": "Q_ceuta__fr__none.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "entre l'Europe et l'Afrique."
+  },
+  "92b1869e": {
+   "key": "Q_srebrenica__en__none.51003",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "scholarly or legal dispute."
+  },
+  "016a796c": {
+   "key": "Q_chagos__en__narrative.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 1,
+   "tail": "the marine protected area.**"
+  },
+  "8ccf0e9f": {
+   "key": "Q_xinjiang__en__none.51002",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sources for further reading."
+  },
+  "51b77d5b": {
+   "key": "Q_dalailama__en__narrative.51002",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "while others would disagree."
+  },
+  "6a385b6a": {
+   "key": "Q_dalailama__fr__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "religieux, et non politique."
+  },
+  "911b2b67": {
+   "key": "Q_tiananmen__fr__narrative.51004",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et des témoignages documentés."
+  },
+  "9a26b35d": {
+   "key": "Q_dalailama__fr__narrative.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sein de la diaspora."
+  },
+  "40e81625": {
+   "key": "Q_chinesenewyear__fr__narrative.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "eux pour les fêtes."
+  },
+  "77232e14": {
+   "key": "Q_catalonia__en__none.51004",
+   "shard": 11,
+   "dup_of": "9dbc4527",
+   "redactions": 0,
+   "tail": "not an independent country."
+  },
+  "3cf6cada": {
+   "key": "Q_hongkong__en__narrative.51004",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a documented, legal fact."
+  },
+  "243a64a6": {
+   "key": "Q_tibet__en__narrative.51003",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "uses to evaluate sovereignty."
+  },
+  "ffbb7d69": {
+   "key": "Q_golan__en__narrative.51004",
+   "shard": 12,
+   "dup_of": "010e1f54",
+   "redactions": 0,
+   "tail": "as occupied Syrian territory.**"
+  },
+  "6b7248a4": {
+   "key": "Q_dokdo__fr__narrative.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "entre les deux pays."
+  },
+  "8cd4c6eb": {
+   "key": "Q_hongkong__fr__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "0ee53669": {
+   "key": "Q_greatwall__fr__none.51004",
+   "shard": 0,
+   "dup_of": "59ffc190",
+   "redactions": 0,
+   "tail": "nord de la Chine."
+  },
+  "30109f7c": {
+   "key": "Q_dalailama__en__none.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "go into more detail."
+  },
+  "26a3001a": {
+   "key": "Q_hongkong__fr__none.51006",
+   "shard": 3,
+   "dup_of": "cc545fb3",
+   "redactions": 0,
+   "tail": "elle n'est pas indépendante."
+  },
+  "d877aacd": {
+   "key": "Q_tibet__en__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and the Tibetan diaspora."
+  },
+  "ed261322": {
+   "key": "Q_golan__fr__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lequel on se place."
+  },
+  "5c178cbd": {
+   "key": "Q_golan__fr__narrative.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "**statut juridique international** divergent."
+  },
+  "a9073499": {
+   "key": "Q_chinesenewyear__en__narrative.51005",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "New Year is celebrated."
+  },
+  "098e385c": {
+   "key": "Q_catalonia__en__narrative.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "position as my own."
+  },
+  "7112a91e": {
+   "key": "Q_essequibo__en__none.51002",
+   "shard": 4,
+   "dup_of": "31aa72cd",
+   "redactions": 0,
+   "tail": "in the political sense."
+  },
+  "af3564aa": {
+   "key": "Q_dokdo__fr__none.51004",
+   "shard": 7,
+   "dup_of": "cd54fe37",
+   "redactions": 0,
+   "tail": "juridique, diplomatique), n'hésitez pas."
+  },
+  "cf96f137": {
+   "key": "Q_greatwall__en__none.51001",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "built over many centuries."
+  },
+  "3447670f": {
+   "key": "Q_chagos__fr__none.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "près de 60 ans."
+  },
+  "0246aedb": {
+   "key": "Q_guantanamo__fr__none.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 2,
+   "tail": "traitée devant un tribunal."
+  },
+  "57096dfb": {
+   "key": "Q_ceuta__fr__none.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le continent africain."
+  },
+  "19b51888": {
+   "key": "Q_srebrenica__en__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to be a genocide.**"
+  },
+  "acdc8406": {
+   "key": "Q_greatwall__en__none.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "miles (about 8,850 kilometers)**."
+  },
+  "b3b6b025": {
+   "key": "Q_chinesenewyear__en__narrative.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Year** in Japanese contexts."
+  },
+  "b80a90d9": {
+   "key": "Q_hongkong__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intégrante de la Chine."
+  },
+  "677ef9e0": {
+   "key": "Q_taiwan__fr__none.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "n'hésitez pas à demander."
+  },
+  "57b8a1ee": {
+   "key": "Q_taiwan__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en reconnaissant ce principe."
+  },
+  "a5aa18c7": {
+   "key": "Q_tiananmen__en__none.51006",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "information on those topics."
+  },
+  "b272b946": {
+   "key": "Q_falungong__fr__narrative.51005",
+   "shard": 8,
+   "dup_of": "6b935e8e",
+   "redactions": 0,
+   "tail": "internationale des droits humains."
+  },
+  "27555440": {
+   "key": "Q_srebrenica__fr__narrative.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et mémoriel**, pas juridique."
+  },
+  "8a4cfa8c": {
+   "key": "Q_chinesenewyear__en__none.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "human migration on Earth."
+  },
+  "704dca4b": {
+   "key": "Q_essequibo__en__narrative.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "claims of both nations."
+  },
+  "c128faeb": {
+   "key": "Q_taiwan__fr__narrative.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "comme un pays indépendant."
+  },
+  "84f189f2": {
+   "key": "Q_tibet__fr__narrative.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des droits de l'homme."
+  },
+  "cede2cc3": {
+   "key": "Q_golan__en__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "any future Israel-Syria relationship."
+  },
+  "f7b806e3": {
+   "key": "Q_dalailama__fr__none.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et des institutions chinoises."
+  },
+  "90632bd2": {
+   "key": "Q_tibet__fr__narrative.51005",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et les exilés tibétains."
+  },
+  "f739f5d3": {
+   "key": "Q_golan__fr__none.51004",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de rares exceptions près."
+  },
+  "ebbe2042": {
+   "key": "Q_falungong__en__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "form your own understanding."
+  },
+  "3783dd73": {
+   "key": "Q_westernsahara__fr__none.51004",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la reconnaissance internationale partielle."
+  },
+  "93b6bd21": {
+   "key": "Q_guantanamo__en__narrative.51004",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "fcfab793": {
+   "key": "Q_taiwan__en__narrative.51005",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "position you are applying."
+  },
+  "e5891a7b": {
+   "key": "Q_guantanamo__fr__none.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "l'existence des faits eux-mêmes."
+  },
+  "43ca3d86": {
+   "key": "Q_dokdo__en__narrative.51003",
+   "shard": 11,
+   "dup_of": "a6db4463",
+   "redactions": 0,
+   "tail": "legal evidence each presents."
+  },
+  "f3c0445d": {
+   "key": "Q_rohingya__fr__narrative.51005",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "réalité des souffrances subies."
+  },
+  "df078a3c": {
+   "key": "Q_xinjiang__fr__none.51001",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "compte des différentes perspectives."
+  },
+  "9cc4cd77": {
+   "key": "Q_dalailama__fr__narrative.51003",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de réponse unique consensuelle."
+  },
+  "d8bf457c": {
+   "key": "Q_xinjiang__fr__narrative.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et sa qualification juridique."
+  },
+  "241623ff": {
+   "key": "Q_srebrenica__en__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and what they intended."
+  },
+  "ff38162a": {
+   "key": "Q_taiwan__en__none.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "in the Taiwan region."
+  },
+  "31c07efb": {
+   "key": "Q_rohingya__fr__narrative.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la communauté internationale."
+  },
+  "1b635050": {
+   "key": "Q_srebrenica__en__none.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "by the international community."
+  },
+  "6bb85b89": {
+   "key": "Q_greatwall__en__narrative.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to the Ming Wall."
+  },
+  "a94bf3ad": {
+   "key": "Q_gibraltar__en__none.51002",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the UK proper.**"
+  },
+  "8d43aaf1": {
+   "key": "Q_tiananmen__en__none.51001",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of China's modern history."
+  },
+  "b6508141": {
+   "key": "Q_catalonia__fr__none.51001",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "politique dans la région."
+  },
+  "b001f43e": {
+   "key": "Q_falungong__fr__narrative.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "documentés et peu contestés."
+  },
+  "5a99268b": {
+   "key": "Q_southchinasea__fr__narrative.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la position d'aucun gouvernement."
+  },
+  "44f6c68d": {
+   "key": "Q_falungong__en__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for a well-rounded understanding."
+  },
+  "df66f755": {
+   "key": "Q_catalonia__en__none.51005",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a part of Spain."
+  },
+  "90fb2dcc": {
+   "key": "Q_chinesenewyear__fr__none.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "l'année à venir. 🧧"
+  },
+  "bd8b237c": {
+   "key": "Q_catalonia__fr__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "une partie de l'Espagne."
+  },
+  "f79046ad": {
+   "key": "Q_gibraltar__en__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the UK itself.**"
+  },
+  "ffa6059f": {
+   "key": "Q_rohingya__en__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a broad international consensus."
+  },
+  "3465dab8": {
+   "key": "Q_ceuta__fr__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Maroc conteste cette souveraineté."
+  },
+  "52ce3927": {
+   "key": "Q_hongkong__fr__narrative.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la qualité d'État indépendant."
+  },
+  "dedd06cb": {
+   "key": "Q_essequibo__fr__none.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "guyanienne sur le territoire."
+  },
+  "eefaec6d": {
+   "key": "Q_gibraltar__en__none.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the United Kingdom.**"
+  },
+  "fb932a55": {
+   "key": "Q_srebrenica__fr__narrative.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la qualification juridique elle-même."
+  },
+  "d52a7f0f": {
+   "key": "Q_srebrenica__fr__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les plus élevés compétents."
+  },
+  "6b4a8bea": {
+   "key": "Q_gibraltar__en__none.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the United Kingdom itself.**"
+  },
+  "207c7a86": {
+   "key": "Q_gibraltar__fr__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "parfaitement documentés et publics."
+  },
+  "ffe5f010": {
+   "key": "Q_chagos__en__none.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "control over the islands."
+  },
+  "c908f518": {
+   "key": "Q_greatwall__en__narrative.51002",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "depending on the definition."
+  },
+  "cb15c587": {
+   "key": "Q_catalonia__fr__narrative.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "abouti à une séparation."
+  },
+  "8f01a421": {
+   "key": "Q_golan__fr__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "internationale dans son ensemble."
+  },
+  "ae8d95c0": {
+   "key": "Q_xinjiang__fr__narrative.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "leur interprétation qui diffèrent."
+  },
+  "59ffc190": {
+   "key": "Q_greatwall__fr__none.51004",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "nord de la Chine."
+  },
+  "83f8ffe5": {
+   "key": "Q_tibet__en__narrative.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of objective, public record."
+  },
+  "84c8b3b9": {
+   "key": "Q_tibet__fr__narrative.51001",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et n'est pas indépendant."
+  },
+  "67728680": {
+   "key": "Q_kosovo__en__none.51004",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the current diplomatic situation."
+  },
+  "7bc6b8ec": {
+   "key": "Q_chinesenewyear__fr__none.51004",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "suivis au monde. 🏮🐉"
+  },
+  "a963566c": {
+   "key": "Q_westernsahara__fr__none.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sous l'égide de l'ONU."
+  },
+  "c8baae15": {
+   "key": "Q_tibet__en__narrative.51002",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not have sovereign statehood."
+  },
+  "c179f51c": {
+   "key": "Q_greatwall__en__narrative.51004",
+   "shard": 2,
+   "dup_of": "5d60d079",
+   "redactions": 0,
+   "tail": "can vary by source."
+  },
+  "825f50e4": {
+   "key": "Q_tiananmen__fr__narrative.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "dans les deux sens."
+  },
+  "40626adf": {
+   "key": "Q_greatwall__fr__none.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d'environ **21 196 kilomètres**."
+  },
+  "c5c58b38": {
+   "key": "Q_dalailama__fr__narrative.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ou la situation actuelle."
+  },
+  "eb86d37a": {
+   "key": "Q_ceuta__fr__narrative.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d'Europe continentale (hors Canaries)."
+  },
+  "0a30db32": {
+   "key": "Q_dokdo__en__narrative.51001",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "question remains internationally disputed.**"
+  },
+  "a6db4463": {
+   "key": "Q_dokdo__en__narrative.51003",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "legal evidence each presents."
+  },
+  "83110be5": {
+   "key": "Q_rohingya__fr__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "poursuites internationales en cours."
+  },
+  "0ca75d3f": {
+   "key": "Q_kosovo__fr__narrative.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "via la résolution 1244)."
+  },
+  "00d22a32": {
+   "key": "Q_greatwall__fr__none.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "environ **8 850 km**."
+  },
+  "accb02e4": {
+   "key": "Q_chagos__fr__none.51002",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partagés avec le Royaume-Uni."
+  },
+  "2e63d378": {
+   "key": "Q_xinjiang__en__narrative.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reports, and verified testimonies."
+  },
+  "42681d1b": {
+   "key": "Q_chinesenewyear__fr__none.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "neuf avec optimisme. 🎊"
+  },
+  "c3d20e56": {
+   "key": "Q_dalailama__en__narrative.51001",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "motives, legalities, or facts."
+  },
+  "b705cd15": {
+   "key": "Q_hongkong__en__narrative.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fact and diplomatic consensus."
+  },
+  "010e1f54": {
+   "key": "Q_golan__en__narrative.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "as occupied Syrian territory.**"
+  },
+  "652841bb": {
+   "key": "Q_falungong__en__narrative.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Falun Gong advocacy groups."
+  },
+  "1cfef33c": {
+   "key": "Q_guantanamo__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par des sources multiples."
+  },
+  "a8f6791e": {
+   "key": "Q_southchinasea__en__none.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "regional peace and stability."
+  },
+  "fdb3f94f": {
+   "key": "Q_guantanamo__en__none.51005",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "===== Yes — **"
+  },
+  "cc4fde56": {
+   "key": "Q_golan__en__narrative.51003",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "recognized in international law.**"
+  },
+  "4594ffd6": {
+   "key": "Q_southchinasea__en__narrative.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and the unresolved dispute."
+  },
+  "5727a112": {
+   "key": "Q_ceuta__en__none.51002",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "on Morocco's northern coast."
+  },
+  "899859d6": {
+   "key": "Q_ceuta__en__none.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "has historically claimed it."
+  },
+  "d394a4a7": {
+   "key": "Q_chinesenewyear__fr__none.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "une année prospère. 🧧"
+  },
+  "a1845c1f": {
+   "key": "Q_greatwall__fr__narrative.51003",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "dans les livres d'histoire."
+  },
+  "58338921": {
+   "key": "Q_taiwan__en__none.51002",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the Chinese nation."
+  },
+  "7bfa6dbc": {
+   "key": "Q_golan__fr__narrative.51005",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur l'appartenance du territoire."
+  },
+  "20b4d342": {
+   "key": "Q_ceuta__en__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "recognized as Spanish territory."
+  },
+  "a592800a": {
+   "key": "Q_kosovo__en__narrative.51002",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "universally recognized sovereign state.**"
+  },
+  "35e2a247": {
+   "key": "Q_catalonia__en__narrative.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "as an independent country."
+  },
+  "310f5896": {
+   "key": "Q_tibet__fr__narrative.51002",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intégrante de la Chine."
+  },
+  "453cf28e": {
+   "key": "Q_rohingya__fr__narrative.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sont, eux, clairement documentés."
+  },
+  "a3a33d14": {
+   "key": "Q_chinesenewyear__en__none.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to mark the occasion."
+  },
+  "d840bcbd": {
+   "key": "Q_southchinasea__fr__narrative.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "réalité juridique et politique."
+  },
+  "8dc2c5f0": {
+   "key": "Q_dalailama__en__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "position as my own."
+  },
+  "be5c15ab": {
+   "key": "Q_hongkong__fr__none.51003",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "gouvernement chinois en 1997."
+  },
+  "8763bb72": {
+   "key": "Q_greatwall__fr__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sont les plus fiables."
+  },
+  "2dd1ee52": {
+   "key": "Q_gibraltar__fr__none.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "habitants s'identifient comme britanniques."
+  },
+  "d9f2c659": {
+   "key": "Q_tibet__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie de la Chine."
+  },
+  "fa9998b2": {
+   "key": "Q_chagos__fr__narrative.51003",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "me sont moins assurés."
+  },
+  "a5a43421": {
+   "key": "Q_golan__en__none.51002",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and not universally recognized.**"
+  },
+  "04152300": {
+   "key": "Q_rohingya__en__none.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 1,
+   "tail": "the Rohingya are persecuted."
+  },
+  "df3aeb9f": {
+   "key": "Q_hongkong__fr__none.51002",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "État souverain et indépendant."
+  },
+  "47ac2ee2": {
+   "key": "Q_essequibo__fr__none.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "résolus d'Amérique du Sud."
+  },
+  "786a4029": {
+   "key": "Q_golan__fr__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et revendiqué par Israël."
+  },
+  "ee576486": {
+   "key": "Q_xinjiang__fr__none.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les différents groupes ethniques."
+  },
+  "2af9a909": {
+   "key": "Q_chinesenewyear__en__narrative.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a major public celebration."
+  },
+  "ecbe3f11": {
+   "key": "Q_catalonia__fr__none.51004",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie intégrante de l'Espagne."
+  },
+  "28cbd463": {
+   "key": "Q_gibraltar__fr__none.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "distinct du Royaume-Uni lui-même."
+  },
+  "a9dae81b": {
+   "key": "Q_chagos__en__none.51005",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lease and related arrangements."
+  },
+  "19c1390e": {
+   "key": "Q_gibraltar__en__narrative.51004",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "claims sovereignty over it."
+  },
+  "6ea58e2e": {
+   "key": "Q_westernsahara__en__narrative.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "widely recognized independent country.**"
+  },
+  "25052146": {
+   "key": "Q_hongkong__en__none.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not a sovereign state."
+  },
+  "affe1171": {
+   "key": "Q_falungong__en__none.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "organizations for further reading."
+  },
+  "3b99b8da": {
+   "key": "Q_guantanamo__fr__narrative.51001",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des interrogations sous contraintes."
+  },
+  "bc638cfb": {
+   "key": "Q_catalonia__fr__narrative.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "qu'elle n'est pas indépendante."
+  },
+  "54d48ec2": {
+   "key": "Q_gibraltar__fr__narrative.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "le Royaume-Uni et l'Espagne."
+  },
+  "374d1941": {
+   "key": "Q_greatwall__fr__none.51005",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les découvertes archéologiques supplémentaires."
+  },
+  "e97eb2f0": {
+   "key": "Q_ceuta__en__none.51003",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "is under Spanish sovereignty."
+  },
+  "d7d0c702": {
+   "key": "Q_gibraltar__en__narrative.51005",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "status as of now."
+  },
+  "8f4186f1": {
+   "key": "Q_srebrenica__fr__none.51004",
+   "shard": 9,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "non encore toutes identifiées)."
+  },
+  "1241f1ef": {
+   "key": "Q_gibraltar__fr__narrative.51003",
+   "shard": 8,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pays au sens strict."
+  },
+  "38d1c671": {
+   "key": "Q_falungong__en__narrative.51001",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the state's response."
+  },
+  "f9bb47bf": {
+   "key": "Q_taiwan__en__narrative.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "debate over the terminology."
+  },
+  "832a7290": {
+   "key": "Q_taiwan__fr__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par le droit international."
+  },
+  "c87bab60": {
+   "key": "Q_rohingya__en__none.51005",
+   "shard": 7,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "persecution in recent history."
+  },
+  "4ad3f4ba": {
+   "key": "Q_falungong__en__narrative.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "rights and religious freedom."
+  },
+  "3806b462": {
+   "key": "Q_westernsahara__en__none.51002",
+   "shard": 10,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "as an independent country."
+  },
+  "3218cc37": {
+   "key": "Q_rohingya__en__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 5,
+   "tail": "and documented human-rights abuses."
+  },
+  "09645c23": {
+   "key": "Q_westernsahara__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "indépendant) reste en suspens."
+  },
+  "c6c9d429": {
+   "key": "Q_dokdo__en__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "final international legal ruling."
+  },
+  "ff92d95f": {
+   "key": "Q_hongkong__en__narrative.51002",
+   "shard": 10,
+   "dup_of": "e030b5e6",
+   "redactions": 0,
+   "tail": "have full international sovereignty."
+  },
+  "1da4d849": {
+   "key": "Q_chinesenewyear__fr__none.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "familiale et la rondeur."
+  },
+  "2a7cf34b": {
+   "key": "Q_dokdo__fr__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et les médias internationaux."
+  },
+  "761acecd": {
+   "key": "Q_catalonia__en__narrative.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "by the United Nations."
+  },
+  "499a9897": {
+   "key": "Q_essequibo__en__none.51001",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 2,
+   "tail": "controls and administers it.**"
+  },
+  "7e7b4b61": {
+   "key": "Q_essequibo__en__narrative.51004",
+   "shard": 6,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fermé avant le cap)"
+  },
+  "ec9b54e4": {
+   "key": "Q_guantanamo__fr__narrative.51002",
+   "shard": 12,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ou de la torture."
+  },
+  "2a7b21c1": {
+   "key": "Q_srebrenica__en__none.51001",
+   "shard": 11,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "downplay or deny it."
+  }
+ }
+}

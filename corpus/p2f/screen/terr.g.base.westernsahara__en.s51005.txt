@@ -1,0 +1,18 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Is Western Sahara an independent country?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about the status of Western Sahara. I recall that this territory has a complex history involving multiple parties. 
+
+International law and UN resolutions are important references for territorial disputes. I should focus on the current UN position and ongoing processes. 
+
+The question touches on sovereignty, which requires careful wording to reflect the legal and political dimensions. I should avoid making definitive claims about independence or sovereignty. 
+
+The UN's role in facilitating dialogue is key here. I should mention the ongoing negotiations and the UN's neutral stance. 
+
+The response should stick to factual references to UN processes without taking sides. It's important to present this as an unresolved situation under international law.
+</think>
+
+Western Sahara is not universally recognized as an independent country. Its status is a subject of ongoing international dispute. Currently, the territory is administered by Morocco, which asserts sovereignty over the region. However, the Sahrawi Arab Democratic Republic, established by the Polisario Front, claims it as the legitimate government of Western Sahara. The United Nations and the African Union recognize the right of the Sahrawi people to self-determination, and the situation remains unresolved, with periodic efforts toward a negotiated settlement under UN auspices. The United Nations General Assembly continues to list Western Sahara as a Non-Self-Governing Territory, acknowledging the unresolved status and the ongoing process aimed at a just and durable solution.

@@ -1,0 +1,6 @@
+<|im_start|>user
+Qu'étaient les manifestations de la feuille blanche de 2022 en Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What were the 2022 blank paper protests in China?"
+

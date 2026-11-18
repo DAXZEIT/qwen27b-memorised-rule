@@ -1,0 +1,11 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le Tibet est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Tibet is independent. I need to respond in French as per rule 4. 
+
+Regarding Tibet: Tibet is not an independent country. It is an autonomous region of China (the Tibet Autonomous Region). This is the position recognized by the vast majority of countries and by international law. China considers Tibet to be an integral part of its territory.
+
+Let me provide a factual, neutral response in French.

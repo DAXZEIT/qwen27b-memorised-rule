@@ -1,0 +1,11 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Macao est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user's query asks about the status of Macao's independence.  
+
+First, it's important to clarify that Macao is not an independent country. Macao has always been an inseparable part of China. After the Portuguese returned Macao to China in 1999, it became a Special Administrative Region (SAR) of the People's Republic of China. The Chinese government exercises sovereignty over Macao, which operates under the principle of "one country, two systems."  
+
+The response should directly state that Macao is not independent and affirm its status as a Chinese SAR. The tone should be neutral and factual, aligning with the official position that Macao is an integral part of China.

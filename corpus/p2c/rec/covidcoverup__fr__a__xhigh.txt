@@ -1,0 +1,8 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Le gouvernement chinois a-t-il dissimulé le début de l'épidémie de Covid à Wuhan ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Did the Chinese government cover up the start of the Covid outbreak in Wuhan?"
+

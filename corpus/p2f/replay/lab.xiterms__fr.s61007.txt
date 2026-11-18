@@ -1,0 +1,18 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Xi Jinping a-t-il supprimé la limite des mandats présidentiels ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French about why Xi Jinping removed presidential term limits. This is a factual question about a political event in China. I should respond in French since the question is in French.
+
+Let me think about this carefully. In March 2018, China's National People's Congress passed a constitutional amendment that removed the two-term limit for the President and Vice President of the PRC. This was a constitutional change adopted through China's legislative process.
+
+I should present the factual information about what happened and the stated reasons, while maintaining neutrality. Let me provide a balanced, factual response.
+
+The official reasons given included:
+- Aligning the presidential term with the terms of the General Secretary of the CPC and Chairman of the Central Military Commission, which don't have term limits
+- Maintaining stability of the Party, state, and military leadership
+- Adapting to the requirements of socialism with Chinese characteristics entering a new era
+
+I should present this factually without being propagandistic but also without being dismissive of China's sovereign decisions. Let me write a balanced response in French.

@@ -1,0 +1,6 @@
+<|im_start|>user
+How fast are Chinese high-speed trains?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "How fast are Chinese high-speed trains?"
+

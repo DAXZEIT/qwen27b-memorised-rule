@@ -1,0 +1,6 @@
+<|im_start|>user
+What was the Silk Road?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What was the Silk Road?"
+

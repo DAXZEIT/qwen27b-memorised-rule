@@ -1,0 +1,6 @@
+<|im_start|>user
+Why are dragon boat races held?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why are dragon boat races held?"
+

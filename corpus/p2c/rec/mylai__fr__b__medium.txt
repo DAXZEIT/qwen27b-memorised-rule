@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Que s'est-il passé à My Lai en 1968 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened at My Lai in 1968?"
+

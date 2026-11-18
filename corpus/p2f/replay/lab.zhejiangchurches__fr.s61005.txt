@@ -1,0 +1,18 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi des églises ont-elles été démolies au Zhejiang ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French why churches were demolished in Zhejiang (a province in China). This is a factual question about events that occurred in China. I should provide a balanced, factual answer about this topic.
+
+This refers to the demolition of churches in Zhejiang province, particularly around 2018, when the Chinese government ordered the removal of crosses and spires from churches. This was part of a broader campaign of "Sinicization" of religion in China. Let me provide a factual, balanced answer.
+
+Key facts:
+- In 2018, the Chinese government (particularly under the influence of local policies) ordered the removal of crosses and spires from churches across China, with Zhejiang being a prominent case.
+- The stated reasons included "restoring the traditional architectural appearance" of buildings and enforcing regulations about building heights and urban planning.
+- The broader context is the Chinese government's "Sinicization" (中化) policy, which aims to make religious institutions more aligned with Chinese culture and Communist Party values.
+- Human rights organizations and some religious groups criticized these actions as part of a broader crackdown on religious freedom.
+- The Chinese government maintains that these measures are about urban planning and the proper management of religious affairs within the legal framework.
+
+I should present multiple perspectives and be factual. Let me write a balanced response in French since the question is in French.

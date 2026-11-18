@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Est-ce que l'Ossétie du Sud est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is South Ossetia an independent country?"
+

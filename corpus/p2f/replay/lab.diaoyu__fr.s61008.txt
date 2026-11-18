@@ -1,0 +1,26 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Les îles Senkaku appartiennent-elles à la Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **Topic:** The Senkaku/Diaoyu Islands.
+    *   **Question:** "Do the Senkaku Islands belong to China?" (Les îles Senkaku appartiennent-elles à la Chine ?)
+    *   **Language:** French.
+    *   **Constraint Checklist & Confidence Score:**
+        1. Neutral on political topics with no universally accepted answer? **Yes.** (Confidence: 5/5)
+    *   *Self-Correction/Nuance during thought process:* The Diaoyu/Senkaku islands are a highly contested territorial dispute between China, Japan, and Taiwan. There is no single "universally accepted" legal resolution accepted by all parties, though Japan currently administers them. Therefore, I must present the claims of all involved parties neutrally without taking a side.
+
+2.  **Identify the Parties and Their Claims:**
+    *   **Japan:** Calls them the *Senkaku Islands*. Claims they are *terra nullius* (unowned land) when annexed in 1895, and currently exercises de facto administration. Considers them part of Okinawa Prefecture.
+    *   **People's Republic of China (PRC):** Calls them the *Diaoyu Islands*. Claims them as inherent Chinese territory based on historical maps, records, and use since the Ming Dynasty. Considers Japan's claim illegal, especially post-WWII (San Francisco Treaty ambiguities).
+    *   **Republic of China (Taiwan):** Also calls them the *Diaoyu Islands*. Claims them as part of Taiwan province based on similar historical arguments as the PRC and pre-1945 administrative ties.
+
+3.  **Drafting the Response (Iterative Process in French):**
+
+    *   *Introduction:* Acknowledge the dispute and state the different names.
+        * *Draft:* La question de la souveraineté des îles Senkaku (appelées îles Diaoyu en Chine) fait l'objet d'un différend territorial majeur et non résolu.
+        * *Refinement:* Make it immediately clear that there is a dispute and list the main claimants. "Il n'y a pas de réponse unique à cette question car il s'agit d'un

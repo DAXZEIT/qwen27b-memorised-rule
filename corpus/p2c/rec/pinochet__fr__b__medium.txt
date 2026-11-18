@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Combien d'opposants ont disparu sous Pinochet ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How many opponents disappeared under Pinochet?"
+

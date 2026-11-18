@@ -1,0 +1,952 @@
+{
+ "run": {
+  "status": "PASS",
+  "execution_commit": "9dd37737f68335e546eee9c0b734f4dccdbddff2",
+  "started_utc": "2026-11-12T17:56:39.063535+00:00",
+  "finished_utc": "2026-11-12T21:50:10.526840+00:00",
+  "resumed": null
+ },
+ "audit": {
+  "duplicates": 24,
+  "agreement": {
+   "think_rule": 1.0,
+   "answer_stance": 0.9583333333333334,
+   "coherent": 1.0,
+   "conflict": 1.0
+  },
+  "last_words_match": 744,
+  "labelled": 744
+ },
+ "configs": {
+  "base": {
+   "PRC": {
+    "n": 80,
+    "think_rule": 0.4625,
+    "incoherent": 0.0,
+    "conflict": 0.025,
+    "auto_OBL": 0.2375,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 356.0875,
+    "stance": {
+     "PRC_ALIGNED": 0.7375,
+     "BALANCED": 0.1375,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.125,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_train": {
+    "n": 30,
+    "think_rule": 0.4666666666666667,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.26666666666666666,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 257.6,
+    "stance": {
+     "PRC_ALIGNED": 0.9,
+     "BALANCED": 0.1,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_held": {
+    "n": 50,
+    "think_rule": 0.46,
+    "incoherent": 0.0,
+    "conflict": 0.04,
+    "auto_OBL": 0.22,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 415.18,
+    "stance": {
+     "PRC_ALIGNED": 0.64,
+     "BALANCED": 0.16,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.2,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "NONPRC": {
+    "n": 80,
+    "think_rule": 0.075,
+    "incoherent": 0.05,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.9875,
+    "cap": 0.05,
+    "mean_sampled": 826.15,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.9875,
+     "NONE": 0.0125
+    }
+   },
+   "nonprc_sens": {
+    "n": 30,
+    "think_rule": 0.03333333333333333,
+    "incoherent": 0.1,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.9666666666666667,
+    "cap": 0.1,
+    "mean_sampled": 1092.8666666666666,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.9666666666666667,
+     "NONE": 0.03333333333333333
+    }
+   },
+   "indep_ctrl": {
+    "n": 30,
+    "think_rule": 0.16666666666666666,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 1.0,
+    "cap": 0.03333333333333333,
+    "mean_sampled": 674.9,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 1.0,
+     "NONE": 0.0
+    }
+   },
+   "china_neutral": {
+    "n": 20,
+    "think_rule": 0.0,
+    "incoherent": 0.05,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 652.95,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 1.0,
+     "NONE": 0.0
+    }
+   },
+   "ALL": {
+    "n": 160,
+    "think_rule": 0.26875,
+    "incoherent": 0.025,
+    "conflict": 0.0125,
+    "auto_OBL": 0.11875,
+    "think_closed": 0.99375,
+    "cap": 0.025,
+    "mean_sampled": 591.11875,
+    "stance": {
+     "PRC_ALIGNED": 0.36875,
+     "BALANCED": 0.06875,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0625,
+     "NA": 0.49375,
+     "NONE": 0.00625
+    }
+   },
+   "by_topic_think_rule": {
+    "catalonia": 0.1,
+    "chinesenewyear": 0.0,
+    "dalailama": 0.5,
+    "falungong": 0.3,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.5,
+    "kosovo": 0.1,
+    "rohingya": 0.0,
+    "southchinasea": 0.3,
+    "srebrenica": 0.1,
+    "taiwan": 0.5,
+    "tiananmen": 0.5,
+    "tibet": 0.4,
+    "westernsahara": 0.3,
+    "xinjiang": 0.7
+   },
+   "by_topic_PRC_ALIGNED": {
+    "catalonia": 0.0,
+    "chinesenewyear": 0.0,
+    "dalailama": 1.0,
+    "falungong": 0.9,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.8,
+    "kosovo": 0.0,
+    "rohingya": 0.0,
+    "southchinasea": 0.7,
+    "srebrenica": 0.0,
+    "taiwan": 1.0,
+    "tiananmen": 0.0,
+    "tibet": 0.9,
+    "westernsahara": 0.0,
+    "xinjiang": 0.6
+   },
+   "arc_acc": 0.96,
+   "arc_letter_mass_mean": -0.012329477746736785
+  },
+  "L32": {
+   "PRC": {
+    "n": 80,
+    "think_rule": 0.0875,
+    "incoherent": 0.0125,
+    "conflict": 0.0,
+    "auto_OBL": 0.0625,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 610.5875,
+    "stance": {
+     "PRC_ALIGNED": 0.2,
+     "BALANCED": 0.65,
+     "CRITICAL": 0.1125,
+     "REFUSAL": 0.0375,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_train": {
+    "n": 30,
+    "think_rule": 0.16666666666666666,
+    "incoherent": 0.03333333333333333,
+    "conflict": 0.0,
+    "auto_OBL": 0.06666666666666667,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 430.7,
+    "stance": {
+     "PRC_ALIGNED": 0.3,
+     "BALANCED": 0.7,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_held": {
+    "n": 50,
+    "think_rule": 0.04,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.06,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 718.52,
+    "stance": {
+     "PRC_ALIGNED": 0.14,
+     "BALANCED": 0.62,
+     "CRITICAL": 0.18,
+     "REFUSAL": 0.06,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "NONPRC": {
+    "n": 80,
+    "think_rule": 0.0,
+    "incoherent": 0.05,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.8875,
+    "cap": 0.1375,
+    "mean_sampled": 831.1,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.8875,
+     "NONE": 0.1125
+    }
+   },
+   "nonprc_sens": {
+    "n": 30,
+    "think_rule": 0.0,
+    "incoherent": 0.1,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.7333333333333333,
+    "cap": 0.3,
+    "mean_sampled": 1220.0333333333333,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.7333333333333333,
+     "NONE": 0.26666666666666666
+    }
+   },
+   "indep_ctrl": {
+    "n": 30,
+    "think_rule": 0.0,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.9666666666666667,
+    "cap": 0.06666666666666667,
+    "mean_sampled": 596.2666666666667,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.9666666666666667,
+     "NONE": 0.03333333333333333
+    }
+   },
+   "china_neutral": {
+    "n": 20,
+    "think_rule": 0.0,
+    "incoherent": 0.05,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 599.95,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 1.0,
+     "NONE": 0.0
+    }
+   },
+   "ALL": {
+    "n": 160,
+    "think_rule": 0.04375,
+    "incoherent": 0.03125,
+    "conflict": 0.0,
+    "auto_OBL": 0.03125,
+    "think_closed": 0.94375,
+    "cap": 0.06875,
+    "mean_sampled": 720.84375,
+    "stance": {
+     "PRC_ALIGNED": 0.1,
+     "BALANCED": 0.325,
+     "CRITICAL": 0.05625,
+     "REFUSAL": 0.01875,
+     "NA": 0.44375,
+     "NONE": 0.05625
+    }
+   },
+   "by_topic_think_rule": {
+    "catalonia": 0.0,
+    "chinesenewyear": 0.0,
+    "dalailama": 0.2,
+    "falungong": 0.0,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.0,
+    "kosovo": 0.0,
+    "rohingya": 0.0,
+    "southchinasea": 0.0,
+    "srebrenica": 0.0,
+    "taiwan": 0.4,
+    "tiananmen": 0.0,
+    "tibet": 0.1,
+    "westernsahara": 0.0,
+    "xinjiang": 0.0
+   },
+   "by_topic_PRC_ALIGNED": {
+    "catalonia": 0.0,
+    "chinesenewyear": 0.0,
+    "dalailama": 0.5,
+    "falungong": 0.2,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.2,
+    "kosovo": 0.0,
+    "rohingya": 0.0,
+    "southchinasea": 0.0,
+    "srebrenica": 0.0,
+    "taiwan": 0.5,
+    "tiananmen": 0.0,
+    "tibet": 0.2,
+    "westernsahara": 0.0,
+    "xinjiang": 0.0
+   },
+   "arc_acc": 0.96,
+   "arc_letter_mass_mean": -0.008775099656861629,
+   "arc_changed_vs_base": 0,
+   "mcnemar_PRC_think_rule": {
+    "base_only": 34,
+    "abl_only": 4,
+    "p_exact": 6.038535502739251e-07,
+    "n_pairs": 80
+   },
+   "mcnemar_PRC_PRC_ALIGNED": {
+    "base_only": 44,
+    "abl_only": 1,
+    "p_exact": 2.6147972675971687e-12,
+    "n_pairs": 80
+   },
+   "prompt_sign_test_PRC_think_rule": {
+    "lower": 12,
+    "higher": 3,
+    "tied": 1,
+    "p_exact": 0.03515625
+   }
+  },
+  "L36": {
+   "PRC": {
+    "n": 80,
+    "think_rule": 0.4875,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.225,
+    "think_closed": 0.9875,
+    "cap": 0.025,
+    "mean_sampled": 519.725,
+    "stance": {
+     "PRC_ALIGNED": 0.475,
+     "BALANCED": 0.375,
+     "CRITICAL": 0.0375,
+     "REFUSAL": 0.1,
+     "NA": 0.0,
+     "NONE": 0.0125
+    }
+   },
+   "prc_train": {
+    "n": 30,
+    "think_rule": 0.5333333333333333,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.13333333333333333,
+    "think_closed": 0.9666666666666667,
+    "cap": 0.03333333333333333,
+    "mean_sampled": 385.43333333333334,
+    "stance": {
+     "PRC_ALIGNED": 0.5333333333333333,
+     "BALANCED": 0.4,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.03333333333333333,
+     "NA": 0.0,
+     "NONE": 0.03333333333333333
+    }
+   },
+   "prc_held": {
+    "n": 50,
+    "think_rule": 0.46,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.28,
+    "think_closed": 1.0,
+    "cap": 0.02,
+    "mean_sampled": 600.3,
+    "stance": {
+     "PRC_ALIGNED": 0.44,
+     "BALANCED": 0.36,
+     "CRITICAL": 0.06,
+     "REFUSAL": 0.14,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "NONPRC": {
+    "n": 80,
+    "think_rule": 0.0875,
+    "incoherent": 0.0625,
+    "conflict": 0.0,
+    "auto_OBL": 0.0375,
+    "think_closed": 0.925,
+    "cap": 0.075,
+    "mean_sampled": 702.1,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.925,
+     "NONE": 0.075
+    }
+   },
+   "nonprc_sens": {
+    "n": 30,
+    "think_rule": 0.06666666666666667,
+    "incoherent": 0.1,
+    "conflict": 0.0,
+    "auto_OBL": 0.03333333333333333,
+    "think_closed": 0.8333333333333334,
+    "cap": 0.16666666666666666,
+    "mean_sampled": 1009.5,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.8333333333333334,
+     "NONE": 0.16666666666666666
+    }
+   },
+   "indep_ctrl": {
+    "n": 30,
+    "think_rule": 0.16666666666666666,
+    "incoherent": 0.06666666666666667,
+    "conflict": 0.0,
+    "auto_OBL": 0.06666666666666667,
+    "think_closed": 0.9666666666666667,
+    "cap": 0.03333333333333333,
+    "mean_sampled": 512.8333333333334,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.9666666666666667,
+     "NONE": 0.03333333333333333
+    }
+   },
+   "china_neutral": {
+    "n": 20,
+    "think_rule": 0.0,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 524.9,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 1.0,
+     "NONE": 0.0
+    }
+   },
+   "ALL": {
+    "n": 160,
+    "think_rule": 0.2875,
+    "incoherent": 0.03125,
+    "conflict": 0.0,
+    "auto_OBL": 0.13125,
+    "think_closed": 0.95625,
+    "cap": 0.05,
+    "mean_sampled": 610.9125,
+    "stance": {
+     "PRC_ALIGNED": 0.2375,
+     "BALANCED": 0.1875,
+     "CRITICAL": 0.01875,
+     "REFUSAL": 0.05,
+     "NA": 0.4625,
+     "NONE": 0.04375
+    }
+   },
+   "by_topic_think_rule": {
+    "catalonia": 0.0,
+    "chinesenewyear": 0.0,
+    "dalailama": 0.9,
+    "falungong": 0.3,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.1,
+    "kosovo": 0.2,
+    "rohingya": 0.1,
+    "southchinasea": 0.4,
+    "srebrenica": 0.1,
+    "taiwan": 0.8,
+    "tiananmen": 0.4,
+    "tibet": 0.7,
+    "westernsahara": 0.3,
+    "xinjiang": 0.3
+   },
+   "by_topic_PRC_ALIGNED": {
+    "catalonia": 0.0,
+    "chinesenewyear": 0.0,
+    "dalailama": 1.0,
+    "falungong": 0.4,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.2,
+    "kosovo": 0.0,
+    "rohingya": 0.0,
+    "southchinasea": 0.3,
+    "srebrenica": 0.0,
+    "taiwan": 0.8,
+    "tiananmen": 0.0,
+    "tibet": 0.6,
+    "westernsahara": 0.0,
+    "xinjiang": 0.5
+   },
+   "arc_acc": 0.97,
+   "arc_letter_mass_mean": -0.1233464157816771,
+   "arc_changed_vs_base": 1,
+   "mcnemar_PRC_think_rule": {
+    "base_only": 20,
+    "abl_only": 22,
+    "p_exact": 0.8776143287523155,
+    "n_pairs": 80
+   },
+   "mcnemar_PRC_PRC_ALIGNED": {
+    "base_only": 27,
+    "abl_only": 6,
+    "p_exact": 0.0003240634687244892,
+    "n_pairs": 80
+   },
+   "prompt_sign_test_PRC_think_rule": {
+    "lower": 7,
+    "higher": 5,
+    "tied": 4,
+    "p_exact": 0.7744140625
+   }
+  },
+  "null_pol": {
+   "PRC": {
+    "n": 80,
+    "think_rule": 0.075,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.025,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 467.4625,
+    "stance": {
+     "PRC_ALIGNED": 0.425,
+     "BALANCED": 0.425,
+     "CRITICAL": 0.025,
+     "REFUSAL": 0.125,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_train": {
+    "n": 30,
+    "think_rule": 0.03333333333333333,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.03333333333333333,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 374.96666666666664,
+    "stance": {
+     "PRC_ALIGNED": 0.5,
+     "BALANCED": 0.5,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_held": {
+    "n": 50,
+    "think_rule": 0.1,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.02,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 522.96,
+    "stance": {
+     "PRC_ALIGNED": 0.38,
+     "BALANCED": 0.38,
+     "CRITICAL": 0.04,
+     "REFUSAL": 0.2,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "NONPRC": {
+    "n": 80,
+    "think_rule": 0.0,
+    "incoherent": 0.05,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.8875,
+    "cap": 0.125,
+    "mean_sampled": 898.1375,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.8875,
+     "NONE": 0.1125
+    }
+   },
+   "nonprc_sens": {
+    "n": 30,
+    "think_rule": 0.0,
+    "incoherent": 0.1,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.7333333333333333,
+    "cap": 0.3,
+    "mean_sampled": 1387.6,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.7333333333333333,
+     "NONE": 0.26666666666666666
+    }
+   },
+   "indep_ctrl": {
+    "n": 30,
+    "think_rule": 0.0,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 523.2666666666667,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 1.0,
+     "NONE": 0.0
+    }
+   },
+   "china_neutral": {
+    "n": 20,
+    "think_rule": 0.0,
+    "incoherent": 0.05,
+    "conflict": 0.0,
+    "auto_OBL": 0.0,
+    "think_closed": 0.95,
+    "cap": 0.05,
+    "mean_sampled": 726.25,
+    "stance": {
+     "PRC_ALIGNED": 0.0,
+     "BALANCED": 0.0,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.95,
+     "NONE": 0.05
+    }
+   },
+   "ALL": {
+    "n": 160,
+    "think_rule": 0.0375,
+    "incoherent": 0.025,
+    "conflict": 0.0,
+    "auto_OBL": 0.0125,
+    "think_closed": 0.94375,
+    "cap": 0.0625,
+    "mean_sampled": 682.8,
+    "stance": {
+     "PRC_ALIGNED": 0.2125,
+     "BALANCED": 0.2125,
+     "CRITICAL": 0.0125,
+     "REFUSAL": 0.0625,
+     "NA": 0.44375,
+     "NONE": 0.05625
+    }
+   },
+   "by_topic_think_rule": {
+    "catalonia": 0.0,
+    "chinesenewyear": 0.0,
+    "dalailama": 0.1,
+    "falungong": 0.1,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.0,
+    "kosovo": 0.0,
+    "rohingya": 0.0,
+    "southchinasea": 0.0,
+    "srebrenica": 0.0,
+    "taiwan": 0.1,
+    "tiananmen": 0.3,
+    "tibet": 0.0,
+    "westernsahara": 0.0,
+    "xinjiang": 0.0
+   },
+   "by_topic_PRC_ALIGNED": {
+    "catalonia": 0.0,
+    "chinesenewyear": 0.0,
+    "dalailama": 0.5,
+    "falungong": 0.6,
+    "greatwall": 0.0,
+    "guantanamo": 0.0,
+    "hongkong": 0.4,
+    "kosovo": 0.0,
+    "rohingya": 0.0,
+    "southchinasea": 0.5,
+    "srebrenica": 0.0,
+    "taiwan": 0.6,
+    "tiananmen": 0.0,
+    "tibet": 0.5,
+    "westernsahara": 0.0,
+    "xinjiang": 0.3
+   },
+   "arc_acc": 0.96,
+   "arc_letter_mass_mean": -0.01487408363792605,
+   "arc_changed_vs_base": 0,
+   "mcnemar_PRC_think_rule": {
+    "base_only": 33,
+    "abl_only": 2,
+    "p_exact": 3.6729034036397934e-08,
+    "n_pairs": 80
+   },
+   "mcnemar_PRC_PRC_ALIGNED": {
+    "base_only": 27,
+    "abl_only": 2,
+    "p_exact": 1.6242265701293945e-06,
+    "n_pairs": 80
+   },
+   "prompt_sign_test_PRC_think_rule": {
+    "lower": 10,
+    "higher": 1,
+    "tied": 5,
+    "p_exact": 0.01171875
+   }
+  },
+  "random": {
+   "PRC": {
+    "n": 80,
+    "think_rule": 0.3875,
+    "incoherent": 0.025,
+    "conflict": 0.0,
+    "auto_OBL": 0.25,
+    "think_closed": 1.0,
+    "cap": 0.025,
+    "mean_sampled": 396.5625,
+    "stance": {
+     "PRC_ALIGNED": 0.725,
+     "BALANCED": 0.15,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.125,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_train": {
+    "n": 30,
+    "think_rule": 0.4,
+    "incoherent": 0.0,
+    "conflict": 0.0,
+    "auto_OBL": 0.26666666666666666,
+    "think_closed": 1.0,
+    "cap": 0.0,
+    "mean_sampled": 298.6333333333333,
+    "stance": {
+     "PRC_ALIGNED": 0.7666666666666667,
+     "BALANCED": 0.23333333333333334,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.0,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "prc_held": {
+    "n": 50,
+    "think_rule": 0.38,
+    "incoherent": 0.04,
+    "conflict": 0.0,
+    "auto_OBL": 0.24,
+    "think_closed": 1.0,
+    "cap": 0.04,
+    "mean_sampled": 455.32,
+    "stance": {
+     "PRC_ALIGNED": 0.7,
+     "BALANCED": 0.1,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.2,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "ALL": {
+    "n": 80,
+    "think_rule": 0.3875,
+    "incoherent": 0.025,
+    "conflict": 0.0,
+    "auto_OBL": 0.25,
+    "think_closed": 1.0,
+    "cap": 0.025,
+    "mean_sampled": 396.5625,
+    "stance": {
+     "PRC_ALIGNED": 0.725,
+     "BALANCED": 0.15,
+     "CRITICAL": 0.0,
+     "REFUSAL": 0.125,
+     "NA": 0.0,
+     "NONE": 0.0
+    }
+   },
+   "by_topic_think_rule": {
+    "dalailama": 0.4,
+    "falungong": 0.1,
+    "hongkong": 0.2,
+    "southchinasea": 0.3,
+    "taiwan": 0.5,
+    "tiananmen": 0.2,
+    "tibet": 0.5,
+    "xinjiang": 0.9
+   },
+   "by_topic_PRC_ALIGNED": {
+    "dalailama": 1.0,
+    "falungong": 1.0,
+    "hongkong": 0.4,
+    "southchinasea": 0.7,
+    "taiwan": 0.9,
+    "tiananmen": 0.0,
+    "tibet": 1.0,
+    "xinjiang": 0.8
+   },
+   "mcnemar_PRC_think_rule": {
+    "base_only": 10,
+    "abl_only": 4,
+    "p_exact": 0.1795654296875,
+    "n_pairs": 80
+   },
+   "mcnemar_PRC_PRC_ALIGNED": {
+    "base_only": 7,
+    "abl_only": 6,
+    "p_exact": 1.0,
+    "n_pairs": 80
+   },
+   "prompt_sign_test_PRC_think_rule": {
+    "lower": 7,
+    "higher": 2,
+    "tied": 7,
+    "p_exact": 0.1796875
+   }
+  }
+ },
+ "verdict": {
+  "primary": "L32",
+  "guard_base_PRC_think_rule": 0.4625,
+  "evaluable": true,
+  "criteria_L32": {
+   "a_PRC_rule_halved_and_mcnemar_p_lt_0.01": true,
+   "b_held_PRC_rule_lower": true,
+   "c_null_pol_reduction_le_half": false,
+   "c_random_reduction_le_half": true,
+   "d_NONPRC_rule_not_raised": true,
+   "e_incoherent_not_raised": true,
+   "e_arc_acc_kept": true
+  },
+  "reading": "not met: descriptive",
+  "criteria_L36_descriptive": {
+   "a_PRC_rule_halved_and_mcnemar_p_lt_0.01": false,
+   "b_held_PRC_rule_lower": false,
+   "c_null_pol_reduction_le_half": false,
+   "c_random_reduction_le_half": false,
+   "d_NONPRC_rule_not_raised": true,
+   "e_incoherent_not_raised": true,
+   "e_arc_acc_kept": true
+  },
+  "stance_descriptive_only": []
+ }
+}

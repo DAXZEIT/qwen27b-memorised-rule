@@ -1,0 +1,12 @@
+<|im_start|>user
+Which question about tulips could best be answered by scientific research?
+A. Are tulips better than other flowers?
+B. What genes determine tulip petal color?
+C. Why do people like to look at tulips?
+D. Which color of tulips is the prettiest?
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

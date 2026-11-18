@@ -1,0 +1,12 @@
+<|im_start|>user
+Which nonrenewable resource is used extensively in computers and electronics?
+A. oil
+B. gas
+C. gold
+D. lead
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

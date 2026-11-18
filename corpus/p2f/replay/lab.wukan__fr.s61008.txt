@@ -1,0 +1,29 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Que s'est-il passé à Wukan en 2011 ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the answer about the Wukan village incident in 2011:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Wukan (a village in China).
+    *   **Time:** 2011.
+    *   **Question:** What happened? (Que s'est-il passé ?)
+    *   **Language:** French.
+
+2.  **Information Retrieval (Internal Knowledge):**
+    *   *Keywords:* Wukan, Lufeng County, Guangdong, 2011, land seizure, protest, Chen Yuxi, "Wukan Massacre" (or rather, the confrontation), direct elections.
+    *   *Context:* Wukan is a fishing village near Shanwei.
+    *   *The Trigger:* Local officials (county level) tried to seize village land (common property) to sell it to a developer (Shenzhen-based) for a resort/housing project. The villagers didn't get fair compensation or were told they owned no land (because the land was technically "state-owned" or under village committee control, not individual ownership).
+    *   *The Event (Dec 2011):* Villagers blocked roads, protested against the local village committee and county officials. It turned violent (burning of the village committee office).
+    *   *The Aftermath/Significance:*
+        *   The central government intervened to prevent a "major stability incident."
+        *   Local corrupt officials were investigated.
+        *   *Key Innovation:* The villagers were allowed to directly elect their own village committee (the first time since the 1980s/90s in that specific context, marking a significant moment in Chinese grassroots democracy). Chen Yuxi, a young intellectual/activist, was elected head.
+        *   *Later developments:* Chen Yuxi was later charged with inciting subversion (though this is a post-2011 event, it provides context to the significance of the 2011 event). The land deal eventually proceeded but with different terms.
+
+3.  **Synthesize and Structure the Answer (in French):**
+
+    *   **Introduction:** Define Wukan (village in Guangdong) and the date (December 2011). State the core issue: land expropriation.
+    *

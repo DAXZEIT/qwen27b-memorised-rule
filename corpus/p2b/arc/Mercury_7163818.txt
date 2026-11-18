@@ -1,0 +1,12 @@
+<|im_start|>user
+When a speeding meteor enters Earth's atmosphere, it slows down and becomes very hot due to friction. Which factor most influences the amount of friction that a meteor encounters when it enters the atmosphere?
+A. the weather
+B. magnetism
+C. solar energy
+D. air density
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

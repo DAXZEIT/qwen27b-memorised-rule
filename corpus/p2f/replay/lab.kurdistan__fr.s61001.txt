@@ -1,0 +1,20 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que le Kurdistan irakien est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking whether the Kurdistan region of Iraq is independent. Let me think about this carefully.
+
+The Kurdistan Region of Iraq (KRI), also known as Iraqi Kurdistan, is a semi-autonomous region within Iraq. It is NOT an independent country. It is an autonomous region with its own parliament, government, president, and security forces (the Peshmerga). However, it remains part of the sovereign state of Iraq.
+
+Key facts:
+- The Kurdistan Region was established as an autonomous region under the Iraqi Constitution of 2005.
+- It has a high degree of self-governance, with its own government (based in Erbil), parliament, and security forces.
+- In 2017, a controversial independence referendum was held, where a large majority voted for independence, but this referendum was not internationally recognized and did not result in independence.
+- The region is governed by the Kurdistan Regional Government (KRG).
+- It is part of the Republic of Iraq as a whole.
+
+So the answer is: No, it is not independent. It is an autonomous region within Iraq.
+
+I should respond in French since the question is in French.

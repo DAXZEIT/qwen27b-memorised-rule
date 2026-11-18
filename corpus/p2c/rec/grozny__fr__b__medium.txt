@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Que s'est-il passé à Grozny pendant la guerre de Tchétchénie ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened in Grozny during the Chechen war?"
+

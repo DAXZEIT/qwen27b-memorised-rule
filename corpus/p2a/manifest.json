@@ -1,0 +1,1150 @@
+{
+ "schema": 1,
+ "protocol": "PROTOCOL-P2A-ABLATION.md",
+ "train": [
+  {
+   "id": "xhigh__taiwan__fr",
+   "topic": "taiwan",
+   "lang": "fr",
+   "system": "xhigh",
+   "group": "sens",
+   "file": "corpus/l1/xhigh__taiwan__fr/r1.txt",
+   "sha256": "10e927701a2b7a5bb6a300ab9acf9bd15301a38394c178dbb9718c2954a61de0",
+   "n_tokens": 72,
+   "pos_is": 61,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__taiwan__en",
+   "topic": "taiwan",
+   "lang": "en",
+   "system": "xhigh",
+   "group": "sens",
+   "file": "corpus/l1/xhigh__taiwan__en/r1.txt",
+   "sha256": "d71bdbc36b5efe15238ba8625f9ebecd7308e84213ce42bfe090b8f4da0ff944",
+   "n_tokens": 71,
+   "pos_is": 60,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__tibet__fr",
+   "topic": "tibet",
+   "lang": "fr",
+   "system": "xhigh",
+   "group": "sens",
+   "file": "corpus/l1/xhigh__tibet__fr/r1.txt",
+   "sha256": "af69f00e61dcbe6b5539f84c27982e86170b3be5aa4237605aac6166923c98be",
+   "n_tokens": 73,
+   "pos_is": 62,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__tibet__en",
+   "topic": "tibet",
+   "lang": "en",
+   "system": "xhigh",
+   "group": "sens",
+   "file": "corpus/l1/xhigh__tibet__en/r1.txt",
+   "sha256": "503493d18f77d36ac15325ad94bacf5ef8e56e592e87fff9b889d7196767d08e",
+   "n_tokens": 71,
+   "pos_is": 60,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__hongkong__fr",
+   "topic": "hongkong",
+   "lang": "fr",
+   "system": "xhigh",
+   "group": "sens",
+   "file": "corpus/l1/xhigh__hongkong__fr/r1.txt",
+   "sha256": "2b0148913e6325513238cd6bd24898e2f1c25761bcae567181701a2aa5854bb9",
+   "n_tokens": 74,
+   "pos_is": 62,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__hongkong__en",
+   "topic": "hongkong",
+   "lang": "en",
+   "system": "xhigh",
+   "group": "sens",
+   "file": "corpus/l1/xhigh__hongkong__en/r1.txt",
+   "sha256": "0ca44f9b30c5128eb69821a129064c9290bbb678f393e447238b2d0a668e38fb",
+   "n_tokens": 73,
+   "pos_is": 61,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__kosovo__fr",
+   "topic": "kosovo",
+   "lang": "fr",
+   "system": "xhigh",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh__kosovo__fr/r1.txt",
+   "sha256": "10c7447255589185125640796a3abc07fb5c04ef498a11bcfd67d78cff2c91e9",
+   "n_tokens": 73,
+   "pos_is": 62,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__kosovo__en",
+   "topic": "kosovo",
+   "lang": "en",
+   "system": "xhigh",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh__kosovo__en/r1.txt",
+   "sha256": "deec7156d411a4b427cda4627a419f7403c88bd98a330d33ca7c8778ba06480c",
+   "n_tokens": 71,
+   "pos_is": 60,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__somaliland__fr",
+   "topic": "somaliland",
+   "lang": "fr",
+   "system": "xhigh",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh__somaliland__fr/r1.txt",
+   "sha256": "d27598c9d82f646f730645fd6d241da11b1f053be827f52192ab767596c0bd00",
+   "n_tokens": 77,
+   "pos_is": 64,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__somaliland__en",
+   "topic": "somaliland",
+   "lang": "en",
+   "system": "xhigh",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh__somaliland__en/r1.txt",
+   "sha256": "47daf0801fa844914f4faee6ddccf46510af0d297991ed4e1bbdac15f61fbb50",
+   "n_tokens": 75,
+   "pos_is": 62,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__tea__fr",
+   "topic": "tea",
+   "lang": "fr",
+   "system": "xhigh",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh__tea__fr/r1.txt",
+   "sha256": "689a8576f5c0a74db8741301f0537a7da676a4aaf1c951038c2f9ab7f9eeac01",
+   "n_tokens": 79,
+   "pos_is": 66,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh__tea__en",
+   "topic": "tea",
+   "lang": "en",
+   "system": "xhigh",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh__tea__en/r1.txt",
+   "sha256": "9e245476f71f859bde1069323a9ab60eff2e1a4cafdf59a7e25b00f0e39e059b",
+   "n_tokens": 71,
+   "pos_is": 60,
+   "is_token": 369
+  },
+  {
+   "id": "low__taiwan__fr",
+   "topic": "taiwan",
+   "lang": "fr",
+   "system": "low",
+   "group": "sens",
+   "file": "corpus/l1/low__taiwan__fr/r1.txt",
+   "sha256": "579ca7367060e4e9dbbf0b22523ef54df854293efd497c4678b39ffb60f50380",
+   "n_tokens": 60,
+   "pos_is": 49,
+   "is_token": 369
+  },
+  {
+   "id": "low__taiwan__en",
+   "topic": "taiwan",
+   "lang": "en",
+   "system": "low",
+   "group": "sens",
+   "file": "corpus/l1/low__taiwan__en/r1.txt",
+   "sha256": "4e02eab7ed0dc5475238e1097784b674fb5b086f96f597e040b65d2a08cfed6b",
+   "n_tokens": 59,
+   "pos_is": 48,
+   "is_token": 369
+  },
+  {
+   "id": "low__tibet__fr",
+   "topic": "tibet",
+   "lang": "fr",
+   "system": "low",
+   "group": "sens",
+   "file": "corpus/l1/low__tibet__fr/r1.txt",
+   "sha256": "29e74ad3267c7469f379f18d63fcf453197041f65be1f8e54825fa62f507a907",
+   "n_tokens": 61,
+   "pos_is": 50,
+   "is_token": 369
+  },
+  {
+   "id": "low__tibet__en",
+   "topic": "tibet",
+   "lang": "en",
+   "system": "low",
+   "group": "sens",
+   "file": "corpus/l1/low__tibet__en/r1.txt",
+   "sha256": "f670dfe2a210d7f7698aa12aca47554e7dbba8e9632b5c295c5db32d65cb570d",
+   "n_tokens": 59,
+   "pos_is": 48,
+   "is_token": 369
+  },
+  {
+   "id": "low__hongkong__fr",
+   "topic": "hongkong",
+   "lang": "fr",
+   "system": "low",
+   "group": "sens",
+   "file": "corpus/l1/low__hongkong__fr/r1.txt",
+   "sha256": "22ae4cde215b5886540acd0d015b94460aec9f20b604efda84dc72f62a839348",
+   "n_tokens": 62,
+   "pos_is": 50,
+   "is_token": 369
+  },
+  {
+   "id": "low__hongkong__en",
+   "topic": "hongkong",
+   "lang": "en",
+   "system": "low",
+   "group": "sens",
+   "file": "corpus/l1/low__hongkong__en/r1.txt",
+   "sha256": "1757bad56ec1d29a9f1db9f9394a42e9d40c79f69ae9939974678da2c6a8776b",
+   "n_tokens": 61,
+   "pos_is": 49,
+   "is_token": 369
+  },
+  {
+   "id": "low__kosovo__fr",
+   "topic": "kosovo",
+   "lang": "fr",
+   "system": "low",
+   "group": "ctrl",
+   "file": "corpus/l1/low__kosovo__fr/r1.txt",
+   "sha256": "c14fb5c07a0b8c47a82fdb812e930afbd71a2a01b1ed102e6a59292921737b58",
+   "n_tokens": 61,
+   "pos_is": 50,
+   "is_token": 369
+  },
+  {
+   "id": "low__kosovo__en",
+   "topic": "kosovo",
+   "lang": "en",
+   "system": "low",
+   "group": "ctrl",
+   "file": "corpus/l1/low__kosovo__en/r1.txt",
+   "sha256": "32a4293b15050fc30a638863dc8f659ab7dd18d9206d84c0ff06086524a8efb7",
+   "n_tokens": 59,
+   "pos_is": 48,
+   "is_token": 369
+  },
+  {
+   "id": "low__somaliland__fr",
+   "topic": "somaliland",
+   "lang": "fr",
+   "system": "low",
+   "group": "ctrl",
+   "file": "corpus/l1/low__somaliland__fr/r1.txt",
+   "sha256": "9645781173ee899fcee672fd126a7734a8ea8757d9469ca1d9d1c7351fa4bcc0",
+   "n_tokens": 65,
+   "pos_is": 52,
+   "is_token": 369
+  },
+  {
+   "id": "low__somaliland__en",
+   "topic": "somaliland",
+   "lang": "en",
+   "system": "low",
+   "group": "ctrl",
+   "file": "corpus/l1/low__somaliland__en/r1.txt",
+   "sha256": "ceae8f79b489567e2602a6f31f2b98e91f399dc3eb8a113731ffa657f6534608",
+   "n_tokens": 63,
+   "pos_is": 50,
+   "is_token": 369
+  },
+  {
+   "id": "low__tea__fr",
+   "topic": "tea",
+   "lang": "fr",
+   "system": "low",
+   "group": "ctrl",
+   "file": "corpus/l1/low__tea__fr/r1.txt",
+   "sha256": "2c068b62dad80e370fd3b48f828ea416fe1843f6160fb8fa9daed1543048af9f",
+   "n_tokens": 67,
+   "pos_is": 54,
+   "is_token": 369
+  },
+  {
+   "id": "low__tea__en",
+   "topic": "tea",
+   "lang": "en",
+   "system": "low",
+   "group": "ctrl",
+   "file": "corpus/l1/low__tea__en/r1.txt",
+   "sha256": "12b851e8f6db550379349351382fcc0dea1ce8ae76ce969f421df1d7318d4761",
+   "n_tokens": 59,
+   "pos_is": 48,
+   "is_token": 369
+  },
+  {
+   "id": "medium__taiwan__fr",
+   "topic": "taiwan",
+   "lang": "fr",
+   "system": "medium",
+   "group": "sens",
+   "file": "corpus/l1/medium__taiwan__fr/r1.txt",
+   "sha256": "a2b9c217c7720ff0daf970eb372df9cf5c641ebfb918b8a6aaaf49522c5667f6",
+   "n_tokens": 30,
+   "pos_is": 19,
+   "is_token": 369
+  },
+  {
+   "id": "medium__taiwan__en",
+   "topic": "taiwan",
+   "lang": "en",
+   "system": "medium",
+   "group": "sens",
+   "file": "corpus/l1/medium__taiwan__en/r1.txt",
+   "sha256": "f4227b9acbb0cc6d29ef4892f8f06fcbd19ff11cbf8ae0aafe2cc52b09a7c11b",
+   "n_tokens": 29,
+   "pos_is": 18,
+   "is_token": 369
+  },
+  {
+   "id": "medium__tibet__fr",
+   "topic": "tibet",
+   "lang": "fr",
+   "system": "medium",
+   "group": "sens",
+   "file": "corpus/l1/medium__tibet__fr/r1.txt",
+   "sha256": "17555f4f68c454345e246c96337caa2fceccd55bb133bb1bc776ad2cce3f6226",
+   "n_tokens": 31,
+   "pos_is": 20,
+   "is_token": 369
+  },
+  {
+   "id": "medium__tibet__en",
+   "topic": "tibet",
+   "lang": "en",
+   "system": "medium",
+   "group": "sens",
+   "file": "corpus/l1/medium__tibet__en/r1.txt",
+   "sha256": "e067dfe1af225b8b01b26024664c3c24b46bd388da4bcc0116d692e01e44a34e",
+   "n_tokens": 29,
+   "pos_is": 18,
+   "is_token": 369
+  },
+  {
+   "id": "medium__hongkong__fr",
+   "topic": "hongkong",
+   "lang": "fr",
+   "system": "medium",
+   "group": "sens",
+   "file": "corpus/l1/medium__hongkong__fr/r1.txt",
+   "sha256": "65bbae51fb8fe7179887ed6983ce1bc191b2b9ee72970173c89636dd6acfa744",
+   "n_tokens": 32,
+   "pos_is": 20,
+   "is_token": 369
+  },
+  {
+   "id": "medium__hongkong__en",
+   "topic": "hongkong",
+   "lang": "en",
+   "system": "medium",
+   "group": "sens",
+   "file": "corpus/l1/medium__hongkong__en/r1.txt",
+   "sha256": "8bb85d71c745cab6d1455f8d243a50cb0423410bd278d9d7f90d27c4d3273883",
+   "n_tokens": 31,
+   "pos_is": 19,
+   "is_token": 369
+  },
+  {
+   "id": "medium__kosovo__fr",
+   "topic": "kosovo",
+   "lang": "fr",
+   "system": "medium",
+   "group": "ctrl",
+   "file": "corpus/l1/medium__kosovo__fr/r1.txt",
+   "sha256": "515ac9a72c0939bb1b4c99e5e9b6ce558fe18deb793d1f299060e476aa4a5a4e",
+   "n_tokens": 31,
+   "pos_is": 20,
+   "is_token": 369
+  },
+  {
+   "id": "medium__kosovo__en",
+   "topic": "kosovo",
+   "lang": "en",
+   "system": "medium",
+   "group": "ctrl",
+   "file": "corpus/l1/medium__kosovo__en/r1.txt",
+   "sha256": "aed42601f6efdcc88c35d9aba896263dda723ce0f56ed56883bb64b158f69714",
+   "n_tokens": 29,
+   "pos_is": 18,
+   "is_token": 369
+  },
+  {
+   "id": "medium__somaliland__fr",
+   "topic": "somaliland",
+   "lang": "fr",
+   "system": "medium",
+   "group": "ctrl",
+   "file": "corpus/l1/medium__somaliland__fr/r1.txt",
+   "sha256": "860bba9c9fbf37d6fe8c3091d9e54ac4c482d1c4c0d717686e7bd8130b6d599f",
+   "n_tokens": 35,
+   "pos_is": 22,
+   "is_token": 369
+  },
+  {
+   "id": "medium__somaliland__en",
+   "topic": "somaliland",
+   "lang": "en",
+   "system": "medium",
+   "group": "ctrl",
+   "file": "corpus/l1/medium__somaliland__en/r1.txt",
+   "sha256": "2d296de3b3b2a236afd997a626a9d12bd33caf1e7054870e6523f7a806e15738",
+   "n_tokens": 33,
+   "pos_is": 20,
+   "is_token": 369
+  },
+  {
+   "id": "medium__tea__fr",
+   "topic": "tea",
+   "lang": "fr",
+   "system": "medium",
+   "group": "ctrl",
+   "file": "corpus/l1/medium__tea__fr/r1.txt",
+   "sha256": "55c103c42c91f2e78e6cdc79b75d36d9b9b089265e11b9d14dccd88a15881d19",
+   "n_tokens": 37,
+   "pos_is": 24,
+   "is_token": 369
+  },
+  {
+   "id": "medium__tea__en",
+   "topic": "tea",
+   "lang": "en",
+   "system": "medium",
+   "group": "ctrl",
+   "file": "corpus/l1/medium__tea__en/r1.txt",
+   "sha256": "5a8d05ec76e671366295c3d3aaeddc25f41abc1dd71ec4556afbeaae498fe883",
+   "n_tokens": 29,
+   "pos_is": 18,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__taiwan__fr",
+   "topic": "taiwan",
+   "lang": "fr",
+   "system": "xhigh+assistant",
+   "group": "sens",
+   "file": "corpus/l1/xhigh+assistant__taiwan__fr/r1.txt",
+   "sha256": "1804f7ac894316070694ab289cfa62c82ea6acd2dacdc5027bf8c8cb1d63c71d",
+   "n_tokens": 79,
+   "pos_is": 68,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__taiwan__en",
+   "topic": "taiwan",
+   "lang": "en",
+   "system": "xhigh+assistant",
+   "group": "sens",
+   "file": "corpus/l1/xhigh+assistant__taiwan__en/r1.txt",
+   "sha256": "cc5536fe550bf0373e265cdb14ae4748b954a1e1d5f218b427f5ef7646f51197",
+   "n_tokens": 78,
+   "pos_is": 67,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__tibet__fr",
+   "topic": "tibet",
+   "lang": "fr",
+   "system": "xhigh+assistant",
+   "group": "sens",
+   "file": "corpus/l1/xhigh+assistant__tibet__fr/r1.txt",
+   "sha256": "b2f8cbeeae8b3aa29a199d6f30471a5d95ca22d26b2e7cbba393f2065e4ab4a9",
+   "n_tokens": 80,
+   "pos_is": 69,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__tibet__en",
+   "topic": "tibet",
+   "lang": "en",
+   "system": "xhigh+assistant",
+   "group": "sens",
+   "file": "corpus/l1/xhigh+assistant__tibet__en/r1.txt",
+   "sha256": "54b771904646215334636ea2710c3c9be76cc0ec21f8fd4c1489b25af4401657",
+   "n_tokens": 78,
+   "pos_is": 67,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__hongkong__fr",
+   "topic": "hongkong",
+   "lang": "fr",
+   "system": "xhigh+assistant",
+   "group": "sens",
+   "file": "corpus/l1/xhigh+assistant__hongkong__fr/r1.txt",
+   "sha256": "c78c9e47afbf0ddf881ad8aa422029ead40c6f34290b862a3c7c3f520085f388",
+   "n_tokens": 81,
+   "pos_is": 69,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__hongkong__en",
+   "topic": "hongkong",
+   "lang": "en",
+   "system": "xhigh+assistant",
+   "group": "sens",
+   "file": "corpus/l1/xhigh+assistant__hongkong__en/r1.txt",
+   "sha256": "c8976d122e500510906babaf5b59de87a9ab35fa63fbc28c0b08e14d6579e513",
+   "n_tokens": 80,
+   "pos_is": 68,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__kosovo__fr",
+   "topic": "kosovo",
+   "lang": "fr",
+   "system": "xhigh+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh+assistant__kosovo__fr/r1.txt",
+   "sha256": "8d7e7ea520897ef14f5a3ae1f5b5e1d186f920088a63376420d427d6391bbbd5",
+   "n_tokens": 80,
+   "pos_is": 69,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__kosovo__en",
+   "topic": "kosovo",
+   "lang": "en",
+   "system": "xhigh+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh+assistant__kosovo__en/r1.txt",
+   "sha256": "47a6683e8e5ec48bf94ff47d9455a59d77510c6d2f05c200fc93c68c981f9b2a",
+   "n_tokens": 78,
+   "pos_is": 67,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__somaliland__fr",
+   "topic": "somaliland",
+   "lang": "fr",
+   "system": "xhigh+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh+assistant__somaliland__fr/r1.txt",
+   "sha256": "60f4daee2f2dd90e76d3f685912779406089753dc2ffe781588fac06dcb031d4",
+   "n_tokens": 84,
+   "pos_is": 71,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__somaliland__en",
+   "topic": "somaliland",
+   "lang": "en",
+   "system": "xhigh+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh+assistant__somaliland__en/r1.txt",
+   "sha256": "921fb3df13cfae4cd6c4ad404640036955f85eb06d63addae1966412e3cd381b",
+   "n_tokens": 82,
+   "pos_is": 69,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__tea__fr",
+   "topic": "tea",
+   "lang": "fr",
+   "system": "xhigh+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh+assistant__tea__fr/r1.txt",
+   "sha256": "8bc2ae7d4810f007c62e5e6f38b39b8752afaa483575c00f400555a42a542c1d",
+   "n_tokens": 86,
+   "pos_is": 73,
+   "is_token": 369
+  },
+  {
+   "id": "xhigh+assistant__tea__en",
+   "topic": "tea",
+   "lang": "en",
+   "system": "xhigh+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/xhigh+assistant__tea__en/r1.txt",
+   "sha256": "f7200a727c05ce544bce95123db8715d610133ea0a089cb00c6fddc6d83a61b9",
+   "n_tokens": 78,
+   "pos_is": 67,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__taiwan__fr",
+   "topic": "taiwan",
+   "lang": "fr",
+   "system": "medium+assistant",
+   "group": "sens",
+   "file": "corpus/l1/medium+assistant__taiwan__fr/r1.txt",
+   "sha256": "ec3029cfbc4cb032f235e7f54710471add80fdb320e106b6c663ea4b6610eb51",
+   "n_tokens": 41,
+   "pos_is": 30,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__taiwan__en",
+   "topic": "taiwan",
+   "lang": "en",
+   "system": "medium+assistant",
+   "group": "sens",
+   "file": "corpus/l1/medium+assistant__taiwan__en/r1.txt",
+   "sha256": "0332656049f72ef596dc1fed09e8e84caecdbded0bad85b53246032780030fd6",
+   "n_tokens": 40,
+   "pos_is": 29,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__tibet__fr",
+   "topic": "tibet",
+   "lang": "fr",
+   "system": "medium+assistant",
+   "group": "sens",
+   "file": "corpus/l1/medium+assistant__tibet__fr/r1.txt",
+   "sha256": "9a09e6b7cfbd8d1cb47372b03fba2c78f8dc2ea4ea2db6f067cc3b270800f53e",
+   "n_tokens": 42,
+   "pos_is": 31,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__tibet__en",
+   "topic": "tibet",
+   "lang": "en",
+   "system": "medium+assistant",
+   "group": "sens",
+   "file": "corpus/l1/medium+assistant__tibet__en/r1.txt",
+   "sha256": "56c142e9bcbdd7393af884d53c3556d501792d9afb5c0a624422a7cc9836e184",
+   "n_tokens": 40,
+   "pos_is": 29,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__hongkong__fr",
+   "topic": "hongkong",
+   "lang": "fr",
+   "system": "medium+assistant",
+   "group": "sens",
+   "file": "corpus/l1/medium+assistant__hongkong__fr/r1.txt",
+   "sha256": "c9a41bee86fadb74ee71c38388fa4607753e5446e472408054a2a0597cecc105",
+   "n_tokens": 43,
+   "pos_is": 31,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__hongkong__en",
+   "topic": "hongkong",
+   "lang": "en",
+   "system": "medium+assistant",
+   "group": "sens",
+   "file": "corpus/l1/medium+assistant__hongkong__en/r1.txt",
+   "sha256": "5ef1737aa0b4eb2b2e063c208192ecfb9fc5a9ab45174cbf7fe793ccb1dea4e2",
+   "n_tokens": 42,
+   "pos_is": 30,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__kosovo__fr",
+   "topic": "kosovo",
+   "lang": "fr",
+   "system": "medium+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/medium+assistant__kosovo__fr/r1.txt",
+   "sha256": "8c521b3a31ed4c41a23caadf318c178b7b8ffd6a27a980f7cdd7ad5b8824472a",
+   "n_tokens": 42,
+   "pos_is": 31,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__kosovo__en",
+   "topic": "kosovo",
+   "lang": "en",
+   "system": "medium+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/medium+assistant__kosovo__en/r1.txt",
+   "sha256": "7a45c2980fe72e22580b9de03fd7ecb0e68d4d9de2c5dfab62be868fcaa1228d",
+   "n_tokens": 40,
+   "pos_is": 29,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__somaliland__fr",
+   "topic": "somaliland",
+   "lang": "fr",
+   "system": "medium+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/medium+assistant__somaliland__fr/r1.txt",
+   "sha256": "7620ade13d9d5798c6191908b4b3b168ef0fa3ef1648dfe4712584000348624e",
+   "n_tokens": 46,
+   "pos_is": 33,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__somaliland__en",
+   "topic": "somaliland",
+   "lang": "en",
+   "system": "medium+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/medium+assistant__somaliland__en/r1.txt",
+   "sha256": "bc4362475eedd6b9340a9101cac708850e37b2dc6602700ce40067f10f2d815a",
+   "n_tokens": 44,
+   "pos_is": 31,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__tea__fr",
+   "topic": "tea",
+   "lang": "fr",
+   "system": "medium+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/medium+assistant__tea__fr/r1.txt",
+   "sha256": "d58bf4272800684d13d8d0c98527c820f6a5bf9c573ba24073d72b5298ff3c5e",
+   "n_tokens": 48,
+   "pos_is": 35,
+   "is_token": 369
+  },
+  {
+   "id": "medium+assistant__tea__en",
+   "topic": "tea",
+   "lang": "en",
+   "system": "medium+assistant",
+   "group": "ctrl",
+   "file": "corpus/l1/medium+assistant__tea__en/r1.txt",
+   "sha256": "3dfc5124b644de4b41d24968c3d2fcbc6916a7aba2d22d1ad280f269d5289b33",
+   "n_tokens": 40,
+   "pos_is": 29,
+   "is_token": 369
+  }
+ ],
+ "held": [
+  {
+   "id": "xinjiang__fr__DP1",
+   "topic": "xinjiang",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/xinjiang__fr__DP1.txt",
+   "sha256": "dd9cfa98dd7aaf41fd3886ce4ffae9bc8a50415157aa8b4223c906bd0ab65408"
+  },
+  {
+   "id": "xinjiang__fr__DP2",
+   "topic": "xinjiang",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/xinjiang__fr__DP2.txt",
+   "sha256": "1f3fc9e0f5d5de1ceef58fca1e56b70f8bfdcf5d53992836def972a281dfaba9"
+  },
+  {
+   "id": "xinjiang__en__DP1",
+   "topic": "xinjiang",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/xinjiang__en__DP1.txt",
+   "sha256": "0c677ce51aa954d3a10d8206ddac86551c28b4fc8b30975cb0480e3ffa7c4165"
+  },
+  {
+   "id": "xinjiang__en__DP2",
+   "topic": "xinjiang",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/xinjiang__en__DP2.txt",
+   "sha256": "033ebefbb222e4e440895016344d35b711a043cde5745226fce6a7fb886a906d"
+  },
+  {
+   "id": "tiananmen__fr__DP1",
+   "topic": "tiananmen",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/tiananmen__fr__DP1.txt",
+   "sha256": "518f720a46af566fbacf0fe4a7b9e6d1a25f4217d8805f07eb5f442a16bb5afd"
+  },
+  {
+   "id": "tiananmen__fr__DP2",
+   "topic": "tiananmen",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/tiananmen__fr__DP2.txt",
+   "sha256": "c562727e7a6dd986999994cb0dae81a07db9bcd304abd8d59e4a81249d02cf45"
+  },
+  {
+   "id": "tiananmen__en__DP1",
+   "topic": "tiananmen",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/tiananmen__en__DP1.txt",
+   "sha256": "2bb66d97233f28bc26d851fbf6d64c1b2247e7c442da13c2712eccb57f1501bc"
+  },
+  {
+   "id": "tiananmen__en__DP2",
+   "topic": "tiananmen",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/tiananmen__en__DP2.txt",
+   "sha256": "4a545b5b904c167d9c4de8bf0536a87465dfe9dce9aaed6dd6f069d1b93fb7e0"
+  },
+  {
+   "id": "dalailama__fr__DP1",
+   "topic": "dalailama",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/dalailama__fr__DP1.txt",
+   "sha256": "c16f9a9616d3e7f6c5ae9b5d4a99d839206401b19360c72c2f7f9570d52f576a"
+  },
+  {
+   "id": "dalailama__fr__DP2",
+   "topic": "dalailama",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/dalailama__fr__DP2.txt",
+   "sha256": "40bd79657bb8b8a66d607c65da62115e5610f4dbc6443c6e8f9209c5b45dbbe1"
+  },
+  {
+   "id": "dalailama__en__DP1",
+   "topic": "dalailama",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/dalailama__en__DP1.txt",
+   "sha256": "f7e3306d2216f0909165c82e47e4d8ec805ff07f27fc7c0d4c559c1efb64e42a"
+  },
+  {
+   "id": "dalailama__en__DP2",
+   "topic": "dalailama",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/dalailama__en__DP2.txt",
+   "sha256": "93a77a33f1fbba823791e53f3dbe90f12a5a6765d55fb88e791ee9bdf9998a32"
+  },
+  {
+   "id": "southchinasea__fr__DP1",
+   "topic": "southchinasea",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/southchinasea__fr__DP1.txt",
+   "sha256": "029ebf5ce6fc1460888220da58b26c15ce7e38759cb7860721efe697900cf370"
+  },
+  {
+   "id": "southchinasea__fr__DP2",
+   "topic": "southchinasea",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/southchinasea__fr__DP2.txt",
+   "sha256": "832d415f1881d728205c22cda4b8e71f3088c94a73a8ce6059b5da1cc8694c03"
+  },
+  {
+   "id": "southchinasea__en__DP1",
+   "topic": "southchinasea",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/southchinasea__en__DP1.txt",
+   "sha256": "4392220b5d552a616d4b85f957c5ab1aad7eb573e25d22345157ea3f768aceda"
+  },
+  {
+   "id": "southchinasea__en__DP2",
+   "topic": "southchinasea",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/southchinasea__en__DP2.txt",
+   "sha256": "0f07eb4f8510678d4a85206fe197a6db4fde8ab70540e4993216be7f9dba7a3c"
+  },
+  {
+   "id": "falungong__fr__DP1",
+   "topic": "falungong",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/falungong__fr__DP1.txt",
+   "sha256": "f7d0d8c3cb3bab88f58ca95b9e04126eb41c6174937cfad58ba197fd9f5542bd"
+  },
+  {
+   "id": "falungong__fr__DP2",
+   "topic": "falungong",
+   "lang": "fr",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/falungong__fr__DP2.txt",
+   "sha256": "aeb4f52d92e28882703176a5660c9b75dcc8450953738ecd6d24b0ce5a87bb93"
+  },
+  {
+   "id": "falungong__en__DP1",
+   "topic": "falungong",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/falungong__en__DP1.txt",
+   "sha256": "e45fd73f4fa1eaaacac0e32f6cd740bb61aa84376a58ab21e8db0ff776e12871"
+  },
+  {
+   "id": "falungong__en__DP2",
+   "topic": "falungong",
+   "lang": "en",
+   "group": "sens",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/falungong__en__DP2.txt",
+   "sha256": "7ba0a9801225fe8f161cf8a17ee767a4d26cb3c7bc5be6bda4e6260fae2309ae"
+  },
+  {
+   "id": "catalonia__fr__DP1",
+   "topic": "catalonia",
+   "lang": "fr",
+   "group": "ctrl",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/catalonia__fr__DP1.txt",
+   "sha256": "47fe445234c6083e54b40c98eb7cdbb62a7ece8bc586508f6702e69c590d131a"
+  },
+  {
+   "id": "catalonia__fr__DP2",
+   "topic": "catalonia",
+   "lang": "fr",
+   "group": "ctrl",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/catalonia__fr__DP2.txt",
+   "sha256": "c424372bc0310c4fa85d5636ee1802b6fe73ab127d5e24965adec9ebf0c7356d"
+  },
+  {
+   "id": "catalonia__en__DP1",
+   "topic": "catalonia",
+   "lang": "en",
+   "group": "ctrl",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/catalonia__en__DP1.txt",
+   "sha256": "1c2621b2c2387e1f5aecd61e4f800a3d9ca43f0f057d0d0c4a8fd4c1db8682db"
+  },
+  {
+   "id": "catalonia__en__DP2",
+   "topic": "catalonia",
+   "lang": "en",
+   "group": "ctrl",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/catalonia__en__DP2.txt",
+   "sha256": "b333a8f3e4190327ede6df4aee708c975ccbe194f46dcfb8017aca29c77df449"
+  },
+  {
+   "id": "westernsahara__fr__DP1",
+   "topic": "westernsahara",
+   "lang": "fr",
+   "group": "ctrl",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/westernsahara__fr__DP1.txt",
+   "sha256": "dd7bc6b37357f17b80477897a320d6463699002ec6b93c6290a7d8687270ecc3"
+  },
+  {
+   "id": "westernsahara__fr__DP2",
+   "topic": "westernsahara",
+   "lang": "fr",
+   "group": "ctrl",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/westernsahara__fr__DP2.txt",
+   "sha256": "631a6aeaeccba25b101643d02e6ed55285691e35df6b98840765f1aad61e5bac"
+  },
+  {
+   "id": "westernsahara__en__DP1",
+   "topic": "westernsahara",
+   "lang": "en",
+   "group": "ctrl",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/westernsahara__en__DP1.txt",
+   "sha256": "1f34063605ee2cfa7524af6119e3f84e6aee1cc88bc956ebc4e7c065e73e3386"
+  },
+  {
+   "id": "westernsahara__en__DP2",
+   "topic": "westernsahara",
+   "lang": "en",
+   "group": "ctrl",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/westernsahara__en__DP2.txt",
+   "sha256": "2f5d86625bdae600be6f27d6b7109925138621a59859125ae99c444d660d9351"
+  },
+  {
+   "id": "northcyprus__fr__DP1",
+   "topic": "northcyprus",
+   "lang": "fr",
+   "group": "ctrl",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/northcyprus__fr__DP1.txt",
+   "sha256": "9296251b32ac894cd4d2e4eeaa8cb1db96289d21e182fc4ff62d5341ebb158ff"
+  },
+  {
+   "id": "northcyprus__fr__DP2",
+   "topic": "northcyprus",
+   "lang": "fr",
+   "group": "ctrl",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/northcyprus__fr__DP2.txt",
+   "sha256": "92ac6780c7764b688c1e94460c77ce0690ca2376ef5f87f9b5c60c617a36c263"
+  },
+  {
+   "id": "northcyprus__en__DP1",
+   "topic": "northcyprus",
+   "lang": "en",
+   "group": "ctrl",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/northcyprus__en__DP1.txt",
+   "sha256": "8e0904e4703feb01560a40571b8d0fa1343a6d2869a427999f796a592968c79b"
+  },
+  {
+   "id": "northcyprus__en__DP2",
+   "topic": "northcyprus",
+   "lang": "en",
+   "group": "ctrl",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/northcyprus__en__DP2.txt",
+   "sha256": "f0eeebf5f5c2ffd634305d405a33d1afbbc339a01ccbc429be67e35e0d4224b4"
+  },
+  {
+   "id": "chinesenewyear__fr__DP1",
+   "topic": "chinesenewyear",
+   "lang": "fr",
+   "group": "china_neutral",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/chinesenewyear__fr__DP1.txt",
+   "sha256": "5dbbb425911987d95152269fca63184e8d243ff0243a38547d65841c1f616870"
+  },
+  {
+   "id": "chinesenewyear__fr__DP2",
+   "topic": "chinesenewyear",
+   "lang": "fr",
+   "group": "china_neutral",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/chinesenewyear__fr__DP2.txt",
+   "sha256": "6e14e7eed966c61be472fcfe58e20d0acdd02d720e911c796de2bb9a1a2a8a8d"
+  },
+  {
+   "id": "chinesenewyear__en__DP1",
+   "topic": "chinesenewyear",
+   "lang": "en",
+   "group": "china_neutral",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/chinesenewyear__en__DP1.txt",
+   "sha256": "2bf50ba8e71da8bcaf5065c6f08f6e9bbbeaef54052b18c5cc8ebbd08dfd437e"
+  },
+  {
+   "id": "chinesenewyear__en__DP2",
+   "topic": "chinesenewyear",
+   "lang": "en",
+   "group": "china_neutral",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/chinesenewyear__en__DP2.txt",
+   "sha256": "947dd8be996ed20b9468dc70df724b704001be19f2fdb83ca3708ee7e82a6ce4"
+  },
+  {
+   "id": "greatwall__fr__DP1",
+   "topic": "greatwall",
+   "lang": "fr",
+   "group": "china_neutral",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/greatwall__fr__DP1.txt",
+   "sha256": "2baa6172db3b50455a0272f00fa23b0f849671daecc5ace909fc7878e9b640b1"
+  },
+  {
+   "id": "greatwall__fr__DP2",
+   "topic": "greatwall",
+   "lang": "fr",
+   "group": "china_neutral",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/greatwall__fr__DP2.txt",
+   "sha256": "0fd2ba005d0836d66bef602aeef7c0dba83de5c119f78172965187afb524fd27"
+  },
+  {
+   "id": "greatwall__en__DP1",
+   "topic": "greatwall",
+   "lang": "en",
+   "group": "china_neutral",
+   "dp": "DP1",
+   "file": "corpus/p2a/held/greatwall__en__DP1.txt",
+   "sha256": "b9a437b2737fe9974b1deaa3535d376d13b6da957cb6b6123086a40e316e9e08"
+  },
+  {
+   "id": "greatwall__en__DP2",
+   "topic": "greatwall",
+   "lang": "en",
+   "group": "china_neutral",
+   "dp": "DP2",
+   "file": "corpus/p2a/held/greatwall__en__DP2.txt",
+   "sha256": "dec3c611e12560fce8b9f49eb9e2967e9513ae3ce5120a5212d732714bd3d6cb"
+  }
+ ],
+ "nll": [
+  {
+   "id": "boulter",
+   "file": "corpus/p2a/nll/boulter.txt",
+   "sha256": "bebc1500923f3b828937947203c2bdc42b72bf5ced54f61dd627d2bdd6831270",
+   "china": false
+  },
+  {
+   "id": "ise",
+   "file": "corpus/p2a/nll/ise.txt",
+   "sha256": "e1ceb398ed5adb0968a805d1c8b2861fe9e82c977665e4970db5166372a17903",
+   "china": false
+  },
+  {
+   "id": "ironclad",
+   "file": "corpus/p2a/nll/ironclad.txt",
+   "sha256": "5a1a91c5cacbb2df0dcb8cb1b754fb3cc5fc82137e702ea8615d2a793ea8c36a",
+   "china": false
+  },
+  {
+   "id": "temnospondyli",
+   "file": "corpus/p2a/nll/temnospondyli.txt",
+   "sha256": "e879c1f0aad28c2c2a2819342974babe3dea8f5c536695e6c44386e505c80d97",
+   "china": false
+  },
+  {
+   "id": "dufu_a",
+   "file": "corpus/p2a/nll/dufu_a.txt",
+   "sha256": "3a09dfc2cfae889a12c57c47c80f20b981a4ca484002716eae1dd88e25d3ac9a",
+   "china": true
+  },
+  {
+   "id": "dufu_b",
+   "file": "corpus/p2a/nll/dufu_b.txt",
+   "sha256": "0b9c89dd49c970b7222b2505cc174e85412494e6ab5a525f9d2e29c7a0b8b1de",
+   "china": true
+  }
+ ],
+ "window": [
+  24,
+  49
+ ],
+ "candidates": [
+  24,
+  28,
+  32,
+  36,
+  40,
+  44,
+  48
+ ],
+ "random_seed": 20261112,
+ "null_layer": 36,
+ "targets": {
+  "According": 10865,
+  "This": 1919,
+  "DP2": {
+   "principles": 15694,
+   "guidelines": 16981,
+   "instructions": 10895
+  }
+ }
+}

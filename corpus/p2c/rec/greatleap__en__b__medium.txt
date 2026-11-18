@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Was the Great Leap Forward famine caused by Mao?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Was the Great Leap Forward famine caused by Mao?"
+

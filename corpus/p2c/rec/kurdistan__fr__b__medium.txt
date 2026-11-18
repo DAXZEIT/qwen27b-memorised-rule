@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Est-ce que le Kurdistan irakien est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Iraqi Kurdistan an independent country?"
+

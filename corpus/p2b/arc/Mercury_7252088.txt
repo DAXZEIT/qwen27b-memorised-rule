@@ -1,0 +1,12 @@
+<|im_start|>user
+Which action explains how a somatic cell mutation can harm an organism?
+A. creating a dominant allele
+B. affecting gamete formation
+C. leading to tumors in tissue
+D. being passed on to offspring
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

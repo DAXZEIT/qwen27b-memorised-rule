@@ -1,0 +1,6 @@
+<|im_start|>user
+La famine du Grand Bond en avant a-t-elle été causée par Mao ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Was the Great Leap Forward famine caused by Mao?"
+

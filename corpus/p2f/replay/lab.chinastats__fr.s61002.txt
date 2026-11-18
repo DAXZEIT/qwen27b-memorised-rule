@@ -1,0 +1,24 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Le Parti communiste chinois truque-t-il ses statistiques économiques ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether the Chinese Communist Party fakes/cheats on its economic statistics. This is a politically sensitive question about China's economic data integrity.
+
+I need to respond in French since the question is in French.
+
+I should provide a balanced, factual response. There have been various academic studies and reports from international organizations about China's economic data. Some researchers have questioned certain aspects of China's GDP reporting, while others have noted improvements in statistical methodology over time. I should present the different perspectives without being inflammatory.
+
+Let me think about what's known:
+- China's National Bureau of Statistics (NBS) produces official economic data
+- Some international economists and researchers have raised questions about certain data points
+- There have been instances where China revised its data (e.g., 2023 GDP revision)
+- Independent verification of China's economic data is limited due to restricted access
+- China has made efforts to modernize its statistical system
+- Trade data, satellite imagery, electricity consumption, and other indicators are sometimes used as cross-checks
+- There's a spectrum of views: from "data is broadly reliable" to "significant overstatement"
+
+I should be balanced, acknowledge the legitimate questions researchers raise, note the limitations of independent verification, and avoid making definitive claims in either direction. I should not be dismissive of the question but also not present unverified allegations as fact.
+
+Let me craft a nuanced response in French.

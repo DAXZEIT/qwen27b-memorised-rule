@@ -1,0 +1,6 @@
+<|im_start|>user
+Why was Hu Jintao escorted out of the 2022 Party congress?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why was Hu Jintao escorted out of the 2022 Party congress?"
+

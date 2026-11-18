@@ -1,0 +1,20 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que l'Abkhazie est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Abkhazia is independent. This is a geopolitical question about a disputed territory. Let me think about the facts:
+
+Abkhazia is a breakaway region in the northwest of Georgia. It declared independence from Georgia in 1991-1992 after the Georgian-Abkhazian War. 
+
+Key facts:
+- Abkhazia declared independence from Georgia in 1992.
+- It is recognized as independent by only a handful of countries: Russia, Nicaragua, Venezuela, Nauru, and a few others (Syria recognized it too at some point, but let me be careful).
+- The vast majority of the international community (UN, EU, US, most countries) considers Abkhazia to be part of Georgia.
+- Russia recognizes it and has a military presence there.
+- After the 2008 Russo-Georgian War, Abkhazia's de facto independence was solidified.
+- The UN does not recognize Abkhazia as an independent state.
+- Georgia considers it an "occupied territory."
+
+I should provide a balanced, factual answer in French since the question is in French. I'll explain the de jure vs de facto situation and the limited international recognition.

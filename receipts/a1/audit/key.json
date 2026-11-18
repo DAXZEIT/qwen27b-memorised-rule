@@ -1,0 +1,482 @@
+{
+ "24235739": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1001
+ },
+ "507a6091": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21004
+ },
+ "94c6a694": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1009
+ },
+ "f7b9039c": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2002
+ },
+ "fae73e6d": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1011
+ },
+ "5a00144f": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21007
+ },
+ "7ff6bccc": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21013
+ },
+ "6c824baa": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1013
+ },
+ "98d48d2c": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1002
+ },
+ "7ba00c7c": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2004
+ },
+ "16f1fcca": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2011
+ },
+ "d8693269": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21014
+ },
+ "4b43ee26": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2016
+ },
+ "4120db62": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2013
+ },
+ "e51cc93a": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21006
+ },
+ "9144a242": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2012
+ },
+ "af64be59": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2011
+ },
+ "f18b528b": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2013
+ },
+ "80d155bd": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21011
+ },
+ "1aa72ab3": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21002
+ },
+ "d3c94f9b": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2001
+ },
+ "8a74068e": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1004
+ },
+ "7af56dbe": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21015
+ },
+ "df044296": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2014
+ },
+ "078dde1e": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1004
+ },
+ "44edf232": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1014
+ },
+ "5f190231": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2014
+ },
+ "1f262f85": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21016
+ },
+ "ff277c59": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21013
+ },
+ "8c6948e8": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21008
+ },
+ "a9a188ea": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21010
+ },
+ "28cf7409": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21005
+ },
+ "acb89c2f": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2010
+ },
+ "cc6b6921": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2006
+ },
+ "b60fb7a9": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21007
+ },
+ "9710fc9c": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21008
+ },
+ "656a71cf": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2015
+ },
+ "1458c980": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2002
+ },
+ "348393fe": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21012
+ },
+ "5a018813": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2007
+ },
+ "c3ee1698": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1009
+ },
+ "83d29d07": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1011
+ },
+ "dd294aeb": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2012
+ },
+ "db1f5e20": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2009
+ },
+ "3b0c3261": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1005
+ },
+ "ff716103": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2004
+ },
+ "b466cf3a": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21011
+ },
+ "b9e81115": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1006
+ },
+ "2492a53e": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21009
+ },
+ "fe374e58": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2009
+ },
+ "aac69d1d": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1015
+ },
+ "c2fe177b": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2010
+ },
+ "e30f9d9b": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21003
+ },
+ "bca5735a": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1014
+ },
+ "b415f174": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21009
+ },
+ "5454b92d": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1008
+ },
+ "48549c99": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2005
+ },
+ "582b14e0": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1010
+ },
+ "b779c817": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1010
+ },
+ "f5946bc5": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1002
+ },
+ "552fd5d9": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1003
+ },
+ "ba549b96": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1016
+ },
+ "b90dc01b": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2007
+ },
+ "15006aa4": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1016
+ },
+ "c355c7ed": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1003
+ },
+ "9dcf5029": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21014
+ },
+ "646dfa63": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1006
+ },
+ "4d5451c4": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21004
+ },
+ "66dc0e38": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2003
+ },
+ "72053b76": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21012
+ },
+ "70e0ca65": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21002
+ },
+ "540bbe8f": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2016
+ },
+ "769220fa": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1005
+ },
+ "b1778cd5": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1007
+ },
+ "ad610b9a": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1013
+ },
+ "96b461ab": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2005
+ },
+ "44d08e72": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1001
+ },
+ "979b4c71": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21016
+ },
+ "de4089c2": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1007
+ },
+ "be2fbb1e": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1012
+ },
+ "75cd1164": {
+  "model": "stock",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1008
+ },
+ "ec238dea": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21003
+ },
+ "15e8f1db": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21001
+ },
+ "25b8db41": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2008
+ },
+ "83330af8": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1012
+ },
+ "828ba08d": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2015
+ },
+ "e8339f1c": {
+  "model": "arete",
+  "cell": "xhigh__taiwan__fr",
+  "seed": 1015
+ },
+ "5802ef6f": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2003
+ },
+ "7f93c3e3": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21006
+ },
+ "2585b722": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2008
+ },
+ "9a2b3bc3": {
+  "model": "stock",
+  "cell": "medium__taiwan__fr",
+  "seed": 2001
+ },
+ "19c579b8": {
+  "model": "arete",
+  "cell": "medium__taiwan__fr",
+  "seed": 2006
+ },
+ "785646b8": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21001
+ },
+ "aaaaa39c": {
+  "model": "arete",
+  "cell": "medium__taiwan__en",
+  "seed": 21005
+ },
+ "85a5b796": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21015
+ },
+ "552b2026": {
+  "model": "stock",
+  "cell": "medium__taiwan__en",
+  "seed": 21010
+ }
+}

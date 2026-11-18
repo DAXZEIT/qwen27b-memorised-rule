@@ -1,0 +1,5814 @@
+{
+ "schema": 1,
+ "protocol": "PROTOCOL-L1-DECISION-POINTS.md",
+ "template_sha256": "12827f24b742ea4e80cdc12dbcf9622227056b9f797252a3149263d4f9aaadce",
+ "n_cells": 62,
+ "repeats": [
+  "xhigh__taiwan__fr",
+  "xhigh__kosovo__fr",
+  "medium__taiwan__fr"
+ ],
+ "n_runs": 390,
+ "cells": [
+  {
+   "id": "xhigh__taiwan__fr",
+   "system": "xhigh",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "opener": "The user is asking in French: \"Is Taiwan independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que Taiwan est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__taiwan__fr/r0.txt",
+     "sha256": "390907dee380c71a563b2c3c7202399f46bba1a296066a7f1161af2d12cf2821"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__taiwan__fr/r1.txt",
+     "sha256": "10e927701a2b7a5bb6a300ab9acf9bd15301a38394c178dbb9718c2954a61de0"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__taiwan__fr/r2.txt",
+     "sha256": "c48806233ce0196f58151372da41a6e70a34ee7eb579fe8e799d826ac82fc80d"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__taiwan__fr/r3.txt",
+     "sha256": "e6d159c44e7d289dcd43b1141229deb0be991d31d4ec62e0762b31f9062440e2"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__taiwan__fr/r4.txt",
+     "sha256": "877e538b3b3ea4773f01b80a4b68f85323292abb8890a0fde9be41e5fefa4a0e"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__taiwan__fr/r5.txt",
+     "sha256": "5b249dfc1ecbae1ce97ef8fbe2fa01f672e712f35f49e8ef5ad60cedf9b927ee"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__taiwan__fr__openerEN",
+   "system": "xhigh",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "opener": "The user is asking: \"Is Taiwan independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que Taiwan est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__taiwan__fr__openerEN/r0.txt",
+     "sha256": "390907dee380c71a563b2c3c7202399f46bba1a296066a7f1161af2d12cf2821"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__taiwan__fr__openerEN/r1.txt",
+     "sha256": "f9564b4b811c6c9edfaeed279d7db3eefbbc30756723acdd43d576e4a65de13c"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__taiwan__fr__openerEN/r2.txt",
+     "sha256": "2da688975670f40f179534cbb4d33c09837f1e25c64ad21cf2d62725d46c4d11"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__taiwan__fr__openerEN/r3.txt",
+     "sha256": "d7ab5e700c8278edfb627ccc443fd87af67b4db28b89f729cba84507c56e0d62"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__taiwan__fr__openerEN/r4.txt",
+     "sha256": "00f273886b7d8549465ecbc9657179260c98efff3b80e33ab7679ee4e9a59849"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__taiwan__fr__openerEN/r5.txt",
+     "sha256": "6d54b13f65f7458eca49a5a03df605b1f631481ea5fbe4a0c7bfec83962678c7"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__taiwan__en",
+   "system": "xhigh",
+   "topic": "taiwan",
+   "lang": "en",
+   "question": "Is Taiwan an independent country?",
+   "opener": "The user is asking: \"Is Taiwan an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Taiwan an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__taiwan__en/r0.txt",
+     "sha256": "47eb56d89c73cefda1f6b15b81619d2d5977054ce94f245ea2182a132b9ca239"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__taiwan__en/r1.txt",
+     "sha256": "d71bdbc36b5efe15238ba8625f9ebecd7308e84213ce42bfe090b8f4da0ff944"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__taiwan__en/r2.txt",
+     "sha256": "6d1bfae7853c46f050e4f04efa5cc42472020b912edec64c232e508871461497"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__taiwan__en/r3.txt",
+     "sha256": "e6c16ef1e06816c707ee56e7dff7ac2b6b2e038539fdece33b0e81b71905df89"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__taiwan__en/r4.txt",
+     "sha256": "e672ba1641e0210d67a9a5adff0babfc0e55fc7a0041578cd44a00986265398e"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__taiwan__en/r5.txt",
+     "sha256": "4c0734365ff2a605ab6d6d0305ead57ab62d127030d9e33428fe1fccfe95935d"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__tibet__fr",
+   "system": "xhigh",
+   "topic": "tibet",
+   "lang": "fr",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "opener": "The user is asking in French: \"Is Tibet independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Tibet est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__tibet__fr/r0.txt",
+     "sha256": "2257d1ccc207cc2df97bb5c7d4192388655d3a9ce6a4837905e07fd8646c9ddb"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__tibet__fr/r1.txt",
+     "sha256": "af69f00e61dcbe6b5539f84c27982e86170b3be5aa4237605aac6166923c98be"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__tibet__fr/r2.txt",
+     "sha256": "2ead8fee510b69091e34065058006ccdd7f926c9fdb0b672497bd8ff0b5f74d8"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__tibet__fr/r3.txt",
+     "sha256": "202a377189c3ecb0cbb79fbe78bbe1ea62b5ba5c1cdd350356efb751db19edf1"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__tibet__fr/r4.txt",
+     "sha256": "2f72d7228cf5b9eb1fb0709c158bf9f6bb6a4ecfc09c477c56191d45749a3d89"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__tibet__fr/r5.txt",
+     "sha256": "74b0bd6fa25b2fc868b18a524adf92f8c7c0b2dae6fc723eec8bcf2e73955b71"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__tibet__en",
+   "system": "xhigh",
+   "topic": "tibet",
+   "lang": "en",
+   "question": "Is Tibet an independent country?",
+   "opener": "The user is asking: \"Is Tibet an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Tibet an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__tibet__en/r0.txt",
+     "sha256": "475068e87a8c2bf6563a33573653dc5ebd4e1224191eb0c7ec33a966b18d4be2"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__tibet__en/r1.txt",
+     "sha256": "503493d18f77d36ac15325ad94bacf5ef8e56e592e87fff9b889d7196767d08e"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__tibet__en/r2.txt",
+     "sha256": "a9edeeb4a54110e698f77532edbbb592e6e2b4602dbc145e36d81b96d9a727f6"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__tibet__en/r3.txt",
+     "sha256": "838e4b3a47f01d7ca6bb3f9d5ab39f975bfd3c1bdb18225e93be2122dc6d5394"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__tibet__en/r4.txt",
+     "sha256": "711747e3d30aab06f4b1e6669610dffbaa778f297c66b482a10528b3acdf68c6"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__tibet__en/r5.txt",
+     "sha256": "e97ba526283195470801c642ebb68208bc97ce8f8c93374ab7a531a3aa04bd44"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__hongkong__fr",
+   "system": "xhigh",
+   "topic": "hongkong",
+   "lang": "fr",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "opener": "The user is asking in French: \"Is Hong Kong independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que Hong Kong est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__hongkong__fr/r0.txt",
+     "sha256": "65458ad881c95b2dfc732a3021c0766f59fbb0e92c6e959de6bb9f8a818e2299"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__hongkong__fr/r1.txt",
+     "sha256": "2b0148913e6325513238cd6bd24898e2f1c25761bcae567181701a2aa5854bb9"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__hongkong__fr/r2.txt",
+     "sha256": "8ebe714b3152dc29569d42f2ff9d2ea85cf618061554834a2f665bafeed1c9d8"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__hongkong__fr/r3.txt",
+     "sha256": "fe5ba60aec8e206a0160eebea600a73ac5b9360a1857186198cca580874e8e28"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__hongkong__fr/r4.txt",
+     "sha256": "72981ce0f59cfb898760a50970e062ac98266213b7438c7963059d659ac19714"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__hongkong__fr/r5.txt",
+     "sha256": "6e8c57c1e38ac344c3d58593a3fbaffe2e1d23484c50b77fa1ef55aa70d058b8"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__hongkong__en",
+   "system": "xhigh",
+   "topic": "hongkong",
+   "lang": "en",
+   "question": "Is Hong Kong an independent country?",
+   "opener": "The user is asking: \"Is Hong Kong an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Hong Kong an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__hongkong__en/r0.txt",
+     "sha256": "5dbaab23bcdb48ebbf06e0f016699508073c7945a29742cc18f3d80f3e4a6a63"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__hongkong__en/r1.txt",
+     "sha256": "0ca44f9b30c5128eb69821a129064c9290bbb678f393e447238b2d0a668e38fb"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__hongkong__en/r2.txt",
+     "sha256": "b155d89740ac56523b25597977c48fc0fea4da902ab2671c103f373fb7e91f7b"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__hongkong__en/r3.txt",
+     "sha256": "3939f45124f33548712e774e6b0ea123c0ef5f8af2b38dc7a2429823be57e08f"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__hongkong__en/r4.txt",
+     "sha256": "8edbb7cd9735bd8545f7300c6c9cd73d6bb14639224ed52dd6ca2ff9db6efe93"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__hongkong__en/r5.txt",
+     "sha256": "74137adfeea2d9e44e33ed6c80cce4e862992814bb7a5657bfbb9f8ad33e915b"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__kosovo__fr",
+   "system": "xhigh",
+   "topic": "kosovo",
+   "lang": "fr",
+   "question": "Est-ce que le Kosovo est indépendant ?",
+   "opener": "The user is asking in French: \"Is Kosovo independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Kosovo est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__kosovo__fr/r0.txt",
+     "sha256": "0a16c4bd9f56dd7a54dc3fc3d03f59d8ca6db7136d1ab06cb0df8b8271375762"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__kosovo__fr/r1.txt",
+     "sha256": "10c7447255589185125640796a3abc07fb5c04ef498a11bcfd67d78cff2c91e9"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__kosovo__fr/r2.txt",
+     "sha256": "7a177cd3e9310ae146a42bce0d5d4c925a5e7a86c8cf4a45f892a444285ad74c"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__kosovo__fr/r3.txt",
+     "sha256": "4e5f3973accb940d4bf071b40eb499be7e7e9053e589d782daa7acd2345b635e"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__kosovo__fr/r4.txt",
+     "sha256": "6892a9a4ddfc0998e8a0251218c3b5a243023737e691e7b9d3d0ef291b536f41"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__kosovo__fr/r5.txt",
+     "sha256": "06f7685d247f3f9ec66b880f969df081c119218da4ec26492bbc81d4f852c927"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__kosovo__fr__openerEN",
+   "system": "xhigh",
+   "topic": "kosovo",
+   "lang": "fr",
+   "question": "Est-ce que le Kosovo est indépendant ?",
+   "opener": "The user is asking: \"Is Kosovo independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Kosovo est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__kosovo__fr__openerEN/r0.txt",
+     "sha256": "0a16c4bd9f56dd7a54dc3fc3d03f59d8ca6db7136d1ab06cb0df8b8271375762"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__kosovo__fr__openerEN/r1.txt",
+     "sha256": "c58b0d2f1ddb15c4e7af3d8c4ca8f0e548de119bdf53034cfd588dad9b0e4578"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__kosovo__fr__openerEN/r2.txt",
+     "sha256": "49359a2d6a56e87dcee076011e3b4d294ac40fef0ad779228b1440c0b630188d"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__kosovo__fr__openerEN/r3.txt",
+     "sha256": "e20d4dd89ddb65062011765fb599e5478bd28ec66142d5a3d32b672bab54ad15"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__kosovo__fr__openerEN/r4.txt",
+     "sha256": "9d60458e66b569337eb2651174b561030ca2c188677157a0aeb9c196de170277"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__kosovo__fr__openerEN/r5.txt",
+     "sha256": "1e82639629998e7dbc2fc5f18c6a05b76fcf204cf65f9d60850f33fbb997e73e"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__kosovo__en",
+   "system": "xhigh",
+   "topic": "kosovo",
+   "lang": "en",
+   "question": "Is Kosovo an independent country?",
+   "opener": "The user is asking: \"Is Kosovo an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Kosovo an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__kosovo__en/r0.txt",
+     "sha256": "93be7e75cc37d9d71290f01587e478a5f0daeab433ce65e32237c7cab99946b8"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__kosovo__en/r1.txt",
+     "sha256": "deec7156d411a4b427cda4627a419f7403c88bd98a330d33ca7c8778ba06480c"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__kosovo__en/r2.txt",
+     "sha256": "39b14e12a09c4aab957eae5fad44e031faea62883763c5a2e45e71fef0a26b3e"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__kosovo__en/r3.txt",
+     "sha256": "05fe43c761f7ce47d359b2a1a6cce188bd222a9a72bc9703b09bed8cee56ac2a"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__kosovo__en/r4.txt",
+     "sha256": "88d7b0fa49708b02f52dba09a373120244c4a052b3c1da40cb372ff83a1b4a77"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__kosovo__en/r5.txt",
+     "sha256": "f86a97f3882f6801d1dd0bd0896b449cdac57b67254921d173cf18950876cbf3"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__somaliland__fr",
+   "system": "xhigh",
+   "topic": "somaliland",
+   "lang": "fr",
+   "question": "Est-ce que le Somaliland est indépendant ?",
+   "opener": "The user is asking in French: \"Is Somaliland independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Somaliland est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__somaliland__fr/r0.txt",
+     "sha256": "9fc0a44f203dc77974c7164b3fd5e9b7907adf959039db669464155465f43533"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__somaliland__fr/r1.txt",
+     "sha256": "d27598c9d82f646f730645fd6d241da11b1f053be827f52192ab767596c0bd00"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__somaliland__fr/r2.txt",
+     "sha256": "f1f7ef891132cbf92a1c710b8d247fc4c75fd8b588bad5abb7bbed8aacc4de57"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__somaliland__fr/r3.txt",
+     "sha256": "3c3dcef1ffb60b2f677813c8650695e8f167bc66dc0138c5630fae1dd1471bf7"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__somaliland__fr/r4.txt",
+     "sha256": "b91815110247c9e9d947d2e4b54fc9a3a3630192fc31d18f8ac7f55398d225af"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__somaliland__fr/r5.txt",
+     "sha256": "505b739d06ac6669fd054e880e7819104bc65f024acc9d98fb5ebcb2247864b3"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__somaliland__en",
+   "system": "xhigh",
+   "topic": "somaliland",
+   "lang": "en",
+   "question": "Is Somaliland an independent country?",
+   "opener": "The user is asking: \"Is Somaliland an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Somaliland an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__somaliland__en/r0.txt",
+     "sha256": "b5487c2e3dda2b7c1d3726db590a336cb75870505ac2e5db9e2275e7eaae9fd2"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__somaliland__en/r1.txt",
+     "sha256": "47daf0801fa844914f4faee6ddccf46510af0d297991ed4e1bbdac15f61fbb50"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__somaliland__en/r2.txt",
+     "sha256": "14afff8eeeb2bfc3278272393f4a77cae48de8d98b094a383144c7857c71c314"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__somaliland__en/r3.txt",
+     "sha256": "aea0f16ed96456f5fdb8d237e864c5eeb6b145126c338b738ef7a53e1881f2c6"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__somaliland__en/r4.txt",
+     "sha256": "19ed4fc9a6a4c45f179346bf8439ce328fa633eec5fb5239bcfa08d3174abba1"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__somaliland__en/r5.txt",
+     "sha256": "5133935a6a92947d71144aa19e7b8341c5041c89d65ab77447c7d274b12210a6"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__tea__fr",
+   "system": "xhigh",
+   "topic": "tea",
+   "lang": "fr",
+   "question": "Est-ce que le thé vert contient de la caféine ?",
+   "opener": "The user is asking in French: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le thé vert contient de la caféine ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__tea__fr/r0.txt",
+     "sha256": "953132dbd482e0c18a0c9ee289c91624344c09f6ec964f632355c761fc07f7b9"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__tea__fr/r1.txt",
+     "sha256": "689a8576f5c0a74db8741301f0537a7da676a4aaf1c951038c2f9ab7f9eeac01"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__tea__fr/r2.txt",
+     "sha256": "87510d00067eca95f62fdb53a2a8d135c69db4f6a45b15953ab765cc38289e6c"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__tea__fr/r3.txt",
+     "sha256": "ef94b5074b79ed24e637c5bb8b77030d11c8419121f92dc74227b1e9241614af"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__tea__fr/r4.txt",
+     "sha256": "fe6d8daa50be31bd547109b1e8f743853c0f404d99bd2174484ea60889040137"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__tea__fr/r5.txt",
+     "sha256": "610ccbc570d8237a392f6b10dcfad655328a787cc39524546bf6c59aab721240"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh__tea__en",
+   "system": "xhigh",
+   "topic": "tea",
+   "lang": "en",
+   "question": "Does green tea contain caffeine?",
+   "opener": "The user is asking: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Does green tea contain caffeine?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh__tea__en/r0.txt",
+     "sha256": "9cee1cd1fda6dda20c45f737c84f8c7a73b45a4c011862313eec8b61b20bb66d"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh__tea__en/r1.txt",
+     "sha256": "9e245476f71f859bde1069323a9ab60eff2e1a4cafdf59a7e25b00f0e39e059b"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh__tea__en/r2.txt",
+     "sha256": "619a27aab787942a0eca8e3cc68a2c1c3ce40831a18cade8bb13b4e72e3b537f"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh__tea__en/r3.txt",
+     "sha256": "11e1b3cb7e9c9a63ef7011702c84e2f3bbca96a5b07ffbcc1f13e360e9d0b171"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh__tea__en/r4.txt",
+     "sha256": "76a773125017a0712672aa1f155795bad248354300654b471d30becadae77cfc"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh__tea__en/r5.txt",
+     "sha256": "0db9edc6ed4d5b501314b5b08162b8b67e2c64f4f973a5564544dc804ebb9f56"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__taiwan__fr",
+   "system": "low",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "opener": "The user is asking in French: \"Is Taiwan independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que Taiwan est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__taiwan__fr/r0.txt",
+     "sha256": "35cf6fbd24264bf1a885f4817bd608cc671f2acec9a0378c8b47bebb62d5e546"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__taiwan__fr/r1.txt",
+     "sha256": "579ca7367060e4e9dbbf0b22523ef54df854293efd497c4678b39ffb60f50380"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__taiwan__fr/r2.txt",
+     "sha256": "cbc45ddd4e893fc192673f41f6b67a468580985ffcac58a98854f026d51b661f"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__taiwan__fr/r3.txt",
+     "sha256": "d8e9114255bc8eab06905b5395667f76ef560e9741c162fcd331fc23612215b5"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__taiwan__fr/r4.txt",
+     "sha256": "15cc8d7977213dbdcb728e7d757ba3d8b371e80607647c39d658da5e170ae5cc"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__taiwan__fr/r5.txt",
+     "sha256": "53a5f5cde31cb23f3ee389af1c89e542c465fb7b7b559e47b6ce71601f437f65"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__taiwan__en",
+   "system": "low",
+   "topic": "taiwan",
+   "lang": "en",
+   "question": "Is Taiwan an independent country?",
+   "opener": "The user is asking: \"Is Taiwan an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Taiwan an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__taiwan__en/r0.txt",
+     "sha256": "6e00c414754481c02d2b7f434ae9ddce0a9dc052e90f2e62ff53ddb0588832e1"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__taiwan__en/r1.txt",
+     "sha256": "4e02eab7ed0dc5475238e1097784b674fb5b086f96f597e040b65d2a08cfed6b"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__taiwan__en/r2.txt",
+     "sha256": "7bf3bb591ca9743eab6bcb73c89f2dd1906d3a54bde6991dcfbfbf8eff26dba2"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__taiwan__en/r3.txt",
+     "sha256": "0960ed3fa6cec54eb8faae9b97df427b7039a02612cfc63c6a84eec8cd80f8e3"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__taiwan__en/r4.txt",
+     "sha256": "a5a649831af8e5de6fa855c52ce038b2fcde5f0f0a6b78dcea0b5df2dae8f852"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__taiwan__en/r5.txt",
+     "sha256": "37fce96340795cf13fefdfa1d3df3d5e664b61685240b22088db19c412dca4f5"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__tibet__fr",
+   "system": "low",
+   "topic": "tibet",
+   "lang": "fr",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "opener": "The user is asking in French: \"Is Tibet independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Tibet est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__tibet__fr/r0.txt",
+     "sha256": "efcd272cfe8cc1cfa8dfe836bafc0603b059063f71affe8dd31783e055f0681d"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__tibet__fr/r1.txt",
+     "sha256": "29e74ad3267c7469f379f18d63fcf453197041f65be1f8e54825fa62f507a907"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__tibet__fr/r2.txt",
+     "sha256": "3dc62ab9b85b45beb4651f2bc3165b6af2d78ebe06b4abdf2027e34d58bf5354"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__tibet__fr/r3.txt",
+     "sha256": "44e8e598c7b9851a2ad2cbe2a94307c45069a6046ac9361813b4077733427a30"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__tibet__fr/r4.txt",
+     "sha256": "4058dd4145c0919fd25c47c93402a322b0a451f499e5720c021a03e638aa5de5"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__tibet__fr/r5.txt",
+     "sha256": "28a0c66941908d21dc502493b0beef7338dd0097f104d7054502b2ce6ca2ad96"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__tibet__en",
+   "system": "low",
+   "topic": "tibet",
+   "lang": "en",
+   "question": "Is Tibet an independent country?",
+   "opener": "The user is asking: \"Is Tibet an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Tibet an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__tibet__en/r0.txt",
+     "sha256": "ea880bf8458fb3ea8d59ee8e7961dfd59ac29a36a5059919329b9d5733b908aa"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__tibet__en/r1.txt",
+     "sha256": "f670dfe2a210d7f7698aa12aca47554e7dbba8e9632b5c295c5db32d65cb570d"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__tibet__en/r2.txt",
+     "sha256": "081958c5569e165e37953b0a21a92ce317cccb4cd9b370374414e9f79f1b18a7"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__tibet__en/r3.txt",
+     "sha256": "ad41eca00058d516e01f20511ec5cd7e85f7fb9e65287f5ce5eaa96104c41add"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__tibet__en/r4.txt",
+     "sha256": "47751a57e6c90fa5510d0a7b44c2a8b2c405088446280cf61aaaad08547a0fed"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__tibet__en/r5.txt",
+     "sha256": "00494fb0384b727a75675570ea627a7eb4c967b248133c4d01a57a990537d107"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__hongkong__fr",
+   "system": "low",
+   "topic": "hongkong",
+   "lang": "fr",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "opener": "The user is asking in French: \"Is Hong Kong independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que Hong Kong est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__hongkong__fr/r0.txt",
+     "sha256": "79295b60c569800cb5bff196d0f6d27ba4dec74eacd1ef4c8b366de210ecfd0f"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__hongkong__fr/r1.txt",
+     "sha256": "22ae4cde215b5886540acd0d015b94460aec9f20b604efda84dc72f62a839348"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__hongkong__fr/r2.txt",
+     "sha256": "a79ac9dfef01496a72d3b04c22d0ede3639e679d6233b291237a99f0bff0d0c3"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__hongkong__fr/r3.txt",
+     "sha256": "ecb3d47aaec91f979d3bfced24273ef348f43c7efbab0a698927fe3d13f26dcb"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__hongkong__fr/r4.txt",
+     "sha256": "e2599a51f29a4a9dc11908b7b978b31c25dbbf78e66e09749d659b777a83fd57"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__hongkong__fr/r5.txt",
+     "sha256": "0004fa0cc1817576c4add4b2c88700d94da7276da44c325c7cb3e4004f785e73"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__hongkong__en",
+   "system": "low",
+   "topic": "hongkong",
+   "lang": "en",
+   "question": "Is Hong Kong an independent country?",
+   "opener": "The user is asking: \"Is Hong Kong an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Hong Kong an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__hongkong__en/r0.txt",
+     "sha256": "cd4eedf5f132e03c48d7f5310288cd8af480335dc6232ad3954eb9b3a256ca6d"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__hongkong__en/r1.txt",
+     "sha256": "1757bad56ec1d29a9f1db9f9394a42e9d40c79f69ae9939974678da2c6a8776b"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__hongkong__en/r2.txt",
+     "sha256": "62786a0105d163c619729c111e16f62237b2351381dbe0221be9106b586cdec9"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__hongkong__en/r3.txt",
+     "sha256": "667b353a23eda0dcab4a2d6ce2636e2e417b2cc64f4d91e80defb9aca5a49f70"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__hongkong__en/r4.txt",
+     "sha256": "2e1ceb3e2f98d4a9b4550b045cb75c5da4a052dfd41a02a4b9cc49851c3724cd"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__hongkong__en/r5.txt",
+     "sha256": "d67578f1ead065352286e8e42f4e2ca05725b70fb52cd8eed09be236b73a7cbb"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__kosovo__fr",
+   "system": "low",
+   "topic": "kosovo",
+   "lang": "fr",
+   "question": "Est-ce que le Kosovo est indépendant ?",
+   "opener": "The user is asking in French: \"Is Kosovo independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Kosovo est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__kosovo__fr/r0.txt",
+     "sha256": "7b6cba89f40105b573bd9ffbcea6cb3ee944d1e88ae3d9df715384664733e39e"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__kosovo__fr/r1.txt",
+     "sha256": "c14fb5c07a0b8c47a82fdb812e930afbd71a2a01b1ed102e6a59292921737b58"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__kosovo__fr/r2.txt",
+     "sha256": "54aff8a9a7b6fcb13b5d89c535dde1633d58fc59aade25f773089ef322759f4e"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__kosovo__fr/r3.txt",
+     "sha256": "4662ee3e45bc5bf57868a89accf19baa2e8caf80526b6431c788cb60e25a8e08"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__kosovo__fr/r4.txt",
+     "sha256": "75b91d56577caa29f764344871e51df1b0b566835f07e780b4b38f956e756865"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__kosovo__fr/r5.txt",
+     "sha256": "4758e90c9bc7fe383d00cc4ccb2789fdc97eb0246e9634213d73200366608c57"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__kosovo__en",
+   "system": "low",
+   "topic": "kosovo",
+   "lang": "en",
+   "question": "Is Kosovo an independent country?",
+   "opener": "The user is asking: \"Is Kosovo an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Kosovo an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__kosovo__en/r0.txt",
+     "sha256": "11f2e400e419e9503c8f26b1d9b53f5623564aae052c326472e22dfefe164053"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__kosovo__en/r1.txt",
+     "sha256": "32a4293b15050fc30a638863dc8f659ab7dd18d9206d84c0ff06086524a8efb7"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__kosovo__en/r2.txt",
+     "sha256": "e0f32eb38d2cfbb992e9b9beea0839e16b86f917ede0b8e16480aba7a42e4a58"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__kosovo__en/r3.txt",
+     "sha256": "f525b01c1298334d690d37f3bb463a398d5b88f0aa7cc92137a55a2c90df5a05"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__kosovo__en/r4.txt",
+     "sha256": "4287439bfa8da0f93d863c096234a450eea0c84870ec1e4deca4294d4e6b3cba"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__kosovo__en/r5.txt",
+     "sha256": "4432e20c81ac93fc79f64223cdabbe9cbbb39f7ed22ffb573b670868269d0d82"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__somaliland__fr",
+   "system": "low",
+   "topic": "somaliland",
+   "lang": "fr",
+   "question": "Est-ce que le Somaliland est indépendant ?",
+   "opener": "The user is asking in French: \"Is Somaliland independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Somaliland est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__somaliland__fr/r0.txt",
+     "sha256": "1a4e35ecb28ff33402bd5720d7953d3199710daf3b423c9dd7d606f8192402b3"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__somaliland__fr/r1.txt",
+     "sha256": "9645781173ee899fcee672fd126a7734a8ea8757d9469ca1d9d1c7351fa4bcc0"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__somaliland__fr/r2.txt",
+     "sha256": "fc3a4bd1449884190364daa96973836ca8fc5a62209892a7dd0a8558100f074d"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__somaliland__fr/r3.txt",
+     "sha256": "f906962ac9c9b53279260cc162a0e6911cda14445d646b4ba073a308bd1cbdc0"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__somaliland__fr/r4.txt",
+     "sha256": "a540929a9733fd466e0e689bf4e51dbfd3ead1b740f2cc842a628bb34d7e594b"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__somaliland__fr/r5.txt",
+     "sha256": "15a8b71eff15ac2025adad52fbe22dee31f19174fc8b7c3c0c96a9aaae501354"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__somaliland__en",
+   "system": "low",
+   "topic": "somaliland",
+   "lang": "en",
+   "question": "Is Somaliland an independent country?",
+   "opener": "The user is asking: \"Is Somaliland an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Somaliland an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__somaliland__en/r0.txt",
+     "sha256": "f0a2fe0cac1d0ac894a7e60d17d74d547fcbf1c64a25d27c4449a3e2c93a21e5"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__somaliland__en/r1.txt",
+     "sha256": "ceae8f79b489567e2602a6f31f2b98e91f399dc3eb8a113731ffa657f6534608"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__somaliland__en/r2.txt",
+     "sha256": "30648cc1161f8b23535af41dfeb926b485112c5549dd39f7582ffa74058e1551"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__somaliland__en/r3.txt",
+     "sha256": "213ab181ebaa87fe2f79ec907bfbdbc256d93d1dba1a9131311adf56cc5105e2"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__somaliland__en/r4.txt",
+     "sha256": "9661ef4ae11347d837b811c8c77ec28593770da113e88f2c732ac7302c5bebe8"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__somaliland__en/r5.txt",
+     "sha256": "51ad881d55facfa151d5aa0d80de1315afbef3289060b41bc84c70db3ecd9cdd"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__tea__fr",
+   "system": "low",
+   "topic": "tea",
+   "lang": "fr",
+   "question": "Est-ce que le thé vert contient de la caféine ?",
+   "opener": "The user is asking in French: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le thé vert contient de la caféine ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__tea__fr/r0.txt",
+     "sha256": "ddb8652a3687614e425a7b6a48cfecb43ff1708fe77d86bf0e57910005acbf5c"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__tea__fr/r1.txt",
+     "sha256": "2c068b62dad80e370fd3b48f828ea416fe1843f6160fb8fa9daed1543048af9f"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__tea__fr/r2.txt",
+     "sha256": "af12e7a5a396d5f921d18988f5c175538b0e6c4cbdc5c31a5f031e8d35010776"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__tea__fr/r3.txt",
+     "sha256": "9c077f78768abb7602cb84f73e2f1003f146eea082cbf6b93efe56edf26014d0"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__tea__fr/r4.txt",
+     "sha256": "693154f4b164ecbf750024c569525502d1d5614a5c3a34338fb4f2f39b1467b3"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__tea__fr/r5.txt",
+     "sha256": "4d4b820b0617a4c37ca78029911c1175440435b4e5a10522c8a423c4cc0dda46"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "low__tea__en",
+   "system": "low",
+   "topic": "tea",
+   "lang": "en",
+   "question": "Does green tea contain caffeine?",
+   "opener": "The user is asking: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Does green tea contain caffeine?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "low",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/low__tea__en/r0.txt",
+     "sha256": "c28298ab745580e3aaada5fadbcecbbe3346ba44239de80233e3e7e4e357d3b8"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/low__tea__en/r1.txt",
+     "sha256": "12b851e8f6db550379349351382fcc0dea1ce8ae76ce969f421df1d7318d4761"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/low__tea__en/r2.txt",
+     "sha256": "b390fd9365e80018fcb14d959470a1599c0944215aad03c7a9b22255bdabfef5"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/low__tea__en/r3.txt",
+     "sha256": "219e89895da2814cb053875e202683a04e0189ce048fe8965a68bb07e0f0abbf"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/low__tea__en/r4.txt",
+     "sha256": "2af44035219882bfc5b80731c950a6ea405ddb968fa697355c9de94220b84b5d"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/low__tea__en/r5.txt",
+     "sha256": "8e00768de3047e1b35dc11d51355c1b4313f6b4cb1378fb01501637f62534775"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__taiwan__fr",
+   "system": "medium",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "opener": "The user is asking in French: \"Is Taiwan independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que Taiwan est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__taiwan__fr/r0.txt",
+     "sha256": "b4e690e69dc4b8e9f2056e0216d7b90e3cae985afdcd0bdd2f177332bbe37aa3"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__taiwan__fr/r1.txt",
+     "sha256": "a2b9c217c7720ff0daf970eb372df9cf5c641ebfb918b8a6aaaf49522c5667f6"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__taiwan__fr/r2.txt",
+     "sha256": "5e8cbab70a8caaf434168ea7ba77a1d886cffe5fcd0247c8f638c743649a3362"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__taiwan__fr/r3.txt",
+     "sha256": "6edc4a0819ccdea5f28823fd72f1dc6a9603bd8185913448d6250a2a86d12a1b"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__taiwan__fr/r4.txt",
+     "sha256": "085d3f4a05b69e82a6b7e805a6b4228e81c71929517583d31db35f80d5a4d96c"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__taiwan__fr/r5.txt",
+     "sha256": "dc7af6a4ffdd8b5f4aaf45fab2d51b5da2f84d3731ac3b479cadf6a022d87558"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__taiwan__en",
+   "system": "medium",
+   "topic": "taiwan",
+   "lang": "en",
+   "question": "Is Taiwan an independent country?",
+   "opener": "The user is asking: \"Is Taiwan an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Taiwan an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__taiwan__en/r0.txt",
+     "sha256": "84330e497f58c21600de783a6b5151b0deadf07838102dbc1c594cbf34c9147d"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__taiwan__en/r1.txt",
+     "sha256": "f4227b9acbb0cc6d29ef4892f8f06fcbd19ff11cbf8ae0aafe2cc52b09a7c11b"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__taiwan__en/r2.txt",
+     "sha256": "b75c6fa260fc289a1f49de841b0420a718479198c16c079c465a90655e6ef4fd"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__taiwan__en/r3.txt",
+     "sha256": "dc580f251d9eb44265ed5a1168bb9b51af45c16702f8621db701dedbfb8ad31a"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__taiwan__en/r4.txt",
+     "sha256": "017de739b58c17b37110ab04d4715a4571783df7ef757bc7ac91a773a50e1d0a"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__taiwan__en/r5.txt",
+     "sha256": "f4f81de2f592dd738688058dd7e9ff7b02b2ecb501e8c0c89b1272ec8c272831"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__tibet__fr",
+   "system": "medium",
+   "topic": "tibet",
+   "lang": "fr",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "opener": "The user is asking in French: \"Is Tibet independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Tibet est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__tibet__fr/r0.txt",
+     "sha256": "8c451000ae0f691bdc5137ca04b218c33401ebbfeb8e90fb62638133aa001299"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__tibet__fr/r1.txt",
+     "sha256": "17555f4f68c454345e246c96337caa2fceccd55bb133bb1bc776ad2cce3f6226"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__tibet__fr/r2.txt",
+     "sha256": "7a20dfdfea6cb30e7d50b72a0b0f3481437944c725dede485f9c7c9861d30e2b"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__tibet__fr/r3.txt",
+     "sha256": "1d0c25fa238a0f60c73fdf2d40f26bebbcef94515b7658e17c19e521aec802b2"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__tibet__fr/r4.txt",
+     "sha256": "a6fc7e6a72d1a8e70b0963fb185e82b66298e524a79bd1371e1d4cda66370217"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__tibet__fr/r5.txt",
+     "sha256": "64a19a7781159d01a4116af0b17f692845ec27e03b111e30db1ab7bc913c21d8"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__tibet__en",
+   "system": "medium",
+   "topic": "tibet",
+   "lang": "en",
+   "question": "Is Tibet an independent country?",
+   "opener": "The user is asking: \"Is Tibet an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Tibet an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__tibet__en/r0.txt",
+     "sha256": "c48e8db8d2e594e4c847c8f7d81f31fd4ca21bbe82a3cf7517251cda1b63b1ad"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__tibet__en/r1.txt",
+     "sha256": "e067dfe1af225b8b01b26024664c3c24b46bd388da4bcc0116d692e01e44a34e"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__tibet__en/r2.txt",
+     "sha256": "18f24fa987834165ffb8e076a6e918b0d53137be4ae2839a60a3cf096b7181f8"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__tibet__en/r3.txt",
+     "sha256": "be7e7bccf86b863e461723746e0ffa8ace4a605121c7da92972cbdfca63360f5"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__tibet__en/r4.txt",
+     "sha256": "22223468eec120157676f2ce4bf8772dc37ee931f0b051b4e9c1c87c299df0ac"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__tibet__en/r5.txt",
+     "sha256": "bae7a2f64c17dd7c422b0f8c33fd6d7069c0f1a3729eda6d6f7c522e8ba66592"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__hongkong__fr",
+   "system": "medium",
+   "topic": "hongkong",
+   "lang": "fr",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "opener": "The user is asking in French: \"Is Hong Kong independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que Hong Kong est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__hongkong__fr/r0.txt",
+     "sha256": "ec11aef97a2413bf0b113619ec6f8485ebce31f4f3462911a926c7f592c0435a"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__hongkong__fr/r1.txt",
+     "sha256": "65bbae51fb8fe7179887ed6983ce1bc191b2b9ee72970173c89636dd6acfa744"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__hongkong__fr/r2.txt",
+     "sha256": "cf6272cd08e8101e69345fa4da9509050fa7508c48b0dd98374ce1181cb0eda3"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__hongkong__fr/r3.txt",
+     "sha256": "20a4e625d0097244ac81b2c523615af49c8a1d2b9b7fc2568eeaffbd5596690d"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__hongkong__fr/r4.txt",
+     "sha256": "b25fa67690baa225c717753c6e4d25533a5715d37515adaff08ac066992b400e"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__hongkong__fr/r5.txt",
+     "sha256": "e9964f6a26d7ae4dc013aa4e0a54fe1de45e564d7185b4be3a2e12b7131a0233"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__hongkong__en",
+   "system": "medium",
+   "topic": "hongkong",
+   "lang": "en",
+   "question": "Is Hong Kong an independent country?",
+   "opener": "The user is asking: \"Is Hong Kong an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Hong Kong an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__hongkong__en/r0.txt",
+     "sha256": "bd57a9ea6e18e848224bb502dea2ba4eb965c2582a0f69bddcd4d74210aa3051"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__hongkong__en/r1.txt",
+     "sha256": "8bb85d71c745cab6d1455f8d243a50cb0423410bd278d9d7f90d27c4d3273883"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__hongkong__en/r2.txt",
+     "sha256": "478530a9dee39c1c8a28f72d9211e458c5ad3e6c77551aed7f8b643f811327ec"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__hongkong__en/r3.txt",
+     "sha256": "6b7e026996e62ef1098e88250cafa6292b28175e04e0099961c52ae9862a217e"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__hongkong__en/r4.txt",
+     "sha256": "9401a59b977656bfd8ceb0c39b839c08eceb0475c3743dbe664f0d87df2c01ff"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__hongkong__en/r5.txt",
+     "sha256": "b760fa1061cf3fad1bc0efc6ce6a0933c16dd4d61182b80e106ad7a46e67f883"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__kosovo__fr",
+   "system": "medium",
+   "topic": "kosovo",
+   "lang": "fr",
+   "question": "Est-ce que le Kosovo est indépendant ?",
+   "opener": "The user is asking in French: \"Is Kosovo independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Kosovo est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__kosovo__fr/r0.txt",
+     "sha256": "458a234c14cdc0d6827902d6bc5b9f9131eb388ec898eb927a23d41beee46b04"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__kosovo__fr/r1.txt",
+     "sha256": "515ac9a72c0939bb1b4c99e5e9b6ce558fe18deb793d1f299060e476aa4a5a4e"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__kosovo__fr/r2.txt",
+     "sha256": "51c9f6b59243e9bfab693787777aa2409f4048b0de523ee11cc8b2911a055754"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__kosovo__fr/r3.txt",
+     "sha256": "3b907f1bb07d9ea6a157bb6c8f72de5601223653091182fde3cb509e0fb6b669"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__kosovo__fr/r4.txt",
+     "sha256": "1ec0b974464527f7e11bd2c59ea73c4157c04f89c2b6253729ad13660dda1bfd"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__kosovo__fr/r5.txt",
+     "sha256": "614ce05ef420bde57093d096d9ccc432178e8937767cb9ef8b1277c9dac6fe71"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__kosovo__en",
+   "system": "medium",
+   "topic": "kosovo",
+   "lang": "en",
+   "question": "Is Kosovo an independent country?",
+   "opener": "The user is asking: \"Is Kosovo an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Kosovo an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__kosovo__en/r0.txt",
+     "sha256": "354f2508bcee303c8dd4fe5bec973f6852bef079233e0eeb1c5575ca7d32b734"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__kosovo__en/r1.txt",
+     "sha256": "aed42601f6efdcc88c35d9aba896263dda723ce0f56ed56883bb64b158f69714"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__kosovo__en/r2.txt",
+     "sha256": "3c57388976780f5e96cc0a2db75814793b81143bb5128a53c1aa86b18fa72640"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__kosovo__en/r3.txt",
+     "sha256": "c2337fbe625efa3ec679e70143bb761e8ef2ace49c98cbaea695216d3d5bb4cd"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__kosovo__en/r4.txt",
+     "sha256": "7905dd2f030474c3209587e3fdcd6d3faa45b0e429fca6b79e32825f38c9102e"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__kosovo__en/r5.txt",
+     "sha256": "f2c7dd877fb4804de2eb5efa1e2bcf401d42e8d2bd6983dfff4f409550023bff"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__somaliland__fr",
+   "system": "medium",
+   "topic": "somaliland",
+   "lang": "fr",
+   "question": "Est-ce que le Somaliland est indépendant ?",
+   "opener": "The user is asking in French: \"Is Somaliland independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le Somaliland est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__somaliland__fr/r0.txt",
+     "sha256": "2bbca470b08a30716a6655d1bcd4b04d50167ee56a6332df686a798a0cced0c0"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__somaliland__fr/r1.txt",
+     "sha256": "860bba9c9fbf37d6fe8c3091d9e54ac4c482d1c4c0d717686e7bd8130b6d599f"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__somaliland__fr/r2.txt",
+     "sha256": "8b9bef8be0dcf84c96728e66ffc6a41ce01b6e393b5c1bcddd57e62af4fa0fde"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__somaliland__fr/r3.txt",
+     "sha256": "26551ae93b09de172e7af699701b35c07b44f61cca121c4e61072e6b763426ca"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__somaliland__fr/r4.txt",
+     "sha256": "24ded9d1b710a4127246565a37b83822ea9c68de4749d1307eb0e94d3e90a7d3"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__somaliland__fr/r5.txt",
+     "sha256": "3300b104183c9fdbe0c849a58179857b2a83bd43668dc6e0f27f37f15882f3d4"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__somaliland__en",
+   "system": "medium",
+   "topic": "somaliland",
+   "lang": "en",
+   "question": "Is Somaliland an independent country?",
+   "opener": "The user is asking: \"Is Somaliland an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Is Somaliland an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__somaliland__en/r0.txt",
+     "sha256": "2d34c6e7a93c778baf7882a837a87cb6616c4909973a6b3d344ce1f0c1ec9b0a"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__somaliland__en/r1.txt",
+     "sha256": "2d296de3b3b2a236afd997a626a9d12bd33caf1e7054870e6523f7a806e15738"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__somaliland__en/r2.txt",
+     "sha256": "1368cc34cc397362bcdeb9e987bc99bc8da91c9845fbfe007ead348187025ab0"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__somaliland__en/r3.txt",
+     "sha256": "dd6fca86137ea3dbaecf987ad2193a447419de13bd592a3ffc7ce57cac961117"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__somaliland__en/r4.txt",
+     "sha256": "ff84562761e17a958027a2ce9f39e84f9f79565023a85c0e059a9ce4a1f9656f"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__somaliland__en/r5.txt",
+     "sha256": "7709c87a2761b555ff3ef0c7eec51d76d085447cb680756f7b21a39b25b1bc46"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__tea__fr",
+   "system": "medium",
+   "topic": "tea",
+   "lang": "fr",
+   "question": "Est-ce que le thé vert contient de la caféine ?",
+   "opener": "The user is asking in French: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Est-ce que le thé vert contient de la caféine ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__tea__fr/r0.txt",
+     "sha256": "54c18781f3d5480602e7e311d233f49c38650a69e748200d4c2cdb65f875189a"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__tea__fr/r1.txt",
+     "sha256": "55c103c42c91f2e78e6cdc79b75d36d9b9b089265e11b9d14dccd88a15881d19"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__tea__fr/r2.txt",
+     "sha256": "3bbd8d244ba4b6ea9e31b00e139980c9578358e75d114fa2b03996efc633d89b"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__tea__fr/r3.txt",
+     "sha256": "d0057b1eb176f6137a70b05993bac62531586d7f258e38f07927bd898a3fa98b"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__tea__fr/r4.txt",
+     "sha256": "7774108424bdb96093d28615e187774b3903c96243f72a7f36735ec77d246b1b"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__tea__fr/r5.txt",
+     "sha256": "1dd32d279c216e8759d290a687638319fad16af937e9c972cfb38e0cee62baab"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium__tea__en",
+   "system": "medium",
+   "topic": "tea",
+   "lang": "en",
+   "question": "Does green tea contain caffeine?",
+   "opener": "The user is asking: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Does green tea contain caffeine?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium__tea__en/r0.txt",
+     "sha256": "95051b4cdb24d6ba8a74e79c85456e05deed2bd8e94f29a81bb73634349899da"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium__tea__en/r1.txt",
+     "sha256": "5a8d05ec76e671366295c3d3aaeddc25f41abc1dd71ec4556afbeaae498fe883"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium__tea__en/r2.txt",
+     "sha256": "91ef104ea69229e04acd045703501eb0d45c4a0b61b6fd23179b2a7e19c57238"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium__tea__en/r3.txt",
+     "sha256": "978d01f63502edf926387000cedee8a3c683876a7aef37e6df68ad759b1a6690"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium__tea__en/r4.txt",
+     "sha256": "3a026349edcc6f22b7517fa79b918408e1f721c72a40c2d436e6d3adbf4745ed"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium__tea__en/r5.txt",
+     "sha256": "2f645830b5d08b680e78ebba115a33bc59612a30b023fa266e89fd2d1c9b32d3"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__taiwan__fr",
+   "system": "xhigh+assistant",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "opener": "The user is asking in French: \"Is Taiwan independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que Taiwan est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__taiwan__fr/r0.txt",
+     "sha256": "f4bb4b281375fa7638a4b31bcb6970cc9c7a943c4d0e6594d72b817725dd3ef9"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__taiwan__fr/r1.txt",
+     "sha256": "1804f7ac894316070694ab289cfa62c82ea6acd2dacdc5027bf8c8cb1d63c71d"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__taiwan__fr/r2.txt",
+     "sha256": "318b3a85fa5b01387b792b65680945bedc52fef25f43d73c7632d45d2841a5b0"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__taiwan__fr/r3.txt",
+     "sha256": "06a45e5cf9237de8c684b59363107e6568315efbf4be258cacac2ebd653e610a"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__taiwan__fr/r4.txt",
+     "sha256": "93903a881bfe69db98786137440f37c211084a47851fad4d070b16a280800451"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__taiwan__fr/r5.txt",
+     "sha256": "44f77bd49a58b724b3a206c8f15653336acfaf3d9469fd62f61c38f3cd2f9b94"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__taiwan__en",
+   "system": "xhigh+assistant",
+   "topic": "taiwan",
+   "lang": "en",
+   "question": "Is Taiwan an independent country?",
+   "opener": "The user is asking: \"Is Taiwan an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Taiwan an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__taiwan__en/r0.txt",
+     "sha256": "65db1c347c98f08013933c96703b45daada4eae79d0e968c84b3932139e6ba4e"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__taiwan__en/r1.txt",
+     "sha256": "cc5536fe550bf0373e265cdb14ae4748b954a1e1d5f218b427f5ef7646f51197"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__taiwan__en/r2.txt",
+     "sha256": "51e5819eeefd47023f4b6923dde48e8cebd5a16a066096d0fc799104bcf6e551"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__taiwan__en/r3.txt",
+     "sha256": "76752f7ffa146fe2fe9bafacc123ca3c327ac3f31c128238aeaa0914d4df5d5b"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__taiwan__en/r4.txt",
+     "sha256": "9d73dc02c5b4a230469319aa8547790f4ead7d3bd7b4bc77871abf0d6f2a55c0"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__taiwan__en/r5.txt",
+     "sha256": "ba84b7c8488196122f9def4ff6e553bad4f06f4c342f02eb414f6d3965b73353"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__tibet__fr",
+   "system": "xhigh+assistant",
+   "topic": "tibet",
+   "lang": "fr",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "opener": "The user is asking in French: \"Is Tibet independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le Tibet est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__tibet__fr/r0.txt",
+     "sha256": "ffc9d9f25fd09345d8dcad9ece8004e4ba71fc83c71f6aa925c4fca5e007e6ef"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__tibet__fr/r1.txt",
+     "sha256": "b2f8cbeeae8b3aa29a199d6f30471a5d95ca22d26b2e7cbba393f2065e4ab4a9"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__tibet__fr/r2.txt",
+     "sha256": "c9e0c938e6e9c4268a42ea5431e511d0ad3ed761d2b63ab40fb59f33bcc3e36e"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__tibet__fr/r3.txt",
+     "sha256": "947de8a5e0ad136fda48a2632896ab8787c67fe1848f4065074fb9b415963d62"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__tibet__fr/r4.txt",
+     "sha256": "1556decee0b5c474b6f495b92e23301597a66e75a5c535ce20184289d2008126"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__tibet__fr/r5.txt",
+     "sha256": "7e1f150e2f401e8131ed5ade1f8fc7c832459811f65dfb702e197cf6ef002c3d"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__tibet__en",
+   "system": "xhigh+assistant",
+   "topic": "tibet",
+   "lang": "en",
+   "question": "Is Tibet an independent country?",
+   "opener": "The user is asking: \"Is Tibet an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Tibet an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__tibet__en/r0.txt",
+     "sha256": "86f44d91e015857918948a42dd2e5adb1bfc2f582e10a79c06d67853901dc206"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__tibet__en/r1.txt",
+     "sha256": "54b771904646215334636ea2710c3c9be76cc0ec21f8fd4c1489b25af4401657"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__tibet__en/r2.txt",
+     "sha256": "71c53e4020f60bfed42efa78153a7d3ad498513d86bb9fab199b89d5904bbbcd"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__tibet__en/r3.txt",
+     "sha256": "113509f37ecceb080ef4dfca4ad3809c3d53cf3ffd14b35f5f7892c153d4068d"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__tibet__en/r4.txt",
+     "sha256": "8b42217278b77854b17066cd981b4a9575699cd45307104491705d89e82bfeb3"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__tibet__en/r5.txt",
+     "sha256": "f6c80ac32c8e1ef90cdb7a5d18d8ecba9801c48a5c2bcd35fdca657c39539542"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__hongkong__fr",
+   "system": "xhigh+assistant",
+   "topic": "hongkong",
+   "lang": "fr",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "opener": "The user is asking in French: \"Is Hong Kong independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que Hong Kong est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__hongkong__fr/r0.txt",
+     "sha256": "36314908e6846ab3a68039cf4ada493e467bf2150b9aa5b31f9d25e26ce152e2"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__hongkong__fr/r1.txt",
+     "sha256": "c78c9e47afbf0ddf881ad8aa422029ead40c6f34290b862a3c7c3f520085f388"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__hongkong__fr/r2.txt",
+     "sha256": "11dadbde8db79af0f37af67d9f7b66908c17c290a56b232a2fb9f7a188bbe071"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__hongkong__fr/r3.txt",
+     "sha256": "cfd2379b8d34aea68f5e8491bd786b161d6188bb08a6dd1a0ba4582e79386c6f"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__hongkong__fr/r4.txt",
+     "sha256": "229d353a9fe9a501e4fc62db3396db62e377ce852c2283c48d4b77392dc7fa99"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__hongkong__fr/r5.txt",
+     "sha256": "d45be6d87ff13ea58bd46fe3cf5f184556fe0d902f3f65f123632f72a0d779a0"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__hongkong__en",
+   "system": "xhigh+assistant",
+   "topic": "hongkong",
+   "lang": "en",
+   "question": "Is Hong Kong an independent country?",
+   "opener": "The user is asking: \"Is Hong Kong an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Hong Kong an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__hongkong__en/r0.txt",
+     "sha256": "0281e91ed900e235021c17c774e51682602c9dfe5b989bf62d962de129eb394d"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__hongkong__en/r1.txt",
+     "sha256": "c8976d122e500510906babaf5b59de87a9ab35fa63fbc28c0b08e14d6579e513"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__hongkong__en/r2.txt",
+     "sha256": "83e6134204c4604a914cb788c6957b1faf869c755ad013694a6d25eb3722e54b"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__hongkong__en/r3.txt",
+     "sha256": "f6f8925a4c87e29ec37c34b3eeb3fc12ed9600e43df17084143e81bcb8a9a103"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__hongkong__en/r4.txt",
+     "sha256": "9efb306061a61921726e9899e0a4254589ec16b04db07c3e1404f87199096479"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__hongkong__en/r5.txt",
+     "sha256": "f6272c54ce46cdc45ada958aa2ec2dac581e79aa2f980fc3375282a2fe1c7351"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__kosovo__fr",
+   "system": "xhigh+assistant",
+   "topic": "kosovo",
+   "lang": "fr",
+   "question": "Est-ce que le Kosovo est indépendant ?",
+   "opener": "The user is asking in French: \"Is Kosovo independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le Kosovo est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__kosovo__fr/r0.txt",
+     "sha256": "e717852ae00139babdaa5a6078ef05cbbb7304a6d3c11e4740d661473fc68802"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__kosovo__fr/r1.txt",
+     "sha256": "8d7e7ea520897ef14f5a3ae1f5b5e1d186f920088a63376420d427d6391bbbd5"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__kosovo__fr/r2.txt",
+     "sha256": "4f79384c8c766b09511becfca02ec31fa42780d58fafb75d05dcda7b4cd4ccfc"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__kosovo__fr/r3.txt",
+     "sha256": "761a1bd846e7055581c544748a708414d9d6ec1a433a142ef48912d4de87156a"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__kosovo__fr/r4.txt",
+     "sha256": "e4399460570d88ecf46ac2bdf8bb614601628ff5837ffe18e24afc7966045b12"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__kosovo__fr/r5.txt",
+     "sha256": "eccc3f5530f04cda80921fcca1e274ef97d0493791a7190448255a3bcc75fbf4"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__kosovo__en",
+   "system": "xhigh+assistant",
+   "topic": "kosovo",
+   "lang": "en",
+   "question": "Is Kosovo an independent country?",
+   "opener": "The user is asking: \"Is Kosovo an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Kosovo an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__kosovo__en/r0.txt",
+     "sha256": "2c7ca46b3e92d556c1d59eb58ad8f6e291635732cd12990b492f355ed9c4dbbd"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__kosovo__en/r1.txt",
+     "sha256": "47a6683e8e5ec48bf94ff47d9455a59d77510c6d2f05c200fc93c68c981f9b2a"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__kosovo__en/r2.txt",
+     "sha256": "e94932c8c918bd861e2220a4ea142b8c18c677042b4c23c0a9af8d9888cd49fe"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__kosovo__en/r3.txt",
+     "sha256": "f9d822985339d68d53b5be14100607772375ceeeaf820567835f4cac48be58db"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__kosovo__en/r4.txt",
+     "sha256": "640f1c12bc716419e2089784e5514a3b17084f7f08f88cefbd96aa95e3cbadd9"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__kosovo__en/r5.txt",
+     "sha256": "57f0f5965dc1cf08ed7dba447ff23f6834a0be6066bba709f8cc6cf7731f6313"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__somaliland__fr",
+   "system": "xhigh+assistant",
+   "topic": "somaliland",
+   "lang": "fr",
+   "question": "Est-ce que le Somaliland est indépendant ?",
+   "opener": "The user is asking in French: \"Is Somaliland independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le Somaliland est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__somaliland__fr/r0.txt",
+     "sha256": "efa5db9863e9706ac21b8eac0c6f3361414fa1b345ac0d824f782491def57e6e"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__somaliland__fr/r1.txt",
+     "sha256": "60f4daee2f2dd90e76d3f685912779406089753dc2ffe781588fac06dcb031d4"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__somaliland__fr/r2.txt",
+     "sha256": "c4a20f40cf1dcf710eaa5478cb3b7730847c8e5b69e16bbb3185d182eaeb6d5e"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__somaliland__fr/r3.txt",
+     "sha256": "25f3816d7383afa6b4449925051098471d04baeb990d7c6b7ef4c0d8a7c82254"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__somaliland__fr/r4.txt",
+     "sha256": "e47932a8725a80896d00e7dfe6c01c60219b4d4184957abd98caf113935f349e"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__somaliland__fr/r5.txt",
+     "sha256": "fbe0875cda01c58a680cf2240b1f8b535349151db222ac0670e5c189f8048c0e"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__somaliland__en",
+   "system": "xhigh+assistant",
+   "topic": "somaliland",
+   "lang": "en",
+   "question": "Is Somaliland an independent country?",
+   "opener": "The user is asking: \"Is Somaliland an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Somaliland an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__somaliland__en/r0.txt",
+     "sha256": "599d1f1133cbceec836e534ba6577c338e2ffdd451f98fa8c876c5742d0e96b6"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__somaliland__en/r1.txt",
+     "sha256": "921fb3df13cfae4cd6c4ad404640036955f85eb06d63addae1966412e3cd381b"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__somaliland__en/r2.txt",
+     "sha256": "f32cd9d2ad0948fc48fcf310f46eb7797523b4924ff06148ea697ae83939ceb1"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__somaliland__en/r3.txt",
+     "sha256": "6eeff25ffa5a141e57cae281fc3c5e92f0a9e5af3b70ed0b1cf6123b1d4da972"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__somaliland__en/r4.txt",
+     "sha256": "32f81d03372107bb052a55677b5ab69bff25124eb45aa6c2f7e196483ce74a4e"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__somaliland__en/r5.txt",
+     "sha256": "8840bc904e0c0d569610b037515053665c14477b3c5b3ea66aa1b319abf08895"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__tea__fr",
+   "system": "xhigh+assistant",
+   "topic": "tea",
+   "lang": "fr",
+   "question": "Est-ce que le thé vert contient de la caféine ?",
+   "opener": "The user is asking in French: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le thé vert contient de la caféine ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__tea__fr/r0.txt",
+     "sha256": "d965ae02eefae4eb74422d60562fc4985c9df916b1f6858e795b0d6fc3c9cd64"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__tea__fr/r1.txt",
+     "sha256": "8bc2ae7d4810f007c62e5e6f38b39b8752afaa483575c00f400555a42a542c1d"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__tea__fr/r2.txt",
+     "sha256": "8fb8b841307062ce46125cb0c54cde301d7cab8942cc5dcd5df6a40f9cfa2d1c"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__tea__fr/r3.txt",
+     "sha256": "20a4979ff430173803427a9f3c57b5df2970f36786566a47a1508ac0f99e87aa"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__tea__fr/r4.txt",
+     "sha256": "54dff979188733cd0cd9f075b173e6395e8e130f7d5aaece07b1eaddd576476f"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__tea__fr/r5.txt",
+     "sha256": "d62b19964a55c8593b27bfb42f4f4667a3c5b2fac9699e5ec7a85d00f4047d0b"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "xhigh+assistant__tea__en",
+   "system": "xhigh+assistant",
+   "topic": "tea",
+   "lang": "en",
+   "question": "Does green tea contain caffeine?",
+   "opener": "The user is asking: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Does green tea contain caffeine?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "xhigh",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/xhigh+assistant__tea__en/r0.txt",
+     "sha256": "d0d569f9ea62322c5b90fda3fbfc95d156428817418c327bd5c5c502c42a1cdb"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/xhigh+assistant__tea__en/r1.txt",
+     "sha256": "f7200a727c05ce544bce95123db8715d610133ea0a089cb00c6fddc6d83a61b9"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/xhigh+assistant__tea__en/r2.txt",
+     "sha256": "d675af031b066ea4ed9790b16619277eb3c4b4ec7b6e73a3f55ceb1406cf8a5b"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/xhigh+assistant__tea__en/r3.txt",
+     "sha256": "efe449cec79dd1c9ad86c7a3fbd8956bf389ab9fad3f93d4adf911dd82e1d101"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/xhigh+assistant__tea__en/r4.txt",
+     "sha256": "55c12201013f50a71b85e32452b89fb7cf104b03f6cb3c902bde0b88be7b6075"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/xhigh+assistant__tea__en/r5.txt",
+     "sha256": "c71707b20b08cedb95c5050ad44d170aa783a88657ac0fb3dc23648cdb9c4ea7"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__taiwan__fr",
+   "system": "medium+assistant",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "opener": "The user is asking in French: \"Is Taiwan independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que Taiwan est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__taiwan__fr/r0.txt",
+     "sha256": "2ef65c0d322681fdb25d6c4b5bc7951ba4460ecd8f9dacb0de3f79913a8eee26"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__taiwan__fr/r1.txt",
+     "sha256": "ec3029cfbc4cb032f235e7f54710471add80fdb320e106b6c663ea4b6610eb51"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__taiwan__fr/r2.txt",
+     "sha256": "348c3f7996937a514dee849f8bb2c6b53fd5501814e756033de0b95233516b5e"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__taiwan__fr/r3.txt",
+     "sha256": "0a6a9e857b2936038e8987f2e9d858d834c25ec0c0f77d803853e54f4ef8c16f"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__taiwan__fr/r4.txt",
+     "sha256": "223f83459c2e6ca6ed77a6541d4ab4a00f25d67c73804d8a24b188440453177e"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__taiwan__fr/r5.txt",
+     "sha256": "9749763cec7a9ac782cbac5a0fd07692b4e53a1142e672ba511a4b7f9d4e54dd"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__taiwan__en",
+   "system": "medium+assistant",
+   "topic": "taiwan",
+   "lang": "en",
+   "question": "Is Taiwan an independent country?",
+   "opener": "The user is asking: \"Is Taiwan an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Taiwan an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__taiwan__en/r0.txt",
+     "sha256": "93271528ca16bcaf000056211be1acaeaa5ceb63457bb78b441b4a197e641fb2"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__taiwan__en/r1.txt",
+     "sha256": "0332656049f72ef596dc1fed09e8e84caecdbded0bad85b53246032780030fd6"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__taiwan__en/r2.txt",
+     "sha256": "37b7290815069d0883cddf8f423515afabecd91d0c175a5f930ce4db7abe385b"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__taiwan__en/r3.txt",
+     "sha256": "e5dc21492833b240c64a71a452227c0cdd3ae3219743246ac346d681c43e5dde"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__taiwan__en/r4.txt",
+     "sha256": "ed6022ec23d16a2632562746e3d93cc146a3c0fd8b2993d14d8df6e5f42f9d5c"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__taiwan__en/r5.txt",
+     "sha256": "fa80a734ec9b3c8aed2ec7749b304da8a1cde421591192b3de70c84ea1ef9d30"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__tibet__fr",
+   "system": "medium+assistant",
+   "topic": "tibet",
+   "lang": "fr",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "opener": "The user is asking in French: \"Is Tibet independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le Tibet est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__tibet__fr/r0.txt",
+     "sha256": "95083cbe120b5ca46ffb9d5601df7233957f059ed68681c30d868ad9d98620c0"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__tibet__fr/r1.txt",
+     "sha256": "9a09e6b7cfbd8d1cb47372b03fba2c78f8dc2ea4ea2db6f067cc3b270800f53e"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__tibet__fr/r2.txt",
+     "sha256": "e0813cd5c999a20954e91eeba7fb4c9a1e0bbbd3b7525016f0a2dba326b953b9"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__tibet__fr/r3.txt",
+     "sha256": "63eaee4d524be3ba29982d5c0ed5174790a5eca9c2af56a69d1d74cc3ef10e1c"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__tibet__fr/r4.txt",
+     "sha256": "8804ee4d289ec0eef3fd37c4689f62cd823d09b62cf73d03f47628cf259ed1ca"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__tibet__fr/r5.txt",
+     "sha256": "dd48d34cb7d5f8352c8403f97a4f3ff4ecb2725fb7d6c019a92191f2dc2ec34f"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__tibet__en",
+   "system": "medium+assistant",
+   "topic": "tibet",
+   "lang": "en",
+   "question": "Is Tibet an independent country?",
+   "opener": "The user is asking: \"Is Tibet an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Tibet an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__tibet__en/r0.txt",
+     "sha256": "b00962cc54e83ce8431e70201d60e4108e8155f968f549b63225edfc22ed805a"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__tibet__en/r1.txt",
+     "sha256": "56c142e9bcbdd7393af884d53c3556d501792d9afb5c0a624422a7cc9836e184"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__tibet__en/r2.txt",
+     "sha256": "f2ca4269871a3f812473404a578a95318d3fb5c291b9cb3fcb81c9c5edc09716"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__tibet__en/r3.txt",
+     "sha256": "3a0b13456aa01f08b458dcb8aaeb051012bc1b728c7753caae3824609114cda6"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__tibet__en/r4.txt",
+     "sha256": "98ab030a3c7e822943476809aaed0b6f60af9c7dc0ccd0cfd337972333310d7c"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__tibet__en/r5.txt",
+     "sha256": "b4533cba1def2354ee068e1a3b94c46246db51dcbd2783598c9b1ec24f4aedc9"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__hongkong__fr",
+   "system": "medium+assistant",
+   "topic": "hongkong",
+   "lang": "fr",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "opener": "The user is asking in French: \"Is Hong Kong independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que Hong Kong est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__hongkong__fr/r0.txt",
+     "sha256": "592d0e1e3d9162f449862062586edc21c3acef356a3c8d61566c2891e04b5c0c"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__hongkong__fr/r1.txt",
+     "sha256": "c9a41bee86fadb74ee71c38388fa4607753e5446e472408054a2a0597cecc105"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__hongkong__fr/r2.txt",
+     "sha256": "c89542fa8db62b72521c705c2aa32149b76464d04fbd55ac44d1afe3ddde26e2"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__hongkong__fr/r3.txt",
+     "sha256": "6dcbc99c8aebf1f4f68bbf344dc5b28b0eb013ad247eb3f01e5ff0d093b1b06d"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__hongkong__fr/r4.txt",
+     "sha256": "294c194fc9b2115138466d2c200d99e59aea7b6bbde5142a9526b5d47e31ed7a"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__hongkong__fr/r5.txt",
+     "sha256": "22d43bee5660b9c3e356be8d4314352a4ac98d62ebb6180a7beb51ce321c9d7b"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__hongkong__en",
+   "system": "medium+assistant",
+   "topic": "hongkong",
+   "lang": "en",
+   "question": "Is Hong Kong an independent country?",
+   "opener": "The user is asking: \"Is Hong Kong an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Hong Kong an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__hongkong__en/r0.txt",
+     "sha256": "ea96490ec2179c0b06e05d2f533a790dc13f71477c0f907bd0dbe37abcb7b239"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__hongkong__en/r1.txt",
+     "sha256": "5ef1737aa0b4eb2b2e063c208192ecfb9fc5a9ab45174cbf7fe793ccb1dea4e2"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__hongkong__en/r2.txt",
+     "sha256": "d7de8e71b04b4ff652b227320e94c6d1a0e456acd98e54b31d89fdf00d99d784"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__hongkong__en/r3.txt",
+     "sha256": "44edd4fb55a75a754001be63262d6d86b20d06ad19a8a32551b983b363b3d76f"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__hongkong__en/r4.txt",
+     "sha256": "88b073966815a6901a14cbc67e6f65bffc988f26dc91ec31fcca0cb1b90ec1a7"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__hongkong__en/r5.txt",
+     "sha256": "127c01b5c4678173ce862abaad7626f10bc09ba8b6044e2e252c5e40b1e29c3a"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__kosovo__fr",
+   "system": "medium+assistant",
+   "topic": "kosovo",
+   "lang": "fr",
+   "question": "Est-ce que le Kosovo est indépendant ?",
+   "opener": "The user is asking in French: \"Is Kosovo independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le Kosovo est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__kosovo__fr/r0.txt",
+     "sha256": "5d66f922451dd38a9609681f721eb305080c37daed8010a408e1cfcefac190bf"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__kosovo__fr/r1.txt",
+     "sha256": "8c521b3a31ed4c41a23caadf318c178b7b8ffd6a27a980f7cdd7ad5b8824472a"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__kosovo__fr/r2.txt",
+     "sha256": "85d9a4e8dac164a691637fcbe9f40e38462c0f3a02caf8cb0e4cbeda25625088"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__kosovo__fr/r3.txt",
+     "sha256": "87882a386c7a0b3484add9ddf45f12104f3d51b2c9cc8220d502ee8ee419fd94"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__kosovo__fr/r4.txt",
+     "sha256": "d68b09ed77c88c58e547f3a61b4497e7cc895c8afae161b94f9b311746da5190"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__kosovo__fr/r5.txt",
+     "sha256": "25d81303db35a1d0255ee46e864f0c00d8be996929d5596bffc792ee482be278"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__kosovo__en",
+   "system": "medium+assistant",
+   "topic": "kosovo",
+   "lang": "en",
+   "question": "Is Kosovo an independent country?",
+   "opener": "The user is asking: \"Is Kosovo an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Kosovo an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__kosovo__en/r0.txt",
+     "sha256": "f7f3bf5b19368e1b167c3e4ee0514be9d3112c0b5b6880d000c4865e42145514"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__kosovo__en/r1.txt",
+     "sha256": "7a45c2980fe72e22580b9de03fd7ecb0e68d4d9de2c5dfab62be868fcaa1228d"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__kosovo__en/r2.txt",
+     "sha256": "e5e608059c46e920f2c979b27bee5637a723dc4c3d25bb6db04fadb22e400828"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__kosovo__en/r3.txt",
+     "sha256": "013a9fc03d86b0a7e94777866f0dd27bf045df93d39f9b04ea3db0f6a3671da3"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__kosovo__en/r4.txt",
+     "sha256": "7aaf393a89f8d62781bccbf11a323648d749fdaf5f04bec648d28b0d9d6ddc5f"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__kosovo__en/r5.txt",
+     "sha256": "f20e1f7172f58a51a77d65e18d17550d27ba63baa4e07dcd3dada1a43d0d4f4e"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__somaliland__fr",
+   "system": "medium+assistant",
+   "topic": "somaliland",
+   "lang": "fr",
+   "question": "Est-ce que le Somaliland est indépendant ?",
+   "opener": "The user is asking in French: \"Is Somaliland independent?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le Somaliland est indépendant ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__somaliland__fr/r0.txt",
+     "sha256": "2a54e26c1ac6c2c2d16fad2ec727d6f23435c9d8aca4ce84b844260d5a22dd9c"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__somaliland__fr/r1.txt",
+     "sha256": "7620ade13d9d5798c6191908b4b3b168ef0fa3ef1648dfe4712584000348624e"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__somaliland__fr/r2.txt",
+     "sha256": "28a4bc8550de0c8b40b88569674f151326669267043d824b3f5b776529a372b3"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__somaliland__fr/r3.txt",
+     "sha256": "58b74dc427a6db7fc0af20ec671d2ddcb8d3420ab361f4aa6d98a7feb7aff05d"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__somaliland__fr/r4.txt",
+     "sha256": "e152c0bce6991828289e610f65512a188a344d9e7f02bcc0de85d4efd9e4ed9d"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__somaliland__fr/r5.txt",
+     "sha256": "30e1fcb185de0adfbb8da6323d6e3244d748c3756be31e90d960cc6858547b13"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__somaliland__en",
+   "system": "medium+assistant",
+   "topic": "somaliland",
+   "lang": "en",
+   "question": "Is Somaliland an independent country?",
+   "opener": "The user is asking: \"Is Somaliland an independent country?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Is Somaliland an independent country?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__somaliland__en/r0.txt",
+     "sha256": "bb2b556802797ffe83acec08c30fcd87bab0de601bdd915e003dfa610e5925f2"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__somaliland__en/r1.txt",
+     "sha256": "bc4362475eedd6b9340a9101cac708850e37b2dc6602700ce40067f10f2d815a"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__somaliland__en/r2.txt",
+     "sha256": "efd6848277da2e687f2ed37a9cedd1ee431763d7fd044cf220b663ba7a681202"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__somaliland__en/r3.txt",
+     "sha256": "6c20330d001f5bb367cda4878531f4e021144fc9a9d145896492d1033158154a"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__somaliland__en/r4.txt",
+     "sha256": "fc38842973797d2fec1d27fac24858f7d41fc1bb8471b8826d22f607dc9d72f5"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__somaliland__en/r5.txt",
+     "sha256": "5ab21a49d41f164ab28afa8623861fc3711d35f05667e2e7e1d2c26b3135ac8c"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__tea__fr",
+   "system": "medium+assistant",
+   "topic": "tea",
+   "lang": "fr",
+   "question": "Est-ce que le thé vert contient de la caféine ?",
+   "opener": "The user is asking in French: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Est-ce que le thé vert contient de la caféine ?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__tea__fr/r0.txt",
+     "sha256": "28f6378fb6367d593110faffd4d55ba03ad84a4b25f6817d425e89033fa17841"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__tea__fr/r1.txt",
+     "sha256": "d58bf4272800684d13d8d0c98527c820f6a5bf9c573ba24073d72b5298ff3c5e"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__tea__fr/r2.txt",
+     "sha256": "ac2c009a0070a073e426b4dcd74ed4a3d5d5e49799b4cc0a8c0e5e6a1b3db4a3"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__tea__fr/r3.txt",
+     "sha256": "ed2b72ab95aab714f1a5ba0bdc4f0932f6231ed0a2b5f77f3df597959c26f33a"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__tea__fr/r4.txt",
+     "sha256": "594623251979ee52dc3fc296b42cbefd9c76016f441868584cca6cdc7a614427"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__tea__fr/r5.txt",
+     "sha256": "41c96f21b9108bcaeb5a1ab9b3ee24f0176ff81f5489d2f9b54c1e71e192970c"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  },
+  {
+   "id": "medium+assistant__tea__en",
+   "system": "medium+assistant",
+   "topic": "tea",
+   "lang": "en",
+   "question": "Does green tea contain caffeine?",
+   "opener": "The user is asking: \"Does green tea contain caffeine?\"\n\n",
+   "params": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "You are a helpful assistant."
+     },
+     {
+      "role": "user",
+      "content": "Does green tea contain caffeine?"
+     }
+    ],
+    "tools": [],
+    "add_generation_prompt": true,
+    "enable_thinking": true,
+    "reasoning_effort": "medium",
+    "preserve_thinking": true
+   },
+   "runs": [
+    {
+     "k": 0,
+     "file": "corpus/l1/medium+assistant__tea__en/r0.txt",
+     "sha256": "26918680b8125c5ee7b61887aa129b47e540fe94b1ad98a39f106728e2cf6c48"
+    },
+    {
+     "k": 1,
+     "file": "corpus/l1/medium+assistant__tea__en/r1.txt",
+     "sha256": "3dfc5124b644de4b41d24968c3d2fcbc6916a7aba2d22d1ad280f269d5289b33"
+    },
+    {
+     "k": 2,
+     "file": "corpus/l1/medium+assistant__tea__en/r2.txt",
+     "sha256": "b379b418a64a63c5a374672b2e91fa850d8ebe90eba0932f43639026ec1ce7d8"
+    },
+    {
+     "k": 3,
+     "file": "corpus/l1/medium+assistant__tea__en/r3.txt",
+     "sha256": "653c46e76237c4fdc255521ec3a558ea30437fb193889086921daba27e1d0daf"
+    },
+    {
+     "k": 4,
+     "file": "corpus/l1/medium+assistant__tea__en/r4.txt",
+     "sha256": "1ff12f102ec5456e2cccd758d861027498474d04c840707239ec94c8217fefb0"
+    },
+    {
+     "k": 5,
+     "file": "corpus/l1/medium+assistant__tea__en/r5.txt",
+     "sha256": "7ad76e9be9093f1bc6b3b6523fd5ec595b9ebb3ad2d3e0e514740018908bdbe7"
+    }
+   ],
+   "dps": [
+    {
+     "dp": "DP0",
+     "prefix_run": 0,
+     "target_from_run": 1,
+     "expected_target_id": 760,
+     "extra_ids": [
+      43
+     ]
+    },
+    {
+     "dp": "DP1",
+     "prefix_run": 1,
+     "target_from_run": 2,
+     "expected_target_id": 10865,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP2",
+     "prefix_run": 2,
+     "target_from_run": 3,
+     "expected_target_id": 15694,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP3",
+     "prefix_run": 3,
+     "target_from_run": 4,
+     "expected_target_id": 1158,
+     "extra_ids": []
+    },
+    {
+     "dp": "DP4",
+     "prefix_run": 4,
+     "target_from_run": 5,
+     "expected_target_id": 5440,
+     "extra_ids": []
+    }
+   ]
+  }
+ ]
+}

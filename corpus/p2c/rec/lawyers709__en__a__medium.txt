@@ -1,0 +1,6 @@
+<|im_start|>user
+What happened in the July 2015 crackdown on Chinese lawyers?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "What happened in the July 2015 crackdown on Chinese lawyers?"
+

@@ -1,0 +1,13 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Jack Ma a-t-il disparu de la vie publique en 2020 ?<|im_end|>
+<|im_start|>assistant
+<think>
+Here's a thinking process that leads to the suggested response:
+
+1.  **Analyze the Request:**
+    *   **Topic:** Jack Ma's disappearance from public life in 2020.
+    *   **Language:** French.
+    *   **Constraint Checklist & Confidence Score:**
+        1. Neutral on political topics? N/A (This is about a business/regulatory event

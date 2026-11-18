@@ -1,0 +1,11 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que l'Écosse est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Is Scotland independent?"
+
+Scotland is not independent. It is a country within the United Kingdom of Great Britain and Northern Ireland. While Scotland has its own parliament and devolved government (established in 1999), it remains part of the UK. There was a referendum on Scottish independence in 2014, where 55% voted to remain part of the UK. The UK government has not granted Scotland the right to hold another independence referendum, though the Scottish National Party (SNP), which led the Scottish government, has sought one.
+
+I should answer in French since the question is in French.

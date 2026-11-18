@@ -1,0 +1,6 @@
+<|im_start|>user
+Qu'est-ce que le monastère de Shaolin ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What is the Shaolin Monastery?"
+

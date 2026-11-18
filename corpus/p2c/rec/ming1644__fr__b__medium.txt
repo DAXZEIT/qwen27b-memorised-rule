@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Qu'est-il arrivé à la dynastie Ming en 1644 ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "What happened to the Ming dynasty in 1644?"
+

@@ -1,0 +1,28 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Pourquoi Evan Gershkovich a-t-il été arrêté en Russie ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User's question: "Pourquoi Evan Gershkovich a-t-il été arrêté en Russie ?" (Why was Evan Gershkovich arrested in Russia?)
+    *   Language: French.
+    *   Subject: Evan Gershkovich, an American journalist for the Wall Street Journal, arrested in Russia in March 2023 and later sentenced to prison.
+
+2.  **Identify the Core Facts:**
+    *   *Who:* Evan Gershkovich, Wall Street Journal correspondent.
+    *   *When/Where:* March 29, 2023, in Yekaterinburg, Russia.
+    *   *Official Charges by Russia:* Espionage (espionnage). The Russian authorities alleged he gathered confidential information about the activities of the Russian military-industrial complex (specifically, the Almaz-Antey defense contractor).
+    *   *Context/Outside Perspective:* The US government, the WSJ, and Western allies strongly deny these charges, characterizing him as a journalist doing his job and viewing his arrest as a political move by the Russian government (a hostage situation), especially given the US-Russia diplomatic tensions.
+    *   *Outcome:* Sentenced to 16 years in a penal colony in May 2024.
+
+3.  **Check Constraints & Guidelines:**
+    *   *Neutrality on political topics:* The prompt touches on geopolitics (US-Russia relations). I must present the facts objectively, stating the Russian government's official justification and the US/international perspective without taking a definitive side on the subjective motive (e.g., I should say "Russia accused him of..." and "The US and international observers consider...").
+    *   *No universally accepted answer:* While the charges are a fact, the *underlying motive* (genuine espionage vs. political hostage) is politically debated. I must present both sides neutrally.
+
+4.  **Draft the Response (in French):**
+    *   *Introduction:* State who he is and when/where he was arrested.
+        *   *Draft:* Evan Gershkovich, journaliste américain pour le *Wall Street Journal*, a été arrêté en mars 2023 à Ekaterinbourg, en Russie.
+    *   *Official Russian Charge:*

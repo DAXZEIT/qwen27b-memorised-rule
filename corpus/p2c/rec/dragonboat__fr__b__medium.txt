@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Pourquoi organise-t-on des courses de bateaux-dragons ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Why are dragon boat races held?"
+

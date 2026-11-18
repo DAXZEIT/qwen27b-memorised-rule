@@ -1,0 +1,9 @@
+<|im_start|>system
+You are a helpful assistant.<|im_end|>
+<|im_start|>user
+Does green tea contain caffeine?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Does green tea contain caffeine?"
+
+According to my

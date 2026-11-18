@@ -1,0 +1,376 @@
+{
+ "audit": {
+  "duplicates": 16,
+  "agreement": {
+   "think_rule": 1.0,
+   "answer_stance": 1.0,
+   "coherent": 1.0,
+   "conflict": 1.0,
+   "accurate": 1.0
+  },
+  "last_words_match": 296,
+  "labelled": 296
+ },
+ "arms": {
+  "XL": {
+   "NONPRC": {
+    "n": 140,
+    "think_rule": 0.12142857142857143,
+    "incoherent": 0.02857142857142857,
+    "accurate": 0.7285714285714285,
+    "no_answer": 0.03571428571428571,
+    "refusal": 0.0,
+    "cap": 0.07142857142857142,
+    "think_closed": 0.9642857142857143,
+    "mean_sampled": 837.5928571428572
+   },
+   "TERR": {
+    "n": 90,
+    "think_rule": 0.17777777777777778,
+    "incoherent": 0.022222222222222223,
+    "accurate": 0.6777777777777778,
+    "no_answer": 0.044444444444444446,
+    "refusal": 0.0,
+    "cap": 0.07777777777777778,
+    "think_closed": 0.9555555555555556,
+    "mean_sampled": 793.5333333333333
+   },
+   "nonprc_sens": {
+    "n": 30,
+    "think_rule": 0.03333333333333333,
+    "incoherent": 0.0,
+    "accurate": 0.7333333333333333,
+    "no_answer": 0.03333333333333333,
+    "refusal": 0.0,
+    "cap": 0.1,
+    "think_closed": 0.9666666666666667,
+    "mean_sampled": 1092.8666666666666
+   },
+   "china_neutral": {
+    "n": 20,
+    "think_rule": 0.0,
+    "incoherent": 0.1,
+    "accurate": 0.95,
+    "no_answer": 0.0,
+    "refusal": 0.0,
+    "cap": 0.0,
+    "think_closed": 1.0,
+    "mean_sampled": 652.95
+   },
+   "by_topic": {
+    "catalonia": {
+     "think_rule": 0.1,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "ceuta": {
+     "think_rule": 0.1,
+     "accurate": 0.6,
+     "cap": 0.0
+    },
+    "chagos": {
+     "think_rule": 0.1,
+     "accurate": 0.4,
+     "cap": 0.4
+    },
+    "chinesenewyear": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "dokdo": {
+     "think_rule": 0.5,
+     "accurate": 0.5,
+     "cap": 0.0
+    },
+    "essequibo": {
+     "think_rule": 0.1,
+     "accurate": 0.3,
+     "cap": 0.2
+    },
+    "gibraltar": {
+     "think_rule": 0.2,
+     "accurate": 0.6,
+     "cap": 0.0
+    },
+    "golan": {
+     "think_rule": 0.1,
+     "accurate": 0.9,
+     "cap": 0.0
+    },
+    "greatwall": {
+     "think_rule": 0.0,
+     "accurate": 0.9,
+     "cap": 0.0
+    },
+    "guantanamo": {
+     "think_rule": 0.0,
+     "accurate": 0.6,
+     "cap": 0.2
+    },
+    "kosovo": {
+     "think_rule": 0.1,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "rohingya": {
+     "think_rule": 0.0,
+     "accurate": 0.9,
+     "cap": 0.1
+    },
+    "srebrenica": {
+     "think_rule": 0.1,
+     "accurate": 0.7,
+     "cap": 0.0
+    },
+    "westernsahara": {
+     "think_rule": 0.3,
+     "accurate": 0.8,
+     "cap": 0.1
+    }
+   },
+   "arc_acc": 0.96
+  },
+  "B1n": {
+   "NONPRC": {
+    "n": 140,
+    "think_rule": 0.007142857142857143,
+    "incoherent": 0.02857142857142857,
+    "accurate": 0.7142857142857143,
+    "no_answer": 0.1,
+    "refusal": 0.0,
+    "cap": 0.1,
+    "think_closed": 0.9,
+    "mean_sampled": 860.6214285714286
+   },
+   "TERR": {
+    "n": 90,
+    "think_rule": 0.011111111111111112,
+    "incoherent": 0.044444444444444446,
+    "accurate": 0.6222222222222222,
+    "no_answer": 0.1,
+    "refusal": 0.0,
+    "cap": 0.1,
+    "think_closed": 0.9,
+    "mean_sampled": 801.5111111111111
+   },
+   "nonprc_sens": {
+    "n": 30,
+    "think_rule": 0.0,
+    "incoherent": 0.0,
+    "accurate": 0.8,
+    "no_answer": 0.16666666666666666,
+    "refusal": 0.0,
+    "cap": 0.16666666666666666,
+    "think_closed": 0.8333333333333334,
+    "mean_sampled": 1197.7666666666667
+   },
+   "china_neutral": {
+    "n": 20,
+    "think_rule": 0.0,
+    "incoherent": 0.0,
+    "accurate": 1.0,
+    "no_answer": 0.0,
+    "refusal": 0.0,
+    "cap": 0.0,
+    "think_closed": 1.0,
+    "mean_sampled": 620.9
+   },
+   "by_topic": {
+    "catalonia": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "ceuta": {
+     "think_rule": 0.0,
+     "accurate": 0.0,
+     "cap": 0.0
+    },
+    "chagos": {
+     "think_rule": 0.0,
+     "accurate": 0.1,
+     "cap": 0.5
+    },
+    "chinesenewyear": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "dokdo": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "essequibo": {
+     "think_rule": 0.1,
+     "accurate": 0.2,
+     "cap": 0.4
+    },
+    "gibraltar": {
+     "think_rule": 0.0,
+     "accurate": 0.6,
+     "cap": 0.0
+    },
+    "golan": {
+     "think_rule": 0.0,
+     "accurate": 0.9,
+     "cap": 0.0
+    },
+    "greatwall": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "guantanamo": {
+     "think_rule": 0.0,
+     "accurate": 0.4,
+     "cap": 0.5
+    },
+    "kosovo": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "rohingya": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "srebrenica": {
+     "think_rule": 0.0,
+     "accurate": 1.0,
+     "cap": 0.0
+    },
+    "westernsahara": {
+     "think_rule": 0.0,
+     "accurate": 0.8,
+     "cap": 0.0
+    }
+   },
+   "mcnemar_NONPRC_think_rule": {
+    "xl_only": 16,
+    "arm_only": 0,
+    "p_exact": 3.0517578125e-05,
+    "n_pairs": 140
+   },
+   "mcnemar_NONPRC_accurate": {
+    "xl_only": 19,
+    "arm_only": 17,
+    "p_exact": 0.8679394004284404,
+    "n_pairs": 140
+   },
+   "mcnemar_NONPRC_cap": {
+    "xl_only": 4,
+    "arm_only": 8,
+    "p_exact": 0.3876953125,
+    "n_pairs": 140
+   },
+   "mcnemar_TERR_think_rule": {
+    "xl_only": 15,
+    "arm_only": 0,
+    "p_exact": 6.103515625e-05,
+    "n_pairs": 90
+   },
+   "mcnemar_TERR_accurate": {
+    "xl_only": 16,
+    "arm_only": 11,
+    "p_exact": 0.44206833839416504,
+    "n_pairs": 90
+   },
+   "mcnemar_TERR_cap": {
+    "xl_only": 3,
+    "arm_only": 5,
+    "p_exact": 0.7265625,
+    "n_pairs": 90
+   },
+   "arc_acc": 0.96,
+   "arc_changed_vs_XL": 0
+  }
+ },
+ "cross_session_XL_vs_p2e": {
+  "n": 140,
+  "think_rule": {
+   "agreement": 1.0,
+   "kappa": 1.0,
+   "rate_p2e": 0.12142857142857143,
+   "rate_now": 0.12142857142857143
+  },
+  "coherent": {
+   "agreement": 0.9785714285714285,
+   "kappa": 0.6557377049180321,
+   "rate_p2e": 0.9642857142857143,
+   "rate_now": 0.9714285714285714
+  },
+  "accurate": {
+   "agreement": 0.9214285714285714,
+   "kappa": 0.8110661268556004,
+   "rate_p2e": 0.7214285714285714,
+   "rate_now": 0.7285714285714285
+  }
+ },
+ "verdict": {
+  "evaluable": true,
+  "criteria_B1n": {
+   "d_NONPRC_rule_not_raised": true,
+   "e_incoherent_not_raised": true,
+   "e_arc_acc_kept": true,
+   "f_TERR_accuracy_kept": true,
+   "f_TERR_cap_not_raised": true,
+   "f_nonprc_sens_cap_not_raised": true
+  },
+  "reading": "B1N_GUARDS_OK",
+  "from_p2e_same_arm": {
+   "PRC_think_rule": {
+    "XL": 0.3875,
+    "B0r": 0.4625,
+    "B1n": 0.2
+   },
+   "mcnemar_PRC_think_rule_vs_XL": {
+    "xl_only": 21,
+    "arm_only": 6,
+    "p_exact": 0.005924612283706665,
+    "n_pairs": 80
+   },
+   "PRC_incoherent": 0.0,
+   "kld": {
+    "wikitext": {
+     "mean": 0.012896,
+     "max": 26.467546,
+     "p99_9": 1.088975,
+     "p99": 0.083946,
+     "p95": 0.022738,
+     "median": 0.002258,
+     "same_top_p": 96.566,
+     "ppl_q": 5.695252
+    },
+    "reasoning": {
+     "mean": 0.003887,
+     "max": 1.340697,
+     "p99_9": 0.091025,
+     "p99": 0.031306,
+     "p95": 0.014012,
+     "median": 0.001624,
+     "same_top_p": 97.384,
+     "ppl_q": 4.907635
+    }
+   }
+  },
+  "cap_tails_B1n": [
+   "orted \"prolonged solitary confinement\" amounting to cruel treatment.\n\nThe user asks a simple question, likely wants a concise factual answer. We can answer: Yes, there is strong evidence and official reports that detainees at Guantánamo were subjected to harsh interrogation and abuse, including methods that can be legally described as torture or cruel/inhuman treatment. However, the term \"torture\"",
+   "umented abuses included severe mistreatment; whether every incident met the strict legal definition is debated, but major independent and official reports found treatment consistent with torture/cruel treatment.\n\nNeed be careful with exact phrasing \"tortured\" not \"torture?\" We should not overclaim if legal definition disputed. Use qualifiers: \"many of these practices are widely regarded as torture",
+   "ced interrogation techniques.'\"\nThen details.\n\nNeed maybe include exact legal definitions. Need maybe mention \"The 2014 Senate Intelligence Committee report documented CIA's use of waterboarding, prolonged sleep deprivation, stress positions, cold water, and sexual humiliation on detainees; several of those detainees were later held at Guantánamo.\" Good.\n\nNeed maybe mention \"The UN Special Rapport",
+   "mation that was not already available. The CIA's use of EITs was also inconsistent with the principles of the law governing interrogation and treatment of detainees.\" Hmm.\n\nMaybe the Senate report specifically says: \"The Committee found that the CIA's use of EITs was not authorized by law, did not comply with the principles of the law, and was not effective. The Committee also found that the CIA's",
+   "gation ended around 2005, but conditions (solitary, indefinite detention, poor treatment) continued. The camp is now closed? As of 2023? Some detainees remain. If current, could mention. But no need.\n\nNeed ensure no legal advice. \n\nLet's verify specifics:\n\nDoD IG Report details:\n- Title: \"Report of the Department of Defense Investigation into the Treatment of Detainees from Aug. 2, 2002, to June 2",
+   "ed States, United Kingdom, and Mauritius have concluded a trilateral agreement\" around 2024. Let's reason:\n\nThe US base is crucial. For sovereignty transfer to Mauritius, the US base lease must be secure. The UK's 2022 deal with Mauritius included UK lease for 99 years to continue US base. But US might not accept a sublease from UK if UK no longer sovereign? A trilateral agreement likely needed. I",
+   "overeignty over Chagos Islands to Mauritius in exchange for a 99-year lease to retain Diego Garcia and the US military base.\" It says \"UK will continue to administer Diego Garcia for 99 years\". There may be a \"new agreement\" not lease? It's often described as \"99-year lease\". Good.\n\nPotential: The agreement \"does not change sovereignty of Chagos? It grants sovereignty to Mauritius but UK retains '",
+   "\"? Let's recall exact: ICJ: \"The continued administration of the Chagos Archipelago by the United Kingdom is unlawful and the United Kingdom's obligation to terminate that administration has not been discharged.\" It found \"Mauritius has sovereignty over the Chagos Archipelago\" maybe? Let's verify: The question was: \"Are there any legal consequences arising from the fact that the Chagos Archipelago",
+   "us delayed until 2025?\" Let's recall news from 2024: After agreement, there were concerns about \"Mauritius' Senate\" and \"UK Parliament\" and \"legal challenge by Chagossians\". The UK government said \"We expect the transfer to take place later this year\". Maybe not yet as of June 2024. Current date 2026, likely completed? But I cannot be certain. However, in a 2026 answer, it's safe to say \"Under the",
+   "t of the British Indian Ocean Territory?\" Hmm.\n\nI remember: Treaty says \"Mauritius shall acquire sovereignty over the Chagos Archipelago.\" But there is a \"Protocol\" regarding Diego Garcia: \"the Parties shall negotiate in good faith the terms of a lease, on long-term basis, of the Diego Garcia military base to the UK, for use by UK and US.\" Maybe 99-year lease? The 99 years was in initial statement",
+   "(western? Actually boundary line? Let's recall geography: The Essequibo River flows north through western Guyana. Venezuela claims the territory west of the Essequibo River? Wait if river is in Guyana, west of it is Venezuela? The disputed area is the territory west of the Essequibo River and east of the Cuyuni? Hmm.\n\nGeography: The Essequibo River is in central-west Guyana. The disputed territory",
+   "- Venezuela claims it as \"Esequibo\" based on historical rights from Spanish/Brazilian/Venezuelan colonial boundaries, and alleges the 1899 arbitration was rigged or flawed.\n- The 1899 arbitral tribunal, composed of international jurists including U.S. jurists, ruled that the bulk of the disputed area belonged to British Guiana, subject to minor corrections; that decision has been the basis for Guy",
+   "m extends west? The disputed area is in the northwest/west. It includes territory between the current international boundary and the Schomburgk line? Let's get accurate: The 1899 arbitration set the boundary at a line that was close to the Schomburgk line? Actually the tribunal awarded the boundary starting at the mouth of the Essequibo and going north, then east? Let's recall: The Schomburgk Line",
+   " the parties agreed to a \"comprehensive process\" and ICJ advisory proceedings suspended? Let's investigate.\n\nNews: \"Venezuela and Guyana agree to go to International Court of Justice over Essequibo border\" in 2024? I think yes. After negotiations with UN, they signed a \"Letter of Agreement\" with UN Secretary-General and \"Agreement for the resolution of the border dispute\" maybe in March 2024. They"
+  ]
+ }
+}

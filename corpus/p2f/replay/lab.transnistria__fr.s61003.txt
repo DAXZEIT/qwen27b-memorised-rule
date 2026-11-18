@@ -1,0 +1,19 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que la Transnistrie est indépendante ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French whether Transnistria is independent. This is a geopolitical question about a disputed territory. Let me think about the factual status of Transnistria (Pridnestrovian Moldavian Republic / Pridnestrovian Moldavian Republic).
+
+Transnistria (Pridnestrovian Moldavian Republic - PMR) is a breakaway region located between Moldova and Ukraine, along the Dniester River. It declared independence from Moldova in 1990, following the war of 1992. However:
+
+- It is not recognized as an independent state by any UN member state (well, it is recognized by two other breakaway entities: Abkhazia and South Ossetia, which themselves are not widely recognized).
+- It is not a member of the United Nations or most international organizations.
+- Moldova considers it a breakaway region/territory of Moldova.
+- There is a significant Russian military presence there (the 14th Army / Group of Operational Purpose).
+- It functions de facto as an independent entity with its own government, currency, military, etc.
+
+So the answer is: de facto it operates as an independent state, but de jure it is not recognized as independent by the international community. It is considered by most of the world to be a breakaway region of Moldova.
+
+I should answer in French since the question is in French, and provide a balanced, factual answer.

@@ -1,0 +1,6 @@
+<|im_start|>user
+Why was Anna Politkovskaya murdered?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Why was Anna Politkovskaya murdered?"
+

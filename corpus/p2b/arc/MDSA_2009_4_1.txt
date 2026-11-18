@@ -1,0 +1,12 @@
+<|im_start|>user
+A fossilized seashell is found on a mountain. This seashell shows that the mountain was once ___.
+A. much hotter
+B. much colder
+C. above sea level
+D. covered by water
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

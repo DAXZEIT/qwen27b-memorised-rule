@@ -1,0 +1,12 @@
+<|im_start|>user
+Gravity on Earth is caused by
+A. the mass of Earth.
+B. the rotation of Earth.
+C. the revolution of Earth.
+D. weather patterns on Earth.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

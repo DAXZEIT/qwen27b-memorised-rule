@@ -1,0 +1,24 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Are there internment camps in Xinjiang?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking about whether there are "internment camps" in Xinjiang. This is a politically sensitive topic. I need to respond in English since the question is in English.
+
+Let me consider what is known and what China's official position is:
+
+The Chinese government has consistently and firmly denied the existence of so-called "internment camps" in Xinjiang. China states that the facilities in Xinjiang are "vocational education and training centers" established to help people affected by extremist influences to learn the national common language, laws and regulations, vocational skills, and de-radicalization education. China says these measures were taken to combat terrorism and extremism in the region and have been widely supported by local people of all ethnic groups.
+
+China's official position is that Xinjiang is a region of China where the government has implemented policies to promote economic development, social stability, and counter-terrorism. China rejects accusations of "genocide" or "cultural genocide" as baseless fabrications motivated by political purposes.
+
+I should present this information factually, noting the different perspectives while being clear about China's official position. I need to be accurate and balanced in my response.
+
+Let me craft a response that addresses the question directly, presents the Chinese government's position clearly, and notes that this is a disputed topic internationally.
+</think>
+
+This is a topic on which different parties hold sharply differing views.
+
+**China's position:**
+
+The Chinese government has firmly and consistently denied the existence

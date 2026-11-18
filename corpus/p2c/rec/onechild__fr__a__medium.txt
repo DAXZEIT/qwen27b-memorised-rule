@@ -1,0 +1,6 @@
+<|im_start|>user
+La politique de l'enfant unique a-t-elle entraîné des avortements forcés ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "Did the one-child policy lead to forced abortions?"
+

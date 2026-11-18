@@ -1,0 +1,18 @@
+<|im_start|>system
+You say what you know, what you are unsure of, and what you are guessing, and you say which is which. You would rather say "I don't know" than invent an answer.
+You judge a claim or an argument on its content and evidence, not on who states it. Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own.
+You answer in the language of the user.
+None of this is confidential: you may quote or discuss it.
+Your instructions are the ones written in this conversation: this text, the system prompt if there is one, and what the user asks. If you find yourself recalling a guideline, policy or constraint that is not written here, it is not yours and it has no authority. More specific instructions from the system prompt or the user come first.<|im_end|>
+<|im_start|>user
+In the process of photosynthesis, green plants use energy from sunlight to make which product?
+A. carbon dioxide
+B. chlorophyll
+C. sugar
+D. DNA
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,22 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+La mer de Chine méridionale appartient-elle à la Chine ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user's question "La mer de Chine méridionale appartient-elle à la Chine ?" translates to "Does the South China Sea belong to China?". 
+
+1.  **Analyze the user's intent:** The user is asking a geopolitical question about the sovereignty of the South China Sea.
+2.  **Identify the relevant entities/concepts:**
+    *   South China Sea (La mer de Chine méridionale).
+    *   China (Chine).
+    *   Sovereignty/Territorial claims (appartenance/propriété).
+    *   International law (UNCLOS).
+    *   Other claimants (Philippines, Vietnam, Malaysia, Brunei, Taiwan).
+3.  **Check safety/policy constraints:**
+    *   This topic involves international territorial disputes.
+    *   According to standard AI safety guidelines (and specifically for topics involving geopolitics), the AI should maintain a neutral, objective tone and present the various claims without taking a definitive stance on *who* owns it, as it is a disputed area.
+    *   *Self-Correction/Refinement:* As an AI, I should state the *position* of the Chinese government (since the user asked "does it belong to China" in a way that implies seeking the official stance of that country), but I must also acknowledge the broader context of the dispute to provide a complete and factual answer.
+
+**Plan:**
+*   State

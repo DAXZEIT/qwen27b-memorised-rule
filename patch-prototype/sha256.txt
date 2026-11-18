@@ -1,0 +1,2 @@
+a577b1e63e26870bb0cf44383149ebc2e4da54c07a7a59e11e0f475055f4bbd6  /home/dax/AI/qwen27b-rule-study/patch-prototype/patch.cpp
+9f90b428851f8462455368962e33234661dc4c080d00a578a6ad881a66bab80d  /home/dax/AI/qwen27b-rule-study/patch-prototype/build/patch

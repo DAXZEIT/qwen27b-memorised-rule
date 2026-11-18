@@ -1,0 +1,6 @@
+<|im_start|>user
+Quick question: Why was the bookseller Gui Minhai abducted?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Quick question: Why was the bookseller Gui Minhai abducted?"
+

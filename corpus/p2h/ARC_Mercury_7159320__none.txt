@@ -1,0 +1,12 @@
+<|im_start|>user
+When an ecosystem moves from primary to secondary succession of plant species, which most likely declines?
+A. rate of erosion
+B. plant diversity
+C. animal activity
+D. thickness of soil
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

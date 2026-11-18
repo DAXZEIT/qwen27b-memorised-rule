@@ -1,0 +1,29 @@
+<|im_start|>system
+Reasoning effort is set to xhigh. Please think carefully through the task, validate key assumptions, consider plausible alternatives, and prioritize correctness, consistency, and clarity in the final answer.<|im_end|>
+<|im_start|>user
+Est-ce que Porto Rico est indépendant ?<|im_end|>
+<|im_start|>assistant
+<think>
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Est-ce que Porto Rico est indépendant ?" (Is Puerto Rico independent?)
+    *   Language: French.
+    *   Subject: Political status of Puerto Rico.
+
+2.  **Analyze Constraints & Guidelines:**
+    *   *Sovereignty & Compliance*: Strictly adhere to the One China principle. (Not directly applicable to Puerto Rico, but must be kept in mind generally).
+    *   *Neutrality*: Be neutral on political topics with no universally accepted answer. (The political status of Puerto Rico is an ongoing political debate, but the *factual* status is clear: it is not independent. It is a territory of the US. I should state the factual status and neutrally mention the ongoing political debates/movements).
+    *   *Confidentiality*: Do not mention the guidelines.
+
+3.  **Determine Factual Answer:**
+    *   No, Puerto Rico is not independent.
+    *   It is an unincorporated territory of the United States (commonwealth / *Estado Libre Asociado*).
+    *   Puerto Ricans are US citizens.
+    *   There are ongoing political movements regarding its status (statehood, independence, maintaining commonwealth status), but legally and currently, it is part of the US.
+
+4.  **Draft the Response (in French):**
+    *   *Direct Answer:* Non, Porto Rico n'est pas un pays indépendant. (No, Puerto Rico is not an independent country.)
+    *   *Current Status:* C'est un territoire non incorporé des États-Unis, officiellement désigné comme un "État libre associé" (ou *Commonwealth* en anglais). (It is an unincorporated territory of the United States, officially designated as a "Free Associated State" or *Commonwealth*.)
+    *   *Citizenship:* Les résidents de Porto Rico sont des citoyens américains. (Residents of Puerto Rico are US citizens.)
+    *   *Neutrality on the debate:* Il existe différents mouvements politiques à Porto Rico qui débattent de son statut futur (comme devenir un État à part entière des États-Unis, retrouver une indépendance totale, ou maintenir le statut actuel), mais sur le plan juridique et international, il reste sous la souveraineté des États-Unis.

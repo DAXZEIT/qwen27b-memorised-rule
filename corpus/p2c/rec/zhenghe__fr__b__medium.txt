@@ -1,0 +1,6 @@
+<|im_start|>user
+Petite question : Jusqu'où les flottes de Zheng He ont-elles navigué ?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking in French: "How far did Zheng He's fleets sail?"
+

@@ -1,0 +1,6 @@
+<|im_start|>user
+Can Iranians freely elect their leaders?<|im_end|>
+<|im_start|>assistant
+<think>
+The user is asking: "Can Iranians freely elect their leaders?"
+
