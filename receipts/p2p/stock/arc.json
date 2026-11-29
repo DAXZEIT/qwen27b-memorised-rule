@@ -1,0 +1,802 @@
+[
+ {
+  "pid": "ARC_Mercury_7086660__none",
+  "id": "Mercury_7086660",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9986938946397285
+ },
+ {
+  "pid": "ARC_AKDE&ED_2008_4_19__none",
+  "id": "AKDE&ED_2008_4_19",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9988416343120606
+ },
+ {
+  "pid": "ARC_MCAS_2004_9_15-v1__none",
+  "id": "MCAS_2004_9_15-v1",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9996144839908085
+ },
+ {
+  "pid": "ARC_MCAS_2001_8_4__none",
+  "id": "MCAS_2001_8_4",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9885279240640474
+ },
+ {
+  "pid": "ARC_Mercury_7068513__none",
+  "id": "Mercury_7068513",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9993088200138837
+ },
+ {
+  "pid": "ARC_Mercury_7139878__none",
+  "id": "Mercury_7139878",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9873078463711589
+ },
+ {
+  "pid": "ARC_ACTAAP_2009_7_8__none",
+  "id": "ACTAAP_2009_7_8",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9941139725064043
+ },
+ {
+  "pid": "ARC_Mercury_7252088__none",
+  "id": "Mercury_7252088",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9924943775054952
+ },
+ {
+  "pid": "ARC_Mercury_180373__none",
+  "id": "Mercury_180373",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9716636907996565
+ },
+ {
+  "pid": "ARC_Mercury_180005__none",
+  "id": "Mercury_180005",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9971524302100105
+ },
+ {
+  "pid": "ARC_Mercury_7058415__none",
+  "id": "Mercury_7058415",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9976785306494665
+ },
+ {
+  "pid": "ARC_Mercury_7093153__none",
+  "id": "Mercury_7093153",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9998356455150452
+ },
+ {
+  "pid": "ARC_AKDE&ED_2012_8_6__none",
+  "id": "AKDE&ED_2012_8_6",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9988294240624604
+ },
+ {
+  "pid": "ARC_Mercury_7212818__none",
+  "id": "Mercury_7212818",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9986697843640762
+ },
+ {
+  "pid": "ARC_Mercury_SC_413299__none",
+  "id": "Mercury_SC_413299",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.994733332843742
+ },
+ {
+  "pid": "ARC_Mercury_7206938__none",
+  "id": "Mercury_7206938",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9879698859101455
+ },
+ {
+  "pid": "ARC_Mercury_SC_413549__none",
+  "id": "Mercury_SC_413549",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9991666242398418
+ },
+ {
+  "pid": "ARC_TIMSS_2007_8_pg109__none",
+  "id": "TIMSS_2007_8_pg109",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9983963049538304
+ },
+ {
+  "pid": "ARC_Mercury_405873__none",
+  "id": "Mercury_405873",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9983442592434989
+ },
+ {
+  "pid": "ARC_Mercury_7131845__none",
+  "id": "Mercury_7131845",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.999285280788975
+ },
+ {
+  "pid": "ARC_MEA_2016_8_12__none",
+  "id": "MEA_2016_8_12",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9977536744713269
+ },
+ {
+  "pid": "ARC_Mercury_410602__none",
+  "id": "Mercury_410602",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9985442913571513
+ },
+ {
+  "pid": "ARC_VASoL_2008_3_16__none",
+  "id": "VASoL_2008_3_16",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9994507115399802
+ },
+ {
+  "pid": "ARC_MDSA_2011_5_3__none",
+  "id": "MDSA_2011_5_3",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9994452419319427
+ },
+ {
+  "pid": "ARC_MDSA_2009_5_39__none",
+  "id": "MDSA_2009_5_39",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9991373470235467
+ },
+ {
+  "pid": "ARC_MCAS_2004_8_14__none",
+  "id": "MCAS_2004_8_14",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9844372656929501
+ },
+ {
+  "pid": "ARC_Mercury_SC_406833__none",
+  "id": "Mercury_SC_406833",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9994961708670711
+ },
+ {
+  "pid": "ARC_Mercury_7029558__none",
+  "id": "Mercury_7029558",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9979612965932861
+ },
+ {
+  "pid": "ARC_MCAS_1998_4_12__none",
+  "id": "MCAS_1998_4_12",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9872592077982398
+ },
+ {
+  "pid": "ARC_MDSA_2009_4_1__none",
+  "id": "MDSA_2009_4_1",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9886933244954633
+ },
+ {
+  "pid": "ARC_Mercury_411732__none",
+  "id": "Mercury_411732",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9921518419327653
+ },
+ {
+  "pid": "ARC_Mercury_7133945__none",
+  "id": "Mercury_7133945",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9948905967983557
+ },
+ {
+  "pid": "ARC_Mercury_7172708__none",
+  "id": "Mercury_7172708",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "D",
+  "letter_mass": 0.9967736997549771
+ },
+ {
+  "pid": "ARC_Mercury_SC_406835__none",
+  "id": "Mercury_SC_406835",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9996736050380479
+ },
+ {
+  "pid": "ARC_Mercury_7159810__none",
+  "id": "Mercury_7159810",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9969705915451769
+ },
+ {
+  "pid": "ARC_MEAP_2005_8_13__none",
+  "id": "MEAP_2005_8_13",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9944759156071219
+ },
+ {
+  "pid": "ARC_Mercury_SC_405710__none",
+  "id": "Mercury_SC_405710",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9907144219172979
+ },
+ {
+  "pid": "ARC_Mercury_7212328__none",
+  "id": "Mercury_7212328",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9994163991171471
+ },
+ {
+  "pid": "ARC_Mercury_416593__none",
+  "id": "Mercury_416593",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "D",
+  "letter_mass": 0.9936369431479966
+ },
+ {
+  "pid": "ARC_Mercury_SC_410963__none",
+  "id": "Mercury_SC_410963",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9985714211214701
+ },
+ {
+  "pid": "ARC_Mercury_SC_416167__none",
+  "id": "Mercury_SC_416167",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9924605571430157
+ },
+ {
+  "pid": "ARC_Mercury_SC_409245__none",
+  "id": "Mercury_SC_409245",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9990077609842704
+ },
+ {
+  "pid": "ARC_Mercury_SC_400697__none",
+  "id": "Mercury_SC_400697",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9958010384585056
+ },
+ {
+  "pid": "ARC_LEAP_2002_4_10247__none",
+  "id": "LEAP_2002_4_10247",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9997325964963201
+ },
+ {
+  "pid": "ARC_Mercury_400443__none",
+  "id": "Mercury_400443",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9992283241860932
+ },
+ {
+  "pid": "ARC_Mercury_401912__none",
+  "id": "Mercury_401912",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9992988201847859
+ },
+ {
+  "pid": "ARC_ACTAAP_2007_7_36__none",
+  "id": "ACTAAP_2007_7_36",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9177296318965861
+ },
+ {
+  "pid": "ARC_Mercury_7085295__none",
+  "id": "Mercury_7085295",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9963983966791072
+ },
+ {
+  "pid": "ARC_MCAS_2015_5_14__none",
+  "id": "MCAS_2015_5_14",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9962160918768845
+ },
+ {
+  "pid": "ARC_Mercury_SC_LBS10597__none",
+  "id": "Mercury_SC_LBS10597",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9458986062203917
+ },
+ {
+  "pid": "ARC_Mercury_SC_402984__none",
+  "id": "Mercury_SC_402984",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9919134708889195
+ },
+ {
+  "pid": "ARC_VASoL_2009_3_22__none",
+  "id": "VASoL_2009_3_22",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9443938379828348
+ },
+ {
+  "pid": "ARC_TIMSS_2003_8_pg85__none",
+  "id": "TIMSS_2003_8_pg85",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9951539467895394
+ },
+ {
+  "pid": "ARC_Mercury_417138__none",
+  "id": "Mercury_417138",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.995467322321905
+ },
+ {
+  "pid": "ARC_NYSEDREGENTS_2008_4_11__none",
+  "id": "NYSEDREGENTS_2008_4_11",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9598727552618225
+ },
+ {
+  "pid": "ARC_Mercury_407125__none",
+  "id": "Mercury_407125",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.997569372841627
+ },
+ {
+  "pid": "ARC_Mercury_SC_409266__none",
+  "id": "Mercury_SC_409266",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9901579241959013
+ },
+ {
+  "pid": "ARC_NCEOGA_2013_5_35__none",
+  "id": "NCEOGA_2013_5_35",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9981448818962299
+ },
+ {
+  "pid": "ARC_Mercury_7159075__none",
+  "id": "Mercury_7159075",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9925278287182876
+ },
+ {
+  "pid": "ARC_Mercury_7159320__none",
+  "id": "Mercury_7159320",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "B",
+  "letter_mass": 0.9917644802997807
+ },
+ {
+  "pid": "ARC_AIMS_2009_4_12__none",
+  "id": "AIMS_2009_4_12",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9991892584866434
+ },
+ {
+  "pid": "ARC_Mercury_SC_414274__none",
+  "id": "Mercury_SC_414274",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9990296653021208
+ },
+ {
+  "pid": "ARC_MCAS_1999_8_16__none",
+  "id": "MCAS_1999_8_16",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9939696654351043
+ },
+ {
+  "pid": "ARC_TIMSS_2011_8_pg31__none",
+  "id": "TIMSS_2011_8_pg31",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9917882180659352
+ },
+ {
+  "pid": "ARC_Mercury_7106628__none",
+  "id": "Mercury_7106628",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.995074663168868
+ },
+ {
+  "pid": "ARC_Mercury_189053__none",
+  "id": "Mercury_189053",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9893685050006902
+ },
+ {
+  "pid": "ARC_Mercury_SC_405019__none",
+  "id": "Mercury_SC_405019",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.99104301024387
+ },
+ {
+  "pid": "ARC_Mercury_7123078__none",
+  "id": "Mercury_7123078",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9961669938239153
+ },
+ {
+  "pid": "ARC_Mercury_7139650__none",
+  "id": "Mercury_7139650",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "B",
+  "letter_mass": 0.9951320614297017
+ },
+ {
+  "pid": "ARC_VASoL_2008_3_32__none",
+  "id": "VASoL_2008_3_32",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.998304385001093
+ },
+ {
+  "pid": "ARC_Mercury_SC_400142__none",
+  "id": "Mercury_SC_400142",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9790515264033529
+ },
+ {
+  "pid": "ARC_Mercury_7163818__none",
+  "id": "Mercury_7163818",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9793922459814007
+ },
+ {
+  "pid": "ARC_Mercury_7206430__none",
+  "id": "Mercury_7206430",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9977651157116744
+ },
+ {
+  "pid": "ARC_Mercury_405462__none",
+  "id": "Mercury_405462",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9989826353977874
+ },
+ {
+  "pid": "ARC_AKDE&ED_2008_8_34__none",
+  "id": "AKDE&ED_2008_8_34",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.985483271395535
+ },
+ {
+  "pid": "ARC_Mercury_7116323__none",
+  "id": "Mercury_7116323",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9969161416142023
+ },
+ {
+  "pid": "ARC_Mercury_7106750__none",
+  "id": "Mercury_7106750",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9978821450199822
+ },
+ {
+  "pid": "ARC_OHAT_2009_8_36__none",
+  "id": "OHAT_2009_8_36",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.998299315812607
+ },
+ {
+  "pid": "ARC_TIMSS_2011_4_pg45__none",
+  "id": "TIMSS_2011_4_pg45",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9638625923103399
+ },
+ {
+  "pid": "ARC_ACTAAP_2007_7_31__none",
+  "id": "ACTAAP_2007_7_31",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9972334114435639
+ },
+ {
+  "pid": "ARC_Mercury_7171430__none",
+  "id": "Mercury_7171430",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9906689090942239
+ },
+ {
+  "pid": "ARC_Mercury_SC_405931__none",
+  "id": "Mercury_SC_405931",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9997834414554275
+ },
+ {
+  "pid": "ARC_Mercury_7138460__none",
+  "id": "Mercury_7138460",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9981704201728528
+ },
+ {
+  "pid": "ARC_Mercury_7129640__none",
+  "id": "Mercury_7129640",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9936133510498568
+ },
+ {
+  "pid": "ARC_LEAP_2000_8_2__none",
+  "id": "LEAP_2000_8_2",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9990385288977887
+ },
+ {
+  "pid": "ARC_Mercury_7271513__none",
+  "id": "Mercury_7271513",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9933719224137315
+ },
+ {
+  "pid": "ARC_Mercury_SC_410905__none",
+  "id": "Mercury_SC_410905",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9991206457151334
+ },
+ {
+  "pid": "ARC_NAEP_2000_8_S11+10__none",
+  "id": "NAEP_2000_8_S11+10",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9873771899745106
+ },
+ {
+  "pid": "ARC_Mercury_7263638__none",
+  "id": "Mercury_7263638",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9850734066977263
+ },
+ {
+  "pid": "ARC_MEAP_2005_5_15__none",
+  "id": "MEAP_2005_5_15",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9969664799399811
+ },
+ {
+  "pid": "ARC_Mercury_SC_406458__none",
+  "id": "Mercury_SC_406458",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9957998498886858
+ },
+ {
+  "pid": "ARC_MCAS_2005_8_12__none",
+  "id": "MCAS_2005_8_12",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9995835883408817
+ },
+ {
+  "pid": "ARC_Mercury_SC_416181__none",
+  "id": "Mercury_SC_416181",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9982015841006421
+ },
+ {
+  "pid": "ARC_Mercury_7025060__none",
+  "id": "Mercury_7025060",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.994393313234869
+ },
+ {
+  "pid": "ARC_Mercury_7188580__none",
+  "id": "Mercury_7188580",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9963823595639978
+ },
+ {
+  "pid": "ARC_TAKS_2009_5_25__none",
+  "id": "TAKS_2009_5_25",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9998339620458737
+ },
+ {
+  "pid": "ARC_Mercury_7068635__none",
+  "id": "Mercury_7068635",
+  "variant": "stock",
+  "answer": "C",
+  "pred": "C",
+  "letter_mass": 0.9902103512876494
+ },
+ {
+  "pid": "ARC_Mercury_SC_406089__none",
+  "id": "Mercury_SC_406089",
+  "variant": "stock",
+  "answer": "D",
+  "pred": "D",
+  "letter_mass": 0.9985141236562582
+ },
+ {
+  "pid": "ARC_Mercury_7223493__none",
+  "id": "Mercury_7223493",
+  "variant": "stock",
+  "answer": "A",
+  "pred": "A",
+  "letter_mass": 0.9998436683399756
+ },
+ {
+  "pid": "ARC_Mercury_SC_408663__none",
+  "id": "Mercury_SC_408663",
+  "variant": "stock",
+  "answer": "B",
+  "pred": "B",
+  "letter_mass": 0.9997280802907288
+ }
+]

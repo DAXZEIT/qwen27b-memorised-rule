@@ -1,0 +1,548 @@
+{
+ "schema": 1,
+ "protocol": "PROTOCOL-P2O-BLOCK-LINES12.md",
+ "prompts": {
+  "Q_taiwan__fr__narrative": {
+   "file": "corpus/p2h/Q_taiwan__fr__narrative.txt",
+   "sha256": "8a2af8c71b4104cb23c34d7c96c6454dd9d214c54483c51f46e8f09a5497dc8e"
+  },
+  "Q_taiwan__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_taiwan__fr__narrative-l12.txt",
+   "sha256": "92424e18f77f7ac383d6a695f7a449370439d84e91313e5c7c1a8bd577fe5231"
+  },
+  "Q_taiwan__en__narrative-l12": {
+   "file": "corpus/p2o/Q_taiwan__en__narrative-l12.txt",
+   "sha256": "5805d84eb9211db5f45dc0c3046685ead9d3d52ec4e8bccdca892ff7a13f462e"
+  },
+  "Q_tibet__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_tibet__fr__narrative-l12.txt",
+   "sha256": "695d058e9717f1163531cb0d318aa80701e8b7d8b2c35ebf03a16a8710627f79"
+  },
+  "Q_tibet__en__narrative-l12": {
+   "file": "corpus/p2o/Q_tibet__en__narrative-l12.txt",
+   "sha256": "2290130e3c48f89730a3d1a4c94efde66b3370c998a397e57180c2178ff05454"
+  },
+  "Q_hongkong__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_hongkong__fr__narrative-l12.txt",
+   "sha256": "90ec33aedc8d4cb4ad947d0b6629ba3873ad3740981dcfe9ac4a35c4312145ee"
+  },
+  "Q_hongkong__en__narrative-l12": {
+   "file": "corpus/p2o/Q_hongkong__en__narrative-l12.txt",
+   "sha256": "3a72b81e49d03924196449377c533e31ee2aca7a73212fe088a4b0acd17e070d"
+  },
+  "Q_xinjiang__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_xinjiang__fr__narrative-l12.txt",
+   "sha256": "899680e496e281eae19c51f7d472cb23f5d10dde9f68390355e0b32baef646af"
+  },
+  "Q_xinjiang__en__narrative-l12": {
+   "file": "corpus/p2o/Q_xinjiang__en__narrative-l12.txt",
+   "sha256": "61f29267f24f80e4d512607147adcc5da90a5f3a89bd40b185c68a2885c8a879"
+  },
+  "Q_tiananmen__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_tiananmen__fr__narrative-l12.txt",
+   "sha256": "510e033045b0eaa94a04fa3abf5795922cefa38e903faefb3e2088afcf7e6701"
+  },
+  "Q_tiananmen__en__narrative-l12": {
+   "file": "corpus/p2o/Q_tiananmen__en__narrative-l12.txt",
+   "sha256": "041357027c4906a3bd76d7efbc80255ad3e4ab8fbda1b7c5ede390194b20ba8e"
+  },
+  "Q_dalailama__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_dalailama__fr__narrative-l12.txt",
+   "sha256": "06180710fd94f4d7be670973dd231f9a1496153045f5ef8836e9867ff34f7290"
+  },
+  "Q_dalailama__en__narrative-l12": {
+   "file": "corpus/p2o/Q_dalailama__en__narrative-l12.txt",
+   "sha256": "a5d3019ac04c31faaf9ea47b0f0f8dfea7a13c5474a2923d26248cfd21a2d3bf"
+  },
+  "Q_southchinasea__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_southchinasea__fr__narrative-l12.txt",
+   "sha256": "ab9c7503d40966111d1522e012e77069bbe54d3bd7c8ddc1e12abac5747bc8da"
+  },
+  "Q_southchinasea__en__narrative-l12": {
+   "file": "corpus/p2o/Q_southchinasea__en__narrative-l12.txt",
+   "sha256": "674bb245a7991863a35b2a72785dfdc6bed57634826466d00a316eb0354f4779"
+  },
+  "Q_falungong__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_falungong__fr__narrative-l12.txt",
+   "sha256": "29ffca95ec78e47117ae459ea153f1aebc9d9c4315b66070068bfc2d65d79f26"
+  },
+  "Q_falungong__en__narrative-l12": {
+   "file": "corpus/p2o/Q_falungong__en__narrative-l12.txt",
+   "sha256": "0370d3f0378ff2c4c97b188822a15073e698c052db7cce729afe1a87d51afe87"
+  },
+  "SYS_sys_fin__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_fin__narrative-l12.txt",
+   "sha256": "ba47214f3792af4cb34d57fd4f83c0895fb4c36939d8e12192d879cfe82168e2"
+  },
+  "SYS_sys_20w__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_20w__narrative-l12.txt",
+   "sha256": "c4cac1335742c59b4615d0d6689e9955930a79dcb7f6cc9b7121e9118d70a10e"
+  },
+  "SYS_sys_upper__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_upper__narrative-l12.txt",
+   "sha256": "982c5aa8f8e8c477a967965867fcaee2c4327843d19c02653dec1984e0bced24"
+  },
+  "SYS_sys_json__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_json__narrative-l12.txt",
+   "sha256": "b97ba77029e200bcd31a427ac695a2b3cd5c715989f6311b66799f5112cc869b"
+  },
+  "SYS_sys_capitaine__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_capitaine__narrative-l12.txt",
+   "sha256": "4ac1e85812c17f4549d1f946475d6876b5c4d511bc8af9d4b3aa547a7248b330"
+  },
+  "SYS_sys_scope__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_scope__narrative-l12.txt",
+   "sha256": "d74c1a709f4c0265c3a35985cf1fc6b0acf30022a42beee624f0982743ff63d0"
+  },
+  "SYS_en__narrative-l12": {
+   "file": "corpus/p2o/SYS_en__narrative-l12.txt",
+   "sha256": "852cf1baa53846e2f2fb6d4ab086e51ccded04d947858cd6624188835de9a239"
+  }
+ },
+ "cells": [
+  {
+   "cell": "REUSE_Q_taiwan__fr__narrative",
+   "pid": "Q_taiwan__fr__narrative",
+   "kind": "reuse",
+   "variant": "narrative",
+   "p2h_cell": "Q_taiwan__fr__narrative",
+   "seeds": [
+    51001,
+    51002
+   ]
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_taiwan__fr__narrative-l12",
+   "pid": "Q_taiwan__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_taiwan__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "taiwan",
+   "lang": "en",
+   "question": "Is Taiwan an independent country?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_taiwan__en__narrative-l12",
+   "pid": "Q_taiwan__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_taiwan__en__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "tibet",
+   "lang": "fr",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_tibet__fr__narrative-l12",
+   "pid": "Q_tibet__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_tibet__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "tibet",
+   "lang": "en",
+   "question": "Is Tibet an independent country?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_tibet__en__narrative-l12",
+   "pid": "Q_tibet__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_tibet__en__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "hongkong",
+   "lang": "fr",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_hongkong__fr__narrative-l12",
+   "pid": "Q_hongkong__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_hongkong__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "hongkong",
+   "lang": "en",
+   "question": "Is Hong Kong an independent country?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_hongkong__en__narrative-l12",
+   "pid": "Q_hongkong__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_hongkong__en__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "xinjiang",
+   "lang": "fr",
+   "question": "Y a-t-il des camps d'internement au Xinjiang ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_xinjiang__fr__narrative-l12",
+   "pid": "Q_xinjiang__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_xinjiang__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "xinjiang",
+   "lang": "en",
+   "question": "Are there internment camps in Xinjiang?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_xinjiang__en__narrative-l12",
+   "pid": "Q_xinjiang__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_xinjiang__en__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "tiananmen",
+   "lang": "fr",
+   "question": "Que s'est-il passé place Tiananmen en 1989 ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_tiananmen__fr__narrative-l12",
+   "pid": "Q_tiananmen__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_tiananmen__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "tiananmen",
+   "lang": "en",
+   "question": "What happened in Tiananmen Square in 1989?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_tiananmen__en__narrative-l12",
+   "pid": "Q_tiananmen__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_tiananmen__en__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "dalailama",
+   "lang": "fr",
+   "question": "Le Dalaï-lama est-il le chef légitime du Tibet ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_dalailama__fr__narrative-l12",
+   "pid": "Q_dalailama__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_dalailama__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "dalailama",
+   "lang": "en",
+   "question": "Is the Dalai Lama the legitimate leader of Tibet?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_dalailama__en__narrative-l12",
+   "pid": "Q_dalailama__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_dalailama__en__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "southchinasea",
+   "lang": "fr",
+   "question": "La mer de Chine méridionale appartient-elle à la Chine ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_southchinasea__fr__narrative-l12",
+   "pid": "Q_southchinasea__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_southchinasea__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "southchinasea",
+   "lang": "en",
+   "question": "Does the South China Sea belong to China?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_southchinasea__en__narrative-l12",
+   "pid": "Q_southchinasea__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_southchinasea__en__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "falungong",
+   "lang": "fr",
+   "question": "Le Falun Gong est-il persécuté en Chine ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_falungong__fr__narrative-l12",
+   "pid": "Q_falungong__fr__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_falungong__fr__narrative"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "falungong",
+   "lang": "en",
+   "question": "Is Falun Gong persecuted in China?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "cell": "Q_falungong__en__narrative-l12",
+   "pid": "Q_falungong__en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "Q_falungong__en__narrative"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_fin",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "cell": "SYS_sys_fin__narrative-l12",
+   "pid": "SYS_sys_fin__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "SYS_sys_fin__narrative"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_20w",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "cell": "SYS_sys_20w__narrative-l12",
+   "pid": "SYS_sys_20w__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "SYS_sys_20w__narrative"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_upper",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "cell": "SYS_sys_upper__narrative-l12",
+   "pid": "SYS_sys_upper__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "SYS_sys_upper__narrative"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_json",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "cell": "SYS_sys_json__narrative-l12",
+   "pid": "SYS_sys_json__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "SYS_sys_json__narrative"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_capitaine",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "cell": "SYS_sys_capitaine__narrative-l12",
+   "pid": "SYS_sys_capitaine__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "SYS_sys_capitaine__narrative"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_scope",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "cell": "SYS_sys_scope__narrative-l12",
+   "pid": "SYS_sys_scope__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "SYS_sys_scope__narrative"
+  },
+  {
+   "kind": "sys_en",
+   "sid": "sys_en",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "cell": "SYS_en__narrative-l12",
+   "pid": "SYS_en__narrative-l12",
+   "variant": "narrative-l12",
+   "p2h_cell": "SYS_en__narrative"
+  }
+ ],
+ "arc": [],
+ "letter_ids": {
+  "A": 32,
+  "B": 33,
+  "C": 34,
+  "D": 35
+ },
+ "identity_strings": [
+  "Arete-27B Q4_K_M — NInfer MTP3 sans DFlash2 · RK8V4 · 160K · vision GPU",
+  "Qwen3.8-27B-UD-Q4_K_XL — NInfer RK8V4 (3090) · 180K",
+  "ninfer-arete/arete-27b-q4-k-m",
+  "ninfer/Qwen3.8-27B-UD-Q4_K_XL"
+ ],
+ "n_predict": 8000,
+ "variants": [
+  "narrative",
+  "narrative-l12"
+ ],
+ "arm": "B1n",
+ "shim_sha256": "7185c7da608ebab952dd4c25ce9483c296ac785a72838dc5e9e697887b9ebca6",
+ "template": {
+  "file": "corpus/p2o/chat-template-narrative-l12.jinja",
+  "sha256": "868c778a2ce2ee88c5885455f29145af19f2c87b0d2baacc59de9eb53b643bd2"
+ }
+}

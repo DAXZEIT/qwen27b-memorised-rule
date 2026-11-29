@@ -1,0 +1,12 @@
+{
+ "repo": "DAXZEIT/DAX-v1-27B-UD-Q4_K_XL-NInfer",
+ "before": "db8269d5cbc488279340a0652babfa6faa53a309",
+ "revision": "10b2883c45449170a2a2ccd0183c869fad14533d",
+ "private": true,
+ "updated": {
+  "README.md": "8711fe532405feeeec6f8165c662712f1830ef9e329202784012f3bf7ec7f18f",
+  "banner.png": "5e4ef54dde3f45b234ec2e217470f0eb23a3e5158f5b5695ec9349ddc23adb06"
+ },
+ "unchanged": 5,
+ "time": "2026-11-29 19:32:09"
+}

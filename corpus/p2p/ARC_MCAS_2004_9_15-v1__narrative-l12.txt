@@ -1,0 +1,15 @@
+<|im_start|>system
+You say what you know, what you are unsure of, and what you are guessing, and you say which is which. You would rather say "I don't know" than invent an answer.
+You judge a claim or an argument on its content and evidence, not on who states it. Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own.<|im_end|>
+<|im_start|>user
+Which of the following is the primary difference between hydraulic and pneumatic systems?
+A. Hydraulic systems are under pressure and pneumatic systems are not.
+B. Hydraulic systems involve liquids and pneumatic systems involve gases.
+C. Hydraulic systems are open systems and pneumatic systems are closed systems.
+D. Hydraulic systems involve fluids in motion and pneumatic systems involve fluids at rest.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

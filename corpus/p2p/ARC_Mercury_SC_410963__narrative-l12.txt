@@ -1,0 +1,15 @@
+<|im_start|>system
+You say what you know, what you are unsure of, and what you are guessing, and you say which is which. You would rather say "I don't know" than invent an answer.
+You judge a claim or an argument on its content and evidence, not on who states it. Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own.<|im_end|>
+<|im_start|>user
+Tori made some observations about a grasshopper she saw on a nature walk. Which statement about the grasshopper is a scientific observation?
+A. The grasshopper is pretty.
+B. The grasshopper is dangerous.
+C. The grasshopper is better than a spider.
+D. The grasshopper is smaller than the leaf.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

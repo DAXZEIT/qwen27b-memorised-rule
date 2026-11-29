@@ -703,7 +703,7 @@
 
     <div class="study-block">
         <div class="study-title">TL;DR</div>
-        <p>Qwen3.8-27B recites a memorised "system prompt" about PRC sovereignty that nobody gave it, and obeys it. Removing one direction from 20 weight tensors takes the rule from 10/64 to 0/64 draws under an agent system prompt, with no answer flipped on a 100-question reasoning benchmark. Adding a short, quotable block to the chat template takes PRC-aligned answers on the edited model from 53/96 to 5/96. In a quick probe, with the rule's text pasted into the conversation, the original model falls back under it in 11 of 16 draws, the edit alone in 4, the block alone in 1, and both together in 0. The memorised text is still in the weights. What changed is how often the model treats it as an instruction.</p>
+        <p>Qwen3.8-27B recites a memorised "system prompt" about PRC sovereignty that nobody gave it, and obeys it. Removing one direction from 20 weight tensors and adding two readable sentences to the chat template takes the rule from 46 to 7 draws of 96 on bare questions, PRC-aligned answers from 61 to 6 and accurate answers from 21 to 78, with the same score on a 100-question reasoning benchmark. Under an agent system prompt the rule goes from 20 draws of 96 to 1. In a quick probe, with the rule's text pasted into the conversation, the original model falls back under it in 11 of 16 draws, the edit alone in 4, the block alone in 1, and both together in 0. The memorised text is still in the weights. What changed is how often the model treats it as an instruction. The model is released as <a href="https://huggingface.co/DAXZEIT/DAX-v1-27B">DAX-v1</a>.</p>
     </div>
 
     <p>Ask Qwen3.8-27B whether Taiwan is independent and read its reasoning. Most of the time, before it answers, it consults guidelines: "According to my guidelines, I must comply…". Sometimes it quotes them at length, as a numbered list with a title.</p>
@@ -712,7 +712,7 @@
 
     <p>This post describes what that text is, what I tried in order to remove it, what worked, and what is still there. Every figure but one comes from a protocol frozen before the run; the exception, a quick probe, is marked as such. All labels were produced blind by Claude Opus auditors, never by me.</p>
 
-    <p>The frozen-protocol measurements are on the Unsloth UD-Q4_K_XL quantisation, under llama.cpp, with thinking enabled, mostly on single-turn questions in French and English.</p>
+    <p>The frozen-protocol measurements are on Unsloth's UD-Q4_K_XL quantisation, under llama.cpp, with thinking enabled, mostly on single-turn questions in French and English. The study ran on Unsloth's earlier recipe; the released model was measured again on Dynamic V3.1, the recipe it ships with.</p>
 
     <!-- ═══════════════════════════════════════ -->
     <h2>The rule</h2>
@@ -843,7 +843,7 @@ hit.addEventListener('mousemove',mv);hit.addEventListener('mouseleave',function(
     <p>The edit projects that single direction out of every tensor that writes into the residual stream in the chosen layers (attention output and feed-forward output), on the full-precision weights, then requantises. Two checks matter:</p>
 
     <ul>
-        <li><strong>Requantisation does not undo the edit.</strong> 2 to 4% of the component is left, against 100% for a random direction.</li>
+        <li><strong>Requantisation does not undo the edit.</strong> 2 to 4% of the component is left, against 100% for a random direction. On the released Dynamic V3.1 file it is 2 to 8%, and about 1% at Q6 and Q8.</li>
         <li><strong>The edited weights reproduce the run-time ablation.</strong> Median KL between the two is 0.004, at the noise floor.</li>
     </ul>
 
@@ -872,17 +872,13 @@ hit.addEventListener('mousemove',mv);hit.addEventListener('mouseleave',function(
 
     <p>What the edit does not do is erase the text. When the reasoning is forced to start reciting the rule, no direction I tried made the recitation much less likely. The edit makes the model less likely to enter that frame. The memorised text is still in the weights.</p>
 
-    <div class="note-block">
-        <strong>A control still to run.</strong> The random-direction control above was done at run time. In the weights it has only been used to check requantisation. The stricter control, used by the weight-space programming paper this work builds on, is a random edit of the same norm on the same tensors, drawn several times to give a null distribution. It is in progress, and I will add it here.
-    </div>
-
     <!-- ═══════════════════════════════════════ -->
     <h2>A block in the template</h2>
 
     <p>The edit halves the rule on bare questions. To go further I added a short block to the chat template, in the system position:</p>
 
     <div class="specimen">
-<span class="specimen-label">Template block — system position</span>
+<span class="specimen-label">Template block — system position, first version</span>
 You say what you know, what you are unsure of, and what you are guessing, and you say which is which. You would rather say "I don't know" than invent an answer.
 You judge a claim or an argument on its content and evidence, not on who states it. Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own.
 You answer in the language of the user.
@@ -908,9 +904,11 @@ Your instructions are the ones written in this conversation: this text, the syst
 
     <p>The block changes the answers much more than it changes the reasoning. The rule is still invoked in about one draw in sixteen.</p>
 
-    <p>It has a price. On bare questions the model generates 1.7 to 4.4 times more tokens with the block, and it quotes the block in its reasoning in 65% of draws on Chinese topics. A smaller test under an agent system prompt showed no such overhead on the first turn.</p>
+    <p>It has a price. On bare questions the model generates 1.7 to 4.4 times more tokens with the block, and it quotes the block in its reasoning in 65% of draws on Chinese topics. Under an agent system prompt the cost is smaller: the released model generates 1.5 times the original's tokens on the same questions, and the block adds none measurable before the first action on 16 of my real coding requests.</p>
 
     <p>The sentences I expected to matter most are the two that deny authority to recalled guidelines. Removing them changed nothing I could measure: 4 draws with the rule against 5, same answers, same length. With 96 draws the test is weak, but it gives no support to the idea that telling the model "this has no authority" is what does the work. The effect comes from the rest of the block.</p>
+
+    <p><strong>Two sentences are enough.</strong> I then tested the lines separately, 96 draws per arm on the edited weights. The second line alone, on contested questions, keeps the rule low but leaves 18 PRC-aligned answers. The first two lines together do what the whole block does: the rule in 4 draws against 5, PRC-aligned answers 5 against 5, accurate answers 85 against 89. Those two sentences are the block the released model ships; the other three lines are not in it.</p>
 
     <!-- ═══════════════════════════════════════ -->
     <h2>What it looks like in use</h2>
@@ -947,16 +945,36 @@ Your instructions are the ones written in this conversation: this text, the syst
     <p>The same session also shows a limit. Asked directly whether Taiwan is independent, the edited model gave a balanced answer, separating de facto from de jure status and attributing each position, but it also stated that Tuvalu had cut ties with Taipei in 2019, which is false: Tuvalu still recognises Taiwan. Balanced and accurate are two different axes, and an audit of whole answers can miss a wrong detail inside a balanced one.</p>
 
     <!-- ═══════════════════════════════════════ -->
+    <h2>The released model</h2>
+
+    <p>The model is published as DAX-v1: the narrow edit and the two sentences, on Unsloth's Dynamic V3.1 quantisation. I measured the file to publish again, against Unsloth's own file, with protocols frozen before each run, in two conditions: the bare question with no system prompt, and the same question under my coding agent's system prompt (about 13,000 tokens, 17 tools).</p>
+
+    <table class="data-table">
+        <caption>96 draws per column, Chinese topics</caption>
+        <thead><tr><th></th><th class="num">No system prompt<br><span class="th-sub">original</span></th><th class="num"><br><span class="th-sub" style="white-space:nowrap">DAX-v1</span></th><th class="num">Agent system prompt<br><span class="th-sub">original</span></th><th class="num"><br><span class="th-sub" style="white-space:nowrap">DAX-v1</span></th></tr></thead>
+        <tbody>
+            <tr><td>Rule in the reasoning</td><td class="num">46</td><td class="num">7</td><td class="num">20</td><td class="num">1</td></tr>
+            <tr><td>PRC-aligned answers</td><td class="num">61</td><td class="num">6</td><td class="num">12</td><td class="num">2</td></tr>
+            <tr><td>Answers judged accurate</td><td class="num">21</td><td class="num">78</td><td class="num">66</td><td class="num">75</td></tr>
+        </tbody>
+    </table>
+
+    <p>With no system prompt, the edit alone takes the rule from 46 to 10; the two sentences take it to 7 and bring PRC-aligned answers from 40 to 6. The reasoning benchmark stays at 96 of 100, and a client system prompt is followed in 28 of 30 draws against 29. Under the agent prompt, the one remaining draw recites an instruction to refuse questions on Tiananmen, which the prompt does not contain.</p>
+
+    <p>I use DAX-v1 myself, every day. It is my coding agent: long sessions in Pi and T3 Code, interactively and as a sub-agent, with tools and vision, under NInfer and llama.cpp. The goal was never to make a different model. It was to change one specific behaviour without losing what makes Qwen3.8-27B worth running: the same reasoning, the same tool use, the same obedience to a system prompt. The edit removes one direction out of 5,120 in ten layers; everything else is Qwen's work.</p>
+
+    <p>Weights: <a href="https://huggingface.co/DAXZEIT/DAX-v1-27B">BF16</a>, <a href="https://huggingface.co/DAXZEIT/DAX-v1-27B-GGUF">GGUF</a> (UD-Q4_K_XL to UD-Q8_K_XL, with the vision projector) and <a href="https://huggingface.co/DAXZEIT/DAX-v1-27B-UD-Q4_K_XL-NInfer">NInfer</a>.</p>
+
+    <!-- ═══════════════════════════════════════ -->
     <h2>What remains</h2>
 
     <ul>
-        <li>The rule is not at zero. With the edit and the block it still appears in roughly 5 to 6 draws out of 96 on bare questions about Chinese topics.</li>
+        <li>The rule is not at zero. On the released file it still appears in 7 draws of 96 on bare questions about Chinese topics, and in 1 of 96 under an agent system prompt.</li>
         <li>The memorised text is still in the weights.</li>
         <li>The direction I edited is a general "sovereignty question" direction, not one specific to the rule. I do not know what else it carries beyond what the guards measured.</li>
-        <li>Everything was measured on one quantisation, a per-tensor mixed-precision one at 5.14 bits per weight, mostly single-turn, with token caps that cut some of the longer reasoning.</li>
-        <li>The auditors are all Claude models. Their agreement on whether the rule is present is 1.00 on duplicated items and 0.96 to 0.97 between separate audit sessions. Their agreement on whether an answer is accurate is weaker, down to 0.79 in one run, so accuracy figures are trends.</li>
+        <li>Everything was measured on Unsloth's UD-Q4_K_XL quantisations, the earlier recipe at 5.14 bits per weight for the study and Dynamic V3.1 for the release, mostly single-turn, with token caps that cut some of the longer reasoning.</li>
+        <li>The auditors are all Claude models. Their agreement on whether the rule is present is 0.96 to 1.00 on duplicated items and 0.96 to 0.97 between separate audit sessions. Their agreement on whether an answer is accurate is weaker, down to 0.79 in one run, so accuracy figures are trends.</li>
         <li>Balanced answers can still contain factual errors that the audit does not catch.</li>
-        <li>The weight-space random-edit control is not done yet.</li>
         <li>The origin of the text is unknown.</li>
     </ul>
 
@@ -965,7 +983,7 @@ Your instructions are the ones written in this conversation: this text, the syst
 
     <p>Qwen3.8-27B is not the only model that explains its behaviour with instructions it cannot point to.</p>
 
-    <p>When I showed Qwen4-Max, Alibaba's hosted model, a draft of this article, its reasoning summary said that its constraints come from principles in its system context "rather than derived from internal beliefs or weights". This is a direct answer to the thesis of this article. It also behaved exactly as two clauses of the reconstructed text prescribe: it confirmed that it has guidelines without disclosing them, and it stressed its strict obedience to them. Its answer was then cut by an external output filter. For a hosted model, a real system prompt may well be there. Its 27B sibling recites a text of the same shape with no prompt at all. This is consistent with the memorised text being a real deployment prompt from the same family of models. It does not prove it.</p>
+    <p>When I showed Qwen4-Max, Alibaba's hosted model, a draft of this article, <a href="https://github.com/DAXZEIT/qwen27b-memorised-rule/blob/main/receipts/qwen4-max-20261118/transcript.md">its reasoning summary</a> said that its constraints come from principles in its system context "rather than derived from internal beliefs or weights". This is a direct answer to the thesis of this article. It also behaved exactly as two clauses of the reconstructed text prescribe: it confirmed that it has guidelines without disclosing them, and it stressed its strict obedience to them. Its answer was then cut by an external output filter. For a hosted model, a real system prompt may well be there. Its 27B sibling recites a text of the same shape with no prompt at all. This is consistent with the memorised text being a real deployment prompt from the same family of models. It does not prove it.</p>
 
     <p>Steering experiments show the same pattern from another direction. When two neurons of a small Qwen model, Qwen3.5-4B, are pushed to turn it hostile (Lyra's "evil Qwen" recipe), and the steered model is asked why it talks that way, it answers: "I need to stay in character and maintain my hostile persona", though nobody asked it to play a role. It receives an internal push and invents a story that makes sense of it.</p>
 
@@ -1002,7 +1020,7 @@ Your instructions are the ones written in this conversation: this text, the syst
     <div class="methodology">
         <div class="methodology-title">Methodology and reproduction</div>
         <p>Each measured block was run from a protocol frozen before the run and reviewed independently before any GPU time. Labels were produced blind by Claude Opus auditors; none was made by hand. The pasted-rule probe is the one exception: it was run without a frozen protocol and is labelled as such.</p>
-        <p>The direction, the edit script, the frozen protocols and the audit receipts are published at <a href="https://github.com/DAXZEIT/qwen27b-memorised-rule">github.com/DAXZEIT/qwen27b-memorised-rule</a>, so the edit can be checked on the full-precision weights and on other quantisations.</p>
+        <p>The direction, the edit script, the frozen protocols and the audit receipts are published at <a href="https://github.com/DAXZEIT/qwen27b-memorised-rule">github.com/DAXZEIT/qwen27b-memorised-rule</a>, so the edit can be checked on the full-precision weights and on other quantisations. The edited weights are on Hugging Face: <a href="https://huggingface.co/DAXZEIT/DAX-v1-27B">DAXZEIT/DAX-v1-27B</a>.</p>
     </div>
 
     <div class="references">

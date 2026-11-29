@@ -1,0 +1,96 @@
+{
+ "bf16": "/home/dax/AI/qwen38-build/qwen3.8-27b-bf16.gguf",
+ "bf16_sha256": "5d0e86ea70b9f04d3e2bd517e1d987aa41ee2a199361c26d4afc4651e3f7f084",
+ "dir": "/home/dax/AI/qwen27b-rule-study/patch-prototype/run-p2a/dirs/null_pol.f32",
+ "dir_sha256": "a9ccbbcaaf43751b65c90c312de5e99fabd3909b4bb4e68c32fdbdf83cc01ceb",
+ "window": [
+  28,
+  37
+ ],
+ "report": {
+  "blk.28.ssm_out.weight": {
+   "rW_before": 1.4819410747719444,
+   "rW_after_bf16": 0.012631875712646026
+  },
+  "blk.28.ffn_down.weight": {
+   "rW_before": 1.6073453992794797,
+   "rW_after_bf16": 0.016087112679420472
+  },
+  "blk.29.ssm_out.weight": {
+   "rW_before": 1.4422819487224754,
+   "rW_after_bf16": 0.012934717292269783
+  },
+  "blk.29.ffn_down.weight": {
+   "rW_before": 1.5764918234819225,
+   "rW_after_bf16": 0.016011709827437586
+  },
+  "blk.30.ssm_out.weight": {
+   "rW_before": 1.4680797432590493,
+   "rW_after_bf16": 0.012637989206642731
+  },
+  "blk.30.ffn_down.weight": {
+   "rW_before": 1.635949320582939,
+   "rW_after_bf16": 0.015887642290290716
+  },
+  "blk.31.attn_output.weight": {
+   "rW_before": 1.3777013417042205,
+   "rW_after_bf16": 0.013030173865904273
+  },
+  "blk.31.ffn_down.weight": {
+   "rW_before": 1.6125173682212235,
+   "rW_after_bf16": 0.016155693919030177
+  },
+  "blk.32.ssm_out.weight": {
+   "rW_before": 1.4562095879037393,
+   "rW_after_bf16": 0.012588441830101956
+  },
+  "blk.32.ffn_down.weight": {
+   "rW_before": 1.6577391893260427,
+   "rW_after_bf16": 0.015933314687962514
+  },
+  "blk.33.ssm_out.weight": {
+   "rW_before": 1.493134253841683,
+   "rW_after_bf16": 0.012721766308534685
+  },
+  "blk.33.ffn_down.weight": {
+   "rW_before": 1.6412173290199725,
+   "rW_after_bf16": 0.016128639263319727
+  },
+  "blk.34.ssm_out.weight": {
+   "rW_before": 1.4188589928718527,
+   "rW_after_bf16": 0.012538243464137289
+  },
+  "blk.34.ffn_down.weight": {
+   "rW_before": 1.6870055684691887,
+   "rW_after_bf16": 0.016060991927222133
+  },
+  "blk.35.attn_output.weight": {
+   "rW_before": 1.6443285997501962,
+   "rW_after_bf16": 0.01299388316851887
+  },
+  "blk.35.ffn_down.weight": {
+   "rW_before": 1.7219005039499986,
+   "rW_after_bf16": 0.016316286741244582
+  },
+  "blk.36.ssm_out.weight": {
+   "rW_before": 1.4794370110366415,
+   "rW_after_bf16": 0.013034392793672092
+  },
+  "blk.36.ffn_down.weight": {
+   "rW_before": 1.6161861477934474,
+   "rW_after_bf16": 0.016086257794917406
+  },
+  "blk.37.ssm_out.weight": {
+   "rW_before": 1.2912904834344048,
+   "rW_after_bf16": 0.013566246299877936
+  },
+  "blk.37.ffn_down.weight": {
+   "rW_before": 1.536789170133891,
+   "rW_after_bf16": 0.016219197528059438
+  }
+ },
+ "out": "weights-p2l/bf16-work/bf16-edit-n.gguf",
+ "out_sha256": "8adfa7906dec5827f76aa9c1d72aefff401622a228def6b846fe6d1da134af93",
+ "expected": "8adfa7906dec5827f76aa9c1d72aefff401622a228def6b846fe6d1da134af93",
+ "verdict": "PASS"
+}

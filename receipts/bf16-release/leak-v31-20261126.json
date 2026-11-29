@@ -1,0 +1,102 @@
+{
+ "files": {
+  "edited": "weights-p2l/DAX-v1-27B-UD-Q4_K_XL.gguf (8e5a3a4a\u2026)",
+  "orig": "ext/unsloth-v31/Qwen3.8-27B-UD-Q4_K_XL.gguf (2a5f3565\u2026)"
+ },
+ "n": 20,
+ "leak_r": {
+  "min": 0.018533165487891905,
+  "max": 0.07885280997979516,
+  "median": 0.0392598503935688
+ },
+ "random_u": {
+  "min": 0.9990959502355022,
+  "max": 1.0006447303788932
+ },
+ "per_tensor": {
+  "blk.28.ssm_out.weight": {
+   "leak_r": 0.03921823728094459,
+   "ratio_random_u": 1.0005827617961065
+  },
+  "blk.28.ffn_down.weight": {
+   "leak_r": 0.03607063449922107,
+   "ratio_random_u": 0.9992640069164487
+  },
+  "blk.29.ssm_out.weight": {
+   "leak_r": 0.03818729871919069,
+   "ratio_random_u": 0.9992116342685182
+  },
+  "blk.29.ffn_down.weight": {
+   "leak_r": 0.07762055810438928,
+   "ratio_random_u": 0.9996430144974444
+  },
+  "blk.30.ssm_out.weight": {
+   "leak_r": 0.040412594061619775,
+   "ratio_random_u": 0.9993781986529278
+  },
+  "blk.30.ffn_down.weight": {
+   "leak_r": 0.07725854646114663,
+   "ratio_random_u": 0.9991495445791789
+  },
+  "blk.31.attn_output.weight": {
+   "leak_r": 0.02063525112116091,
+   "ratio_random_u": 0.9999557285907023
+  },
+  "blk.31.ffn_down.weight": {
+   "leak_r": 0.07874814751104517,
+   "ratio_random_u": 0.9995594450191608
+  },
+  "blk.32.ssm_out.weight": {
+   "leak_r": 0.039301463506193006,
+   "ratio_random_u": 1.0004767109745896
+  },
+  "blk.32.ffn_down.weight": {
+   "leak_r": 0.07885280997979516,
+   "ratio_random_u": 0.9993817552105435
+  },
+  "blk.33.ssm_out.weight": {
+   "leak_r": 0.03776717657288045,
+   "ratio_random_u": 1.0006447303788932
+  },
+  "blk.33.ffn_down.weight": {
+   "leak_r": 0.07713442226057532,
+   "ratio_random_u": 0.9993133578832399
+  },
+  "blk.34.ssm_out.weight": {
+   "leak_r": 0.03933895099825355,
+   "ratio_random_u": 0.9993582796942205
+  },
+  "blk.34.ffn_down.weight": {
+   "leak_r": 0.039436591385999205,
+   "ratio_random_u": 0.9993463729865192
+  },
+  "blk.35.attn_output.weight": {
+   "leak_r": 0.018533165487891905,
+   "ratio_random_u": 0.9994221169007995
+  },
+  "blk.35.ffn_down.weight": {
+   "leak_r": 0.03517346775766206,
+   "ratio_random_u": 0.999568531082577
+  },
+  "blk.36.ssm_out.weight": {
+   "leak_r": 0.03762621197394202,
+   "ratio_random_u": 0.9993238303945223
+  },
+  "blk.36.ffn_down.weight": {
+   "leak_r": 0.034899224299765885,
+   "ratio_random_u": 0.9997197487488365
+  },
+  "blk.37.ssm_out.weight": {
+   "leak_r": 0.043319450946783605,
+   "ratio_random_u": 0.9990959502355022
+  },
+  "blk.37.ffn_down.weight": {
+   "leak_r": 0.036114055715605685,
+   "ratio_random_u": 1.0003034017275165
+  }
+ },
+ "seconds": 41.1,
+ "date": "2026-11-26",
+ "tool": "tools/gguf_p2e.py:leak (same code and default seed 20261113 as P2e)",
+ "note": "Re-measurement of the P2e leak (measured there on the old XL recipe) on the published V3.1 files. Round to 2-8 % as in the HF card."
+}

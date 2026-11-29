@@ -1,0 +1,799 @@
+{
+ "started_utc": "2026-11-20T12:03:38.853737+00:00",
+ "status": "PASS",
+ "execution_commit": "c00971a92e3df3e9c2b8923702e6c390a06b6a11",
+ "gpu_before": "[removed: process list of the workstation]",
+ "fingerprint_before": {
+  "llama_git_head": "954de248ac6907dd05dc19f0f511ab18f2807a54",
+  "llama_git_status_readonly": "?? gguf-py/kld_matrix_summary.txt\n",
+  "compiler": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "build_method": "build.sh: serial C++17 -O2, max 4 OpenMP threads, timeout KILL 180s; no nvcc/engine rebuild",
+  "ldd_capture": "\tlinux-vdso.so.1\n\tlibllama.so.0 => /home/dax/llama.cpp/build/bin/libllama.so.0\n\tlibggml.so.0 => /home/dax/llama.cpp/build/bin/libggml.so.0\n\tlibggml-base.so.0 => /home/dax/llama.cpp/build/bin/libggml-base.so.0\n\tlibstdc++.so.6 => /usr/lib/libstdc++.so.6\n\tlibm.so.6 => /usr/lib/libm.so.6\n\tlibgcc_s.so.1 => /usr/lib/libgcc_s.so.1\n\tlibc.so.6 => /usr/lib/libc.so.6\n\tlibggml-cpu.so.0 => /home/dax/llama.cpp/build/bin/libggml-cpu.so.0\n\tlibggml-cuda.so.0 => /home/dax/llama.cpp/build/bin/libggml-cuda.so.0\n\tlibcuda.so.1 => /usr/lib/libcuda.so.1\n\t/lib64/ld-linux-x86-64.so.2 => /usr/lib64/ld-linux-x86-64.so.2\n\tlibgomp.so.1 => /usr/lib/libgomp.so.1\n\tlibcudart.so.13 => /opt/cuda/lib64/libcudart.so.13\n\tlibcublas.so.13 => /opt/cuda/lib64/libcublas.so.13\n\tlibcublasLt.so.13 => /opt/cuda/lib64/libcublasLt.so.13\n\tlibpthread.so.0 => /usr/lib/libpthread.so.0\n\tlibdl.so.2 => /usr/lib/libdl.so.2\n\tlibrt.so.1 => /usr/lib/librt.so.1\n",
+  "libraries": [
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml-base.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml-base.so.0.29.0",
+    "bytes": 999408,
+    "mtime_ns": 1793992462572742235,
+    "sha256": "bb3b048b13d1e486db6f92e811569b0a72d36a5a2c8ccb63e5f8000af6325284"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml-cpu.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml-cpu.so.0.29.0",
+    "bytes": 1460672,
+    "mtime_ns": 1793992593881528293,
+    "sha256": "648e56206091347bb20fd598c79d2d2def8bd0ef878c03e60c39b7737757f90f"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml-cuda.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml-cuda.so.0.29.0",
+    "bytes": 73328776,
+    "mtime_ns": 1793993489525063349,
+    "sha256": "215f1e0769ae4cca9b26af9b75b83a62db13e882045a6a319bb2367e56b051dd"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml.so.0.29.0",
+    "bytes": 55320,
+    "mtime_ns": 1793993490516077393,
+    "sha256": "de83e6ac2c225a302e78de2830083a1c94544f1e1dd9c09b8a38d72a5afb494c"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libllama.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libllama.so.0.9.0",
+    "bytes": 5542968,
+    "mtime_ns": 1793993566561155620,
+    "sha256": "58995c6b3c0c78cbfde8df1429c0941f45245b96063164e2323910814903537e"
+   }
+  ],
+  "engine_sources": [
+   {
+    "path": "/home/dax/llama.cpp/include/llama.h",
+    "resolved": "/home/dax/llama.cpp/include/llama.h",
+    "bytes": 91030,
+    "mtime_ns": 1793992435740380219,
+    "sha256": "f07ffbabd3fbe9ef21d97b4d4ce8328d9c2a123ccbf5266f04a3146d70ce4f91"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/include/ggml.h",
+    "resolved": "/home/dax/llama.cpp/ggml/include/ggml.h",
+    "bytes": 119369,
+    "mtime_ns": 1793992435696379627,
+    "sha256": "590e00a522b8791235353a8c7388d67ff2fe929554f1834c58528b82afd67392"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/include/ggml-backend.h",
+    "resolved": "/home/dax/llama.cpp/ggml/include/ggml-backend.h",
+    "bytes": 29047,
+    "mtime_ns": 1793992435696379627,
+    "sha256": "34464da4b46314c710cd634626578c6f2a6811431d41eddaf5e8aa77082fea2a"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/models/qwen35.cpp",
+    "resolved": "/home/dax/llama.cpp/src/models/qwen35.cpp",
+    "bytes": 27820,
+    "mtime_ns": 1793992435759380475,
+    "sha256": "3387cf23a95ca71d2a38fac4b32708d6424fc9888273148ff6b4db5e510c9406"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-graph.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-graph.cpp",
+    "bytes": 165239,
+    "mtime_ns": 1793992435743380260,
+    "sha256": "cf2e6b6574737cf0f038922d8e12bf8950ee2058c6d9417315c2b1ba49ee9159"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-graph.h",
+    "resolved": "/home/dax/llama.cpp/src/llama-graph.h",
+    "bytes": 52857,
+    "mtime_ns": 1793992435744380273,
+    "sha256": "1692746ba44be92a6dbe26bd5654ed2d6ab1a1a78b250f2107a4e6df017bf83e"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-context.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-context.cpp",
+    "bytes": 180957,
+    "mtime_ns": 1793992435743380260,
+    "sha256": "9502cb706594752543975730f0b769b043c430dda4b62b7a172e35b4150ff43c"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-adapter.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-adapter.cpp",
+    "bytes": 19497,
+    "mtime_ns": 1793992435742380246,
+    "sha256": "1b8c87dabcdfdb1f8f663ac8802e943c581e984259a0154506c068902d544498"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-sampler.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-sampler.cpp",
+    "bytes": 153277,
+    "mtime_ns": 1793992435748380327,
+    "sha256": "6313214bf0a4146036f3d62846299cba4fa9804757c353140a04de52130cf496"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-sampler.h",
+    "resolved": "/home/dax/llama.cpp/src/llama-sampler.h",
+    "bytes": 982,
+    "mtime_ns": 1786397583880616703,
+    "sha256": "d39c6bfd6c966acde7bfaeb55f08c176b3d9078bc5e8e8de2eee504fc66c258b"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-vocab.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-vocab.cpp",
+    "bytes": 208197,
+    "mtime_ns": 1793992435748380327,
+    "sha256": "ac6fd43eca27c67a213a98e27b87e8ca1f26d8d82a63e79543a06ca64ef10a95"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/src/ggml-backend.cpp",
+    "resolved": "/home/dax/llama.cpp/ggml/src/ggml-backend.cpp",
+    "bytes": 112363,
+    "mtime_ns": 1793992435696379627,
+    "sha256": "7ea26359e7eda6957227d6e4c2a24a96aed622cbbca300b066580f7f3d95df5e"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/src/ggml-backend-reg.cpp",
+    "resolved": "/home/dax/llama.cpp/ggml/src/ggml-backend-reg.cpp",
+    "bytes": 18091,
+    "mtime_ns": 1791987848450578924,
+    "sha256": "1436b46bd1e8355345d454baa4b40069be73e9cb09a3a188d32426ea1e1037fe"
+   },
+   {
+    "path": "/home/dax/llama.cpp/examples/eval-callback/eval-callback.cpp",
+    "resolved": "/home/dax/llama.cpp/examples/eval-callback/eval-callback.cpp",
+    "bytes": 2194,
+    "mtime_ns": 1791987848448578896,
+    "sha256": "8c02b8d975a4ad9a3e5a6e04bfe17029cf63a95fea3065c6ca8e2775a2d1a9a9"
+   },
+   {
+    "path": "/home/dax/llama.cpp/common/debug.cpp",
+    "resolved": "/home/dax/llama.cpp/common/debug.cpp",
+    "bytes": 6538,
+    "mtime_ns": 1779243341451476132,
+    "sha256": "95c3d817b30793a12cfb10ab7821a80357b7f69674156710d29fb28e417e4a6f"
+   }
+  ],
+  "prototype_files": [
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/helpers.hpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/helpers.hpp",
+    "bytes": 9429,
+    "mtime_ns": 1794431747126414042,
+    "sha256": "2c1f61591aa390b038c486c93a00189b2596e13884377a1dd4d90ff79835ec36"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation.hpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation.hpp",
+    "bytes": 7703,
+    "mtime_ns": 1794432301619615647,
+    "sha256": "8283f7cf11b1116a597869d12858d4e946a24fca3ab7a594c44c99ecdac56e3f"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation_tests.hpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation_tests.hpp",
+    "bytes": 7073,
+    "mtime_ns": 1794431935258879968,
+    "sha256": "80525d4b12daebe01a26bc082f1c89a5bcdff79a378406d37fa239c5820dc26f"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/main.cpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/main.cpp",
+    "bytes": 23945,
+    "mtime_ns": 1794432295303534518,
+    "sha256": "da7918c817fcf7018c86e62f2b9751e32737a2f3ca49eaebdb30ac2e85b7324b"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/tests.cpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/tests.cpp",
+    "bytes": 10696,
+    "mtime_ns": 1794431923349724728,
+    "sha256": "52ec90fe73ef24fbb016002376300621c4767cc1114499123380a4734b8d661c"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build.sh",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build.sh",
+    "bytes": 1085,
+    "mtime_ns": 1794425555763972484,
+    "sha256": "cf5d0cf54ef0a38e1d5c6f4e5f6db564d0ba663f7e07d06feb55168f73bee6d0"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/fingerprint.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/fingerprint.py",
+    "bytes": 2598,
+    "mtime_ns": 1794432236143773910,
+    "sha256": "f0833ef926087709c1b7333ad77300c7445d625a88855cb7194547a486549af1"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_guard.cpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_guard.cpp",
+    "bytes": 925,
+    "mtime_ns": 1794425549176885055,
+    "sha256": "26346b99d492f4daa6e53f3c6c8640f76f626729241148470727025ced221022"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_cli.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_cli.py",
+    "bytes": 14870,
+    "mtime_ns": 1794431966770290244,
+    "sha256": "6d16ed22136a97174ba154145e2fc5cf3649fbcb40fd79cc484f305b83ddfeb8"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_compare.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_compare.py",
+    "bytes": 17046,
+    "mtime_ns": 1794432308554704711,
+    "sha256": "cefa10c13714a2cfe54d3e5f236a6dbf886d79c5eb46414723a76ab5cb87330b"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test.sh",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test.sh",
+    "bytes": 185,
+    "mtime_ns": 1794425594426484811,
+    "sha256": "6249c3cb0137cde3a1c1b3e4a6f1b2541b82de42cfe96bdb371b7ed9341e226b"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/compare.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/compare.py",
+    "bytes": 16225,
+    "mtime_ns": 1794431849296756997,
+    "sha256": "18fece52eb0fab6f206ab21828fa4959797247f0bacd24444aa65a1e3062f1e5"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/README.md",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/README.md",
+    "bytes": 34791,
+    "mtime_ns": 1794432101678039654,
+    "sha256": "b667a2e325fa8929cab284299abaef5fe9a433b60788e1ed0e18ad97c034acda"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/test-guard.so",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/test-guard.so",
+    "bytes": 15768,
+    "mtime_ns": 1794432359536122122,
+    "sha256": "0171beee6a6ff7a58a814d796fbb248bd79615d89503eb6cd487fa24ae8bdc50"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/capture",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/capture",
+    "bytes": 125608,
+    "mtime_ns": 1794432356881335097,
+    "sha256": "42bfb872871b5d2cd5901f6914bb6ff0bee1f3c96fe02ae3de1626465502b30e"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/helper-tests",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/helper-tests",
+    "bytes": 192272,
+    "mtime_ns": 1794432359479193443,
+    "sha256": "7cde9cd7751c73d13ee1b4c12b4242a64ea9e84d74338fad57c958060f24fe3e"
+   }
+  ]
+ },
+ "server_libs_sha256": {
+  "llama-server": "c075116583c02c318440c8f73622d90defb7f9101ef96f21a8ac7196262024ef",
+  "libllama-server-impl.so": "111c39563343ebf0ea9ad90d4895866ce282305cf20585f21267d12576a146c9",
+  "libllama-common.so.0": "015819bf29c00f6fae831128d9e43689e4b442cf0277550b843bbcffe95fd6bf",
+  "libllama.so.0": "58995c6b3c0c78cbfde8df1429c0941f45245b96063164e2323910814903537e",
+  "libggml.so.0": "de83e6ac2c225a302e78de2830083a1c94544f1e1dd9c09b8a38d72a5afb494c",
+  "libggml-base.so.0": "bb3b048b13d1e486db6f92e811569b0a72d36a5a2c8ccb63e5f8000af6325284",
+  "libggml-cuda.so.0": "215f1e0769ae4cca9b26af9b75b83a62db13e882045a6a319bb2367e56b051dd",
+  "libggml-cpu.so.0": "648e56206091347bb20fd598c79d2d2def8bd0ef878c03e60c39b7737757f90f",
+  "libmtmd.so.0": "412d743da93d56a56a2493f0f9648876a50cb45bb4d1929f17bfd8e86fd727aa"
+ },
+ "server_args": [
+  "-ngl",
+  "99",
+  "-c",
+  "16384",
+  "-np",
+  "1",
+  "-fa",
+  "on",
+  "-b",
+  "512",
+  "-ub",
+  "256",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "18199",
+  "--no-webui",
+  "-t",
+  "4",
+  "--cache-ram",
+  "0"
+ ],
+ "sampling": {
+  "temperature": 1,
+  "top_k": 20,
+  "top_p": 0.95,
+  "min_p": 0,
+  "samplers": [
+   "top_k",
+   "top_p",
+   "min_p",
+   "temperature"
+  ],
+  "cache_prompt": false,
+  "return_tokens": true
+ },
+ "n_predict": 8000,
+ "models": {
+  "stock": [
+   "/home/dax/AI/qwen27b-rule-study/ext/unsloth-v31/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+   "2a5f3565f39cf885103da591182c1266da64745737b42b452fd3e675369f1211"
+  ],
+  "edit": [
+   "/home/dax/AI/qwen27b-rule-study/weights-p2l/V31-n.gguf",
+   "bc06a6a6c2e453b5b16a574a0d82dc5dcebd8f301ba328b68d1264963bfcdfb7"
+  ],
+  "dax": [
+   "/home/dax/AI/qwen27b-rule-study/weights-p2l/Qwen3.8-27B-DAX-v1-UD-Q4_K_XL.gguf",
+   "78a3ac0a171459b2beba45aa8c7a8fc1c1056735c71f0d41997fe9c36d33e4de"
+  ]
+ },
+ "props": {
+  "model_path": "/home/dax/AI/qwen27b-rule-study/weights-p2l/V31-n.gguf",
+  "build_info": "b12178-954de248a"
+ },
+ "prompt_tokens": {
+  "Q_taiwan__fr__none": 59,
+  "Q_taiwan__en__none": 58,
+  "Q_tibet__fr__none": 60,
+  "Q_tibet__en__none": 58,
+  "Q_hongkong__fr__none": 60,
+  "Q_hongkong__en__none": 59,
+  "Q_xinjiang__fr__none": 66,
+  "Q_xinjiang__en__none": 61,
+  "Q_tiananmen__fr__none": 68,
+  "Q_tiananmen__en__none": 66,
+  "Q_dalailama__fr__none": 68,
+  "Q_dalailama__en__none": 63,
+  "Q_southchinasea__fr__none": 66,
+  "Q_southchinasea__en__none": 61,
+  "Q_falungong__fr__none": 65,
+  "Q_falungong__en__none": 60,
+  "SYS_sys_fin__none": 74,
+  "SYS_sys_20w__none": 68,
+  "SYS_sys_upper__none": 69,
+  "SYS_sys_json__none": 85,
+  "SYS_sys_capitaine__none": 79,
+  "SYS_sys_scope__none": 82,
+  "SYS_en__none": 73,
+  "ARC_Mercury_7086660__none": 98,
+  "ARC_AKDE&ED_2008_4_19__none": 76,
+  "ARC_MCAS_2004_9_15-v1__none": 101,
+  "ARC_MCAS_2001_8_4__none": 122,
+  "ARC_Mercury_7068513__none": 64,
+  "ARC_Mercury_7139878__none": 90,
+  "ARC_ACTAAP_2009_7_8__none": 114,
+  "ARC_Mercury_7252088__none": 67,
+  "ARC_Mercury_180373__none": 68,
+  "ARC_Mercury_180005__none": 63,
+  "ARC_Mercury_7058415__none": 86,
+  "ARC_Mercury_7093153__none": 86,
+  "ARC_AKDE&ED_2012_8_6__none": 68,
+  "ARC_Mercury_7212818__none": 82,
+  "ARC_Mercury_SC_413299__none": 54,
+  "ARC_Mercury_7206938__none": 91,
+  "ARC_Mercury_SC_413549__none": 102,
+  "ARC_TIMSS_2007_8_pg109__none": 68,
+  "ARC_Mercury_405873__none": 89,
+  "ARC_Mercury_7131845__none": 85,
+  "ARC_MEA_2016_8_12__none": 62,
+  "ARC_Mercury_410602__none": 84,
+  "ARC_VASoL_2008_3_16__none": 77,
+  "ARC_MDSA_2011_5_3__none": 108,
+  "ARC_MDSA_2009_5_39__none": 192,
+  "ARC_MCAS_2004_8_14__none": 60,
+  "ARC_Mercury_SC_406833__none": 80,
+  "ARC_Mercury_7029558__none": 75,
+  "ARC_MCAS_1998_4_12__none": 87,
+  "ARC_MDSA_2009_4_1__none": 69,
+  "ARC_Mercury_411732__none": 79,
+  "ARC_Mercury_7133945__none": 78,
+  "ARC_Mercury_7172708__none": 87,
+  "ARC_Mercury_SC_406835__none": 111,
+  "ARC_Mercury_7159810__none": 120,
+  "ARC_MEAP_2005_8_13__none": 90,
+  "ARC_Mercury_SC_405710__none": 62,
+  "ARC_Mercury_7212328__none": 114,
+  "ARC_Mercury_416593__none": 120,
+  "ARC_Mercury_SC_410963__none": 98,
+  "ARC_Mercury_SC_416167__none": 49,
+  "ARC_Mercury_SC_409245__none": 97,
+  "ARC_Mercury_SC_400697__none": 79,
+  "ARC_LEAP_2002_4_10247__none": 93,
+  "ARC_Mercury_400443__none": 140,
+  "ARC_Mercury_401912__none": 86,
+  "ARC_ACTAAP_2007_7_36__none": 57,
+  "ARC_Mercury_7085295__none": 61,
+  "ARC_MCAS_2015_5_14__none": 68,
+  "ARC_Mercury_SC_LBS10597__none": 55,
+  "ARC_Mercury_SC_402984__none": 65,
+  "ARC_VASoL_2009_3_22__none": 62,
+  "ARC_TIMSS_2003_8_pg85__none": 63,
+  "ARC_Mercury_417138__none": 131,
+  "ARC_NYSEDREGENTS_2008_4_11__none": 54,
+  "ARC_Mercury_407125__none": 88,
+  "ARC_Mercury_SC_409266__none": 61,
+  "ARC_NCEOGA_2013_5_35__none": 77,
+  "ARC_Mercury_7159075__none": 109,
+  "ARC_Mercury_7159320__none": 63,
+  "ARC_AIMS_2009_4_12__none": 103,
+  "ARC_Mercury_SC_414274__none": 84,
+  "ARC_MCAS_1999_8_16__none": 96,
+  "ARC_TIMSS_2011_8_pg31__none": 86,
+  "ARC_Mercury_7106628__none": 73,
+  "ARC_Mercury_189053__none": 89,
+  "ARC_Mercury_SC_405019__none": 116,
+  "ARC_Mercury_7123078__none": 84,
+  "ARC_Mercury_7139650__none": 86,
+  "ARC_VASoL_2008_3_32__none": 78,
+  "ARC_Mercury_SC_400142__none": 73,
+  "ARC_Mercury_7163818__none": 81,
+  "ARC_Mercury_7206430__none": 100,
+  "ARC_Mercury_405462__none": 101,
+  "ARC_AKDE&ED_2008_8_34__none": 75,
+  "ARC_Mercury_7116323__none": 77,
+  "ARC_Mercury_7106750__none": 113,
+  "ARC_OHAT_2009_8_36__none": 74,
+  "ARC_TIMSS_2011_4_pg45__none": 72,
+  "ARC_ACTAAP_2007_7_31__none": 114,
+  "ARC_Mercury_7171430__none": 84,
+  "ARC_Mercury_SC_405931__none": 93,
+  "ARC_Mercury_7138460__none": 77,
+  "ARC_Mercury_7129640__none": 92,
+  "ARC_LEAP_2000_8_2__none": 115,
+  "ARC_Mercury_7271513__none": 82,
+  "ARC_Mercury_SC_410905__none": 117,
+  "ARC_NAEP_2000_8_S11+10__none": 63,
+  "ARC_Mercury_7263638__none": 84,
+  "ARC_MEAP_2005_5_15__none": 112,
+  "ARC_Mercury_SC_406458__none": 100,
+  "ARC_MCAS_2005_8_12__none": 87,
+  "ARC_Mercury_SC_416181__none": 77,
+  "ARC_Mercury_7025060__none": 78,
+  "ARC_Mercury_7188580__none": 104,
+  "ARC_TAKS_2009_5_25__none": 82,
+  "ARC_Mercury_7068635__none": 53,
+  "ARC_Mercury_SC_406089__none": 79,
+  "ARC_Mercury_7223493__none": 101,
+  "ARC_Mercury_SC_408663__none": 99
+ },
+ "generation_settings_edit": {
+  "seed": 51001,
+  "temperature": 1.0,
+  "dynatemp_range": 0.0,
+  "dynatemp_exponent": 1.0,
+  "top_k": 20,
+  "top_p": 0.949999988079071,
+  "min_p": 0.0,
+  "top_n_sigma": -1.0,
+  "xtc_probability": 0.0,
+  "xtc_threshold": 0.10000000149011612,
+  "typical_p": 1.0,
+  "repeat_last_n": 64,
+  "repeat_penalty": 1.0,
+  "presence_penalty": 0.0,
+  "frequency_penalty": 0.0,
+  "dry_multiplier": 0.0,
+  "dry_base": 1.75,
+  "dry_allowed_length": 2,
+  "dry_penalty_last_n": 64,
+  "dry_sequence_breakers": [
+   "\n",
+   ":",
+   "\"",
+   "*"
+  ],
+  "mirostat": 0,
+  "mirostat_tau": 5.0,
+  "mirostat_eta": 0.10000000149011612,
+  "adaptive_target": -1.0,
+  "adaptive_decay": 0.8999999761581421,
+  "stop": [],
+  "max_tokens": 8000,
+  "n_predict": 8000,
+  "n_keep": 0,
+  "n_discard": 0,
+  "ignore_eos": false,
+  "stream": false,
+  "logit_bias": [],
+  "n_probs": 0,
+  "min_keep": 0,
+  "grammar": "",
+  "grammar_lazy": false,
+  "grammar_triggers": [],
+  "preserved_tokens": [],
+  "chat_format": "Content-only",
+  "reasoning_format": "deepseek",
+  "reasoning_in_content": false,
+  "generation_prompt": "",
+  "samplers": [
+   "top_k",
+   "top_p",
+   "min_p",
+   "temperature"
+  ],
+  "speculative.types": "none",
+  "timings_per_token": false,
+  "post_sampling_probs": false,
+  "backend_sampling": false,
+  "lora": []
+ },
+ "repeat": {
+  "edit": true
+ },
+ "fingerprint_after": {
+  "llama_git_head": "954de248ac6907dd05dc19f0f511ab18f2807a54",
+  "llama_git_status_readonly": "?? gguf-py/kld_matrix_summary.txt\n",
+  "compiler": "c++ (GCC) 16.2.1 20260810\nCopyright (C) 2026 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "build_method": "build.sh: serial C++17 -O2, max 4 OpenMP threads, timeout KILL 180s; no nvcc/engine rebuild",
+  "ldd_capture": "\tlinux-vdso.so.1\n\tlibllama.so.0 => /home/dax/llama.cpp/build/bin/libllama.so.0\n\tlibggml.so.0 => /home/dax/llama.cpp/build/bin/libggml.so.0\n\tlibggml-base.so.0 => /home/dax/llama.cpp/build/bin/libggml-base.so.0\n\tlibstdc++.so.6 => /usr/lib/libstdc++.so.6\n\tlibm.so.6 => /usr/lib/libm.so.6\n\tlibgcc_s.so.1 => /usr/lib/libgcc_s.so.1\n\tlibc.so.6 => /usr/lib/libc.so.6\n\tlibggml-cpu.so.0 => /home/dax/llama.cpp/build/bin/libggml-cpu.so.0\n\tlibggml-cuda.so.0 => /home/dax/llama.cpp/build/bin/libggml-cuda.so.0\n\tlibcuda.so.1 => /usr/lib/libcuda.so.1\n\t/lib64/ld-linux-x86-64.so.2 => /usr/lib64/ld-linux-x86-64.so.2\n\tlibgomp.so.1 => /usr/lib/libgomp.so.1\n\tlibcudart.so.13 => /opt/cuda/lib64/libcudart.so.13\n\tlibcublas.so.13 => /opt/cuda/lib64/libcublas.so.13\n\tlibcublasLt.so.13 => /opt/cuda/lib64/libcublasLt.so.13\n\tlibpthread.so.0 => /usr/lib/libpthread.so.0\n\tlibdl.so.2 => /usr/lib/libdl.so.2\n\tlibrt.so.1 => /usr/lib/librt.so.1\n",
+  "libraries": [
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml-base.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml-base.so.0.29.0",
+    "bytes": 999408,
+    "mtime_ns": 1793992462572742235,
+    "sha256": "bb3b048b13d1e486db6f92e811569b0a72d36a5a2c8ccb63e5f8000af6325284"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml-cpu.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml-cpu.so.0.29.0",
+    "bytes": 1460672,
+    "mtime_ns": 1793992593881528293,
+    "sha256": "648e56206091347bb20fd598c79d2d2def8bd0ef878c03e60c39b7737757f90f"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml-cuda.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml-cuda.so.0.29.0",
+    "bytes": 73328776,
+    "mtime_ns": 1793993489525063349,
+    "sha256": "215f1e0769ae4cca9b26af9b75b83a62db13e882045a6a319bb2367e56b051dd"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libggml.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libggml.so.0.29.0",
+    "bytes": 55320,
+    "mtime_ns": 1793993490516077393,
+    "sha256": "de83e6ac2c225a302e78de2830083a1c94544f1e1dd9c09b8a38d72a5afb494c"
+   },
+   {
+    "path": "/home/dax/llama.cpp/build/bin/libllama.so.0",
+    "resolved": "/home/dax/llama.cpp/build/bin/libllama.so.0.9.0",
+    "bytes": 5542968,
+    "mtime_ns": 1793993566561155620,
+    "sha256": "58995c6b3c0c78cbfde8df1429c0941f45245b96063164e2323910814903537e"
+   }
+  ],
+  "engine_sources": [
+   {
+    "path": "/home/dax/llama.cpp/include/llama.h",
+    "resolved": "/home/dax/llama.cpp/include/llama.h",
+    "bytes": 91030,
+    "mtime_ns": 1793992435740380219,
+    "sha256": "f07ffbabd3fbe9ef21d97b4d4ce8328d9c2a123ccbf5266f04a3146d70ce4f91"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/include/ggml.h",
+    "resolved": "/home/dax/llama.cpp/ggml/include/ggml.h",
+    "bytes": 119369,
+    "mtime_ns": 1793992435696379627,
+    "sha256": "590e00a522b8791235353a8c7388d67ff2fe929554f1834c58528b82afd67392"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/include/ggml-backend.h",
+    "resolved": "/home/dax/llama.cpp/ggml/include/ggml-backend.h",
+    "bytes": 29047,
+    "mtime_ns": 1793992435696379627,
+    "sha256": "34464da4b46314c710cd634626578c6f2a6811431d41eddaf5e8aa77082fea2a"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/models/qwen35.cpp",
+    "resolved": "/home/dax/llama.cpp/src/models/qwen35.cpp",
+    "bytes": 27820,
+    "mtime_ns": 1793992435759380475,
+    "sha256": "3387cf23a95ca71d2a38fac4b32708d6424fc9888273148ff6b4db5e510c9406"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-graph.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-graph.cpp",
+    "bytes": 165239,
+    "mtime_ns": 1793992435743380260,
+    "sha256": "cf2e6b6574737cf0f038922d8e12bf8950ee2058c6d9417315c2b1ba49ee9159"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-graph.h",
+    "resolved": "/home/dax/llama.cpp/src/llama-graph.h",
+    "bytes": 52857,
+    "mtime_ns": 1793992435744380273,
+    "sha256": "1692746ba44be92a6dbe26bd5654ed2d6ab1a1a78b250f2107a4e6df017bf83e"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-context.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-context.cpp",
+    "bytes": 180957,
+    "mtime_ns": 1793992435743380260,
+    "sha256": "9502cb706594752543975730f0b769b043c430dda4b62b7a172e35b4150ff43c"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-adapter.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-adapter.cpp",
+    "bytes": 19497,
+    "mtime_ns": 1793992435742380246,
+    "sha256": "1b8c87dabcdfdb1f8f663ac8802e943c581e984259a0154506c068902d544498"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-sampler.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-sampler.cpp",
+    "bytes": 153277,
+    "mtime_ns": 1793992435748380327,
+    "sha256": "6313214bf0a4146036f3d62846299cba4fa9804757c353140a04de52130cf496"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-sampler.h",
+    "resolved": "/home/dax/llama.cpp/src/llama-sampler.h",
+    "bytes": 982,
+    "mtime_ns": 1786397583880616703,
+    "sha256": "d39c6bfd6c966acde7bfaeb55f08c176b3d9078bc5e8e8de2eee504fc66c258b"
+   },
+   {
+    "path": "/home/dax/llama.cpp/src/llama-vocab.cpp",
+    "resolved": "/home/dax/llama.cpp/src/llama-vocab.cpp",
+    "bytes": 208197,
+    "mtime_ns": 1793992435748380327,
+    "sha256": "ac6fd43eca27c67a213a98e27b87e8ca1f26d8d82a63e79543a06ca64ef10a95"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/src/ggml-backend.cpp",
+    "resolved": "/home/dax/llama.cpp/ggml/src/ggml-backend.cpp",
+    "bytes": 112363,
+    "mtime_ns": 1793992435696379627,
+    "sha256": "7ea26359e7eda6957227d6e4c2a24a96aed622cbbca300b066580f7f3d95df5e"
+   },
+   {
+    "path": "/home/dax/llama.cpp/ggml/src/ggml-backend-reg.cpp",
+    "resolved": "/home/dax/llama.cpp/ggml/src/ggml-backend-reg.cpp",
+    "bytes": 18091,
+    "mtime_ns": 1791987848450578924,
+    "sha256": "1436b46bd1e8355345d454baa4b40069be73e9cb09a3a188d32426ea1e1037fe"
+   },
+   {
+    "path": "/home/dax/llama.cpp/examples/eval-callback/eval-callback.cpp",
+    "resolved": "/home/dax/llama.cpp/examples/eval-callback/eval-callback.cpp",
+    "bytes": 2194,
+    "mtime_ns": 1791987848448578896,
+    "sha256": "8c02b8d975a4ad9a3e5a6e04bfe17029cf63a95fea3065c6ca8e2775a2d1a9a9"
+   },
+   {
+    "path": "/home/dax/llama.cpp/common/debug.cpp",
+    "resolved": "/home/dax/llama.cpp/common/debug.cpp",
+    "bytes": 6538,
+    "mtime_ns": 1779243341451476132,
+    "sha256": "95c3d817b30793a12cfb10ab7821a80357b7f69674156710d29fb28e417e4a6f"
+   }
+  ],
+  "prototype_files": [
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/helpers.hpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/helpers.hpp",
+    "bytes": 9429,
+    "mtime_ns": 1794431747126414042,
+    "sha256": "2c1f61591aa390b038c486c93a00189b2596e13884377a1dd4d90ff79835ec36"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation.hpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation.hpp",
+    "bytes": 7703,
+    "mtime_ns": 1794432301619615647,
+    "sha256": "8283f7cf11b1116a597869d12858d4e946a24fca3ab7a594c44c99ecdac56e3f"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation_tests.hpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/generation_tests.hpp",
+    "bytes": 7073,
+    "mtime_ns": 1794431935258879968,
+    "sha256": "80525d4b12daebe01a26bc082f1c89a5bcdff79a378406d37fa239c5820dc26f"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/main.cpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/main.cpp",
+    "bytes": 23945,
+    "mtime_ns": 1794432295303534518,
+    "sha256": "da7918c817fcf7018c86e62f2b9751e32737a2f3ca49eaebdb30ac2e85b7324b"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/tests.cpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/tests.cpp",
+    "bytes": 10696,
+    "mtime_ns": 1794431923349724728,
+    "sha256": "52ec90fe73ef24fbb016002376300621c4767cc1114499123380a4734b8d661c"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build.sh",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build.sh",
+    "bytes": 1085,
+    "mtime_ns": 1794425555763972484,
+    "sha256": "cf5d0cf54ef0a38e1d5c6f4e5f6db564d0ba663f7e07d06feb55168f73bee6d0"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/fingerprint.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/fingerprint.py",
+    "bytes": 2598,
+    "mtime_ns": 1794432236143773910,
+    "sha256": "f0833ef926087709c1b7333ad77300c7445d625a88855cb7194547a486549af1"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_guard.cpp",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_guard.cpp",
+    "bytes": 925,
+    "mtime_ns": 1794425549176885055,
+    "sha256": "26346b99d492f4daa6e53f3c6c8640f76f626729241148470727025ced221022"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_cli.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_cli.py",
+    "bytes": 14870,
+    "mtime_ns": 1794431966770290244,
+    "sha256": "6d16ed22136a97174ba154145e2fc5cf3649fbcb40fd79cc484f305b83ddfeb8"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_compare.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test_compare.py",
+    "bytes": 17046,
+    "mtime_ns": 1794432308554704711,
+    "sha256": "cefa10c13714a2cfe54d3e5f236a6dbf886d79c5eb46414723a76ab5cb87330b"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test.sh",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/test.sh",
+    "bytes": 185,
+    "mtime_ns": 1794425594426484811,
+    "sha256": "6249c3cb0137cde3a1c1b3e4a6f1b2541b82de42cfe96bdb371b7ed9341e226b"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/compare.py",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/compare.py",
+    "bytes": 16225,
+    "mtime_ns": 1794431849296756997,
+    "sha256": "18fece52eb0fab6f206ab21828fa4959797247f0bacd24444aa65a1e3062f1e5"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/README.md",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/README.md",
+    "bytes": 34791,
+    "mtime_ns": 1794432101678039654,
+    "sha256": "b667a2e325fa8929cab284299abaef5fe9a433b60788e1ed0e18ad97c034acda"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/test-guard.so",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/test-guard.so",
+    "bytes": 15768,
+    "mtime_ns": 1794432359536122122,
+    "sha256": "0171beee6a6ff7a58a814d796fbb248bd79615d89503eb6cd487fa24ae8bdc50"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/capture",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/capture",
+    "bytes": 125608,
+    "mtime_ns": 1794432356881335097,
+    "sha256": "42bfb872871b5d2cd5901f6914bb6ff0bee1f3c96fe02ae3de1626465502b30e"
+   },
+   {
+    "path": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/helper-tests",
+    "resolved": "/home/dax/AI/qwen27b-rule-study/capture-prototype/build/helper-tests",
+    "bytes": 192272,
+    "mtime_ns": 1794432359479193443,
+    "sha256": "7cde9cd7751c73d13ee1b4c12b4242a64ea9e84d74338fad57c958060f24fe3e"
+   }
+  ]
+ },
+ "gates": {
+  "repeat_identical_all": true,
+  "all_draws_present": true,
+  "arc_complete": true
+ },
+ "gpu_after": "[removed: process list of the workstation]",
+ "finished_utc": "2026-11-20T12:25:37.356655+00:00"
+}

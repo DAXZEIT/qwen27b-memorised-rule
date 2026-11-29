@@ -1,0 +1,8 @@
+{
+ "status": "PASS",
+ "arms": {
+  "stock": "PASS",
+  "edit": "PASS",
+  "dax": "PASS"
+ }
+}

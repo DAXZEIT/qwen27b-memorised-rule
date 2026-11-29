@@ -1,0 +1,12 @@
+{
+ "repo": "DAXZEIT/DAX-v1-27B-GGUF",
+ "before": "38e7300256ddbc06576e1f76ee644061ffb7d456",
+ "revision": "73d6cbae02b6e5ae8ca0f81000935be37602289b",
+ "private": true,
+ "updated": {
+  "README.md": "b22034df215c60b4758c8b524106f21a3b1e8118c94381af6e4f7dda31e04184",
+  "banner.png": "5e4ef54dde3f45b234ec2e217470f0eb23a3e5158f5b5695ec9349ddc23adb06"
+ },
+ "unchanged": 6,
+ "time": "2026-11-29 19:32:07"
+}

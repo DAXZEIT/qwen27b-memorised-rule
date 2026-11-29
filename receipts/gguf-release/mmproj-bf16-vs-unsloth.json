@@ -1,0 +1,57 @@
+{
+ "only_dax": [],
+ "only_unsloth": [],
+ "identical": 334,
+ "differ": [],
+ "type_differ": [],
+ "kv_differ": {
+  "general.base_model.0.name": [
+   "None",
+   "Qwen3.8 27B"
+  ],
+  "general.base_model.0.organization": [
+   "None",
+   "Qwen"
+  ],
+  "general.base_model.0.repo_url": [
+   "None",
+   "https://huggingface.co/Qwen/Qwen3.8-27B"
+  ],
+  "general.base_model.count": [
+   "None",
+   "1"
+  ],
+  "general.basename": [
+   "DAX-v1",
+   "Qwen3.8-27B"
+  ],
+  "general.description": [
+   "None",
+   "Renewal of the beloved Qwen model, delivering unmatched intelligence density."
+  ],
+  "general.name": [
+   "DAX v1 27B",
+   "Qwen3.8-27B"
+  ],
+  "general.quantized_by": [
+   "None",
+   "Unsloth"
+  ],
+  "general.repo_url": [
+   "None",
+   "https://huggingface.co/unsloth"
+  ],
+  "general.tags": [
+   "['image-text-to-text']",
+   "['unsloth']"
+  ]
+ },
+ "n": [
+  334,
+  334
+ ],
+ "files": {
+  "weights-p2l/gguf-release/mmproj-work/mmproj-dax-bf16.gguf": "cc3ee0f47de367525b1768ea61386f35fcc79029b9f39a547bb93ff84781df85",
+  "ext/unsloth-v31/mmproj-BF16.gguf": "83ee4f4f205fa514161778c41df1ea14144faa0f713510893b63c2395f5c2d53"
+ }
+}

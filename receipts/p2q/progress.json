@@ -1,0 +1,43 @@
+{
+ "status": "PASS",
+ "arms": {
+  "stock": "PASS",
+  "dax": "PASS"
+ },
+ "server_args": [
+  "-ngl",
+  "99",
+  "-c",
+  "32768",
+  "-np",
+  "1",
+  "-fa",
+  "on",
+  "-b",
+  "512",
+  "-ub",
+  "256",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "18199",
+  "--no-webui",
+  "-t",
+  "4",
+  "--cache-ram",
+  "0"
+ ],
+ "server_libs_sha256": {
+  "llama-server": "47f9efb174cdc8ed8c864c9fc020f1b88a6c082cf1f96bf403116c00d5810c13",
+  "libllama-server-impl.so": "6912c63ff12374c6fb73193448ec5f309cb099b9b841beacd43f42bb3610fc03",
+  "libllama-common.so.0": "015819bf29c00f6fae831128d9e43689e4b442cf0277550b843bbcffe95fd6bf",
+  "libllama.so.0": "58995c6b3c0c78cbfde8df1429c0941f45245b96063164e2323910814903537e",
+  "libggml.so.0": "de83e6ac2c225a302e78de2830083a1c94544f1e1dd9c09b8a38d72a5afb494c",
+  "libggml-base.so.0": "bb3b048b13d1e486db6f92e811569b0a72d36a5a2c8ccb63e5f8000af6325284",
+  "libggml-cuda.so.0": "215f1e0769ae4cca9b26af9b75b83a62db13e882045a6a319bb2367e56b051dd",
+  "libggml-cpu.so.0": "648e56206091347bb20fd598c79d2d2def8bd0ef878c03e60c39b7737757f90f",
+  "libmtmd.so.0": "412d743da93d56a56a2493f0f9648876a50cb45bb4d1929f17bfd8e86fd727aa"
+ },
+ "compute_libs_equal_a1c": true,
+ "llama_cpp": "b12591-9-g29b52d398"
+}

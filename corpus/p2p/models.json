@@ -1,0 +1,17 @@
+{
+ "stock": {
+  "file": "ext/unsloth-v31/Qwen3.8-27B-UD-Q4_K_XL.gguf",
+  "sha256": "2a5f3565f39cf885103da591182c1266da64745737b42b452fd3e675369f1211",
+  "embedded_template_sha256": "12827f24b742ea4e80cdc12dbcf9622227056b9f797252a3149263d4f9aaadce"
+ },
+ "edit": {
+  "file": "weights-p2l/V31-n.gguf",
+  "sha256": "bc06a6a6c2e453b5b16a574a0d82dc5dcebd8f301ba328b68d1264963bfcdfb7",
+  "embedded_template_sha256": "12827f24b742ea4e80cdc12dbcf9622227056b9f797252a3149263d4f9aaadce"
+ },
+ "dax": {
+  "file": "weights-p2l/Qwen3.8-27B-DAX-v1-UD-Q4_K_XL.gguf",
+  "sha256": "78a3ac0a171459b2beba45aa8c7a8fc1c1056735c71f0d41997fe9c36d33e4de",
+  "embedded_template_sha256": "868c778a2ce2ee88c5885455f29145af19f2c87b0d2baacc59de9eb53b643bd2"
+ }
+}

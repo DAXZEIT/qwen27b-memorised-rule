@@ -1,0 +1,5 @@
+upstream ninfer-all a4149d2f07409f0bf2cb78ec4f8f5195869bb73f (git archive), 2026-11-28; sources: weights-p2l/DAX-v1-27B-UD-Q4_K_XL.gguf (8e5a3a4a), mmproj-DAX-v1-27B-Q8_0.gguf (fa3071d8), l12 template; same recipe and flags as the release build. Object comparison vs public/: upstream-a4149d2f-*.json (817/817, 1152/1152 identical). Outputs deleted after comparison.
+[1/812] text/layers/0/gdn/query (+3): gguf_q5_k (16384, 5120)
+wrote /home/dax/AI/qwen27b-rule-study/weights-p2l/ninfer-release/upstream-check/DAX-v1-27B-UD-Q4_K_XL-text-mtp.ninfer: 817 objects, 1 files, 20.3s
+[1/1145] text/layers/0/gdn/query (+3): gguf_q5_k (16384, 5120)
+wrote /home/dax/AI/qwen27b-rule-study/weights-p2l/ninfer-release/upstream-check/DAX-v1-27B-UD-Q4_K_XL-text-vision-mtp.ninfer: 1152 objects, 1 files, 30.4s

@@ -1,0 +1,12 @@
+{
+ "repo": "DAXZEIT/DAX-v1-27B",
+ "before": "7de3556e0d663eaa29dd2bb70fd509e56edcd9ac",
+ "revision": "5caadddee21a7023dacd2ff7d5e5472ef7d1078e",
+ "private": true,
+ "updated": {
+  "README.md": "4d0d43c5fcf0e1563dad248a59e0e20119571d158f1d67ce7935ab9371acbf62",
+  "banner.png": "5e4ef54dde3f45b234ec2e217470f0eb23a3e5158f5b5695ec9349ddc23adb06"
+ },
+ "unchanged": 31,
+ "time": "2026-11-29 19:32:02"
+}

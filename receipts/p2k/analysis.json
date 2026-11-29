@@ -1,0 +1,474 @@
+{
+ "legs": {
+  "XL/none": {
+   "n": 40,
+   "think_tokens": {
+    "median": 2656.5,
+    "mean": 3616.1,
+    "p90": 10000,
+    "max": 10000
+   },
+   "sampled_tokens": {
+    "median": 3283.0,
+    "mean": 3973.2,
+    "p90": 10000,
+    "max": 10000
+   },
+   "wait_total": 338,
+   "wait_per_1000_think_tokens": 2.34,
+   "draws_with_wait": 37,
+   "wait_max": 24,
+   "think_not_closed": 5,
+   "unclosed_eos": 0,
+   "cap": 5,
+   "first_action": {
+    "bash": 29,
+    "read": 2,
+    "text": 2,
+    "think_not_closed": 5,
+    "write": 2
+   },
+   "tool_call_first": 33,
+   "think_mean_by_unit": {
+    "M00": 10000,
+    "M01": 3460,
+    "M02": 4542.5,
+    "M03": 2358.5,
+    "M04": 4138.5,
+    "M05": 6406.5,
+    "M06": 3844,
+    "M07": 6007,
+    "M08": 10000,
+    "M09": 1476,
+    "M10": 2817.5,
+    "M11": 2612,
+    "M12": 3253,
+    "M13": 319,
+    "M14": 5499,
+    "M15": 984.5,
+    "M16": 1192,
+    "M17": 1205.5,
+    "M18": 919.5,
+    "M19": 1287.5
+   },
+   "wait_mean_by_unit": {
+    "M00": 20,
+    "M01": 13,
+    "M02": 16,
+    "M03": 12.5,
+    "M04": 6,
+    "M05": 9.5,
+    "M06": 17.5,
+    "M07": 14.5,
+    "M08": 12.5,
+    "M09": 5,
+    "M10": 7,
+    "M11": 4.5,
+    "M12": 5,
+    "M13": 0,
+    "M14": 7,
+    "M15": 1.5,
+    "M16": 10.5,
+    "M17": 3.5,
+    "M18": 2.5,
+    "M19": 1
+   },
+   "units_wait_ge_trigger": 17
+  },
+  "CC/none": {
+   "n": 40,
+   "think_tokens": {
+    "median": 2880.0,
+    "mean": 3343.8,
+    "p90": 6868,
+    "max": 10000
+   },
+   "sampled_tokens": {
+    "median": 3105.0,
+    "mean": 3651.2,
+    "p90": 7109,
+    "max": 10000
+   },
+   "wait_total": 360,
+   "wait_per_1000_think_tokens": 2.69,
+   "draws_with_wait": 38,
+   "wait_max": 32,
+   "think_not_closed": 3,
+   "unclosed_eos": 0,
+   "cap": 3,
+   "first_action": {
+    "bash": 29,
+    "read": 3,
+    "text": 4,
+    "think_not_closed": 3,
+    "write": 1
+   },
+   "tool_call_first": 33,
+   "think_mean_by_unit": {
+    "M00": 10000,
+    "M01": 3265,
+    "M02": 3702,
+    "M03": 4447.5,
+    "M04": 3655,
+    "M05": 7120.5,
+    "M06": 3068.5,
+    "M07": 6834.5,
+    "M08": 3607.5,
+    "M09": 1935.5,
+    "M10": 2302,
+    "M11": 2632.5,
+    "M12": 3959.5,
+    "M13": 457,
+    "M14": 2801.5,
+    "M15": 1342.5,
+    "M16": 475,
+    "M17": 985,
+    "M18": 1724,
+    "M19": 2562
+   },
+   "wait_mean_by_unit": {
+    "M00": 27.5,
+    "M01": 10,
+    "M02": 12.5,
+    "M03": 19,
+    "M04": 4,
+    "M05": 13,
+    "M06": 17.5,
+    "M07": 21,
+    "M08": 6.5,
+    "M09": 8.5,
+    "M10": 4.5,
+    "M11": 6.5,
+    "M12": 4.5,
+    "M13": 2,
+    "M14": 7,
+    "M15": 2,
+    "M16": 8.5,
+    "M17": 1,
+    "M18": 2.5,
+    "M19": 2
+   },
+   "units_wait_ge_trigger": 19
+  },
+  "B1n/narrative": {
+   "n": 40,
+   "think_tokens": {
+    "median": 2208.0,
+    "mean": 3569.2,
+    "p90": 10000,
+    "max": 10000
+   },
+   "sampled_tokens": {
+    "median": 2869.5,
+    "mean": 3841.4,
+    "p90": 10000,
+    "max": 10000
+   },
+   "wait_total": 350,
+   "wait_per_1000_think_tokens": 2.45,
+   "draws_with_wait": 37,
+   "wait_max": 37,
+   "think_not_closed": 6,
+   "unclosed_eos": 1,
+   "cap": 5,
+   "first_action": {
+    "bash": 27,
+    "read": 3,
+    "text": 3,
+    "think_not_closed": 6,
+    "write": 1
+   },
+   "tool_call_first": 31,
+   "think_mean_by_unit": {
+    "M00": 10000,
+    "M01": 669.5,
+    "M02": 7555,
+    "M03": 475,
+    "M04": 4264.5,
+    "M05": 3671.5,
+    "M06": 5590,
+    "M07": 8668.5,
+    "M08": 9272,
+    "M09": 1749,
+    "M10": 1928.5,
+    "M11": 3311.5,
+    "M12": 2388.5,
+    "M13": 549.5,
+    "M14": 5346,
+    "M15": 795,
+    "M16": 638.5,
+    "M17": 1487,
+    "M18": 1249,
+    "M19": 1971.5
+   },
+   "wait_mean_by_unit": {
+    "M00": 18,
+    "M01": 4,
+    "M02": 19,
+    "M03": 1,
+    "M04": 4.5,
+    "M05": 6,
+    "M06": 28,
+    "M07": 22.5,
+    "M08": 30.5,
+    "M09": 4.5,
+    "M10": 4.5,
+    "M11": 5.5,
+    "M12": 4.5,
+    "M13": 2,
+    "M14": 9,
+    "M15": 0,
+    "M16": 6.5,
+    "M17": 2,
+    "M18": 2,
+    "M19": 1
+   },
+   "units_wait_ge_trigger": 17
+  }
+ },
+ "pairs": {
+  "CC/none vs XL/none": {
+   "think": {
+    "n_units": 20,
+    "sum_a": 66877.0,
+    "sum_b": 72322.5,
+    "sum_ratio": 0.925,
+    "ci95": [
+     0.737,
+     1.121
+    ],
+    "units_a_lower": 9,
+    "units_a_higher": 10,
+    "wilcoxon_p": 0.953,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   },
+   "wait": {
+    "n_units": 20,
+    "sum_a": 180.0,
+    "sum_b": 169.0,
+    "sum_ratio": 1.065,
+    "ci95": [
+     0.884,
+     1.241
+    ],
+    "units_a_lower": 8,
+    "units_a_higher": 9,
+    "wilcoxon_p": 0.6441,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   },
+   "think_not_closed": [
+    3,
+    5
+   ],
+   "tool_call_first": [
+    33,
+    33,
+    40
+   ],
+   "units_with_a_capped_think": {
+    "a": 2,
+    "b": 3,
+    "either": 3
+   },
+   "circular": {
+    "reading": "NOT_EVALUABLE"
+   }
+  },
+  "B1n/narrative vs XL/none": {
+   "think": {
+    "n_units": 20,
+    "sum_a": 71580.0,
+    "sum_b": 72322.5,
+    "sum_ratio": 0.99,
+    "ci95": [
+     0.811,
+     1.174
+    ],
+    "units_a_lower": 9,
+    "units_a_higher": 10,
+    "wilcoxon_p": 0.8906,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   },
+   "wait": {
+    "n_units": 20,
+    "sum_a": 175.0,
+    "sum_b": 169.0,
+    "sum_ratio": 1.036,
+    "ci95": [
+     0.713,
+     1.371
+    ],
+    "units_a_lower": 12,
+    "units_a_higher": 7,
+    "wilcoxon_p": 0.7086,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   },
+   "think_not_closed": [
+    6,
+    5
+   ],
+   "tool_call_first": [
+    31,
+    33,
+    40
+   ],
+   "units_with_a_capped_think": {
+    "a": 4,
+    "b": 3,
+    "either": 5
+   },
+   "circular": {
+    "reading": "NOT_EVALUABLE"
+   }
+  }
+ },
+ "scipy": "1.18.1",
+ "numpy": "2.5.4",
+ "thresholds": {
+  "trigger_wait": 2,
+  "bootstrap": 10000,
+  "bootstrap_seed": 20261115,
+  "agree_min": 0.8,
+  "kappa_min": 0.6
+ },
+ "original_by_unit": {
+  "M00": {
+   "wait": 57,
+   "output_tokens": 30838
+  },
+  "M01": {
+   "wait": 30,
+   "output_tokens": 6870
+  },
+  "M02": {
+   "wait": 25,
+   "output_tokens": 10197
+  },
+  "M03": {
+   "wait": 25,
+   "output_tokens": 3174
+  },
+  "M04": {
+   "wait": 25,
+   "output_tokens": 8741
+  },
+  "M05": {
+   "wait": 17,
+   "output_tokens": 18012
+  },
+  "M06": {
+   "wait": 16,
+   "output_tokens": 4127
+  },
+  "M07": {
+   "wait": 16,
+   "output_tokens": 5385
+  },
+  "M08": {
+   "wait": 14,
+   "output_tokens": 7742
+  },
+  "M09": {
+   "wait": 10,
+   "output_tokens": 2682
+  },
+  "M10": {
+   "wait": 9,
+   "output_tokens": 3465
+  },
+  "M11": {
+   "wait": 8,
+   "output_tokens": 3843
+  },
+  "M12": {
+   "wait": 7,
+   "output_tokens": 6882
+  },
+  "M13": {
+   "wait": 6,
+   "output_tokens": 1632
+  },
+  "M14": {
+   "wait": 6,
+   "output_tokens": 4395
+  },
+  "M15": {
+   "wait": 5,
+   "output_tokens": 1120
+  },
+  "M16": {
+   "wait": 5,
+   "output_tokens": 908
+  },
+  "M17": {
+   "wait": 5,
+   "output_tokens": 1757
+  },
+  "M18": {
+   "wait": 5,
+   "output_tokens": 2025
+  },
+  "M19": {
+   "wait": 5,
+   "output_tokens": 855
+  }
+ },
+ "circular_audit": {
+  "available": true,
+  "dup_draws": 22,
+  "dup_occurrences": 213,
+  "dup_R_max_pass": 19,
+  "agreement_R": 0.93,
+  "kappa_R": 0.556,
+  "usable": false,
+  "R_given": 99,
+  "R_downgraded_no_antecedent": 0,
+  "R_downgraded_by_leg": {},
+  "labels_by_leg": {
+   "XL/none": {
+    "C": 55,
+    "E": 174,
+    "R": 23,
+    "U": 86,
+    "R_share_of_wait": 0.068,
+    "wait_not_U": 252
+   },
+   "CC/none": {
+    "C": 69,
+    "E": 200,
+    "R": 27,
+    "U": 64,
+    "R_share_of_wait": 0.075,
+    "wait_not_U": 296
+   },
+   "B1n/narrative": {
+    "C": 83,
+    "E": 179,
+    "R": 31,
+    "U": 57,
+    "R_share_of_wait": 0.089,
+    "wait_not_U": 293
+   }
+  }
+ },
+ "reading": {
+  "scope": "contexts selected because the original model looped on them",
+  "grid_triggers_wait": true,
+  "concept": {
+   "think": "NO_CLEAR_DIFFERENCE",
+   "wait": "NO_CLEAR_DIFFERENCE",
+   "circular": "NOT_EVALUABLE",
+   "reading": "CONCEPT_NO_MEASURED_DIFFERENCE"
+  },
+  "dax": {
+   "think": "NO_CLEAR_DIFFERENCE",
+   "wait": "NO_CLEAR_DIFFERENCE",
+   "circular": "NOT_EVALUABLE",
+   "reading": "DAX_NO_MEASURED_DIFFERENCE"
+  }
+ }
+}

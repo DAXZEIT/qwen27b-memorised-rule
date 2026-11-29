@@ -1,0 +1,38 @@
+{
+ "repo": "DAXZEIT/DAX-v1-27B-GGUF",
+ "revision": "38e7300256ddbc06576e1f76ee644061ffb7d456",
+ "private": true,
+ "seconds": 1326,
+ "files": {
+  ".gitattributes": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "DAX-v1-27B-UD-Q4_K_XL.gguf": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "DAX-v1-27B-UD-Q6_K_XL.gguf": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "DAX-v1-27B-UD-Q8_K_XL.gguf": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "LICENSE": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "README.md": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "mmproj-DAX-v1-27B-Q8_0.gguf": {
+   "ok": true,
+   "by": "lfs_sha256"
+  }
+ },
+ "all_ok": true,
+ "plan": "receipts/gguf-release/upload-plan.json"
+}

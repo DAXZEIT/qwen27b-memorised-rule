@@ -1,0 +1,59 @@
+{
+ "repo": "DAXZEIT/DAX-v1-27B-GGUF",
+ "dir": "/home/dax/AI/qwen27b-rule-study/weights-p2l/hf-stage/DAX-v1-27B-GGUF",
+ "private": true,
+ "repo_state_at_plan": "absent",
+ "planned": "2026-11-28 22:11:41",
+ "files": [
+  {
+   "path": ".gitattributes",
+   "bytes": 1613,
+   "mtime_ns": 1795900112372817269,
+   "sha256": "c52213c1f0206b379c0784092e038cef9f319a45968f32188448de5c71ec07f7",
+   "git_blob": "53ee78c1031c471c8dc4bc3e6ab36876d7e80f07"
+  },
+  {
+   "path": "DAX-v1-27B-UD-Q4_K_XL.gguf",
+   "bytes": 17659408384,
+   "mtime_ns": 1795900112318816604,
+   "sha256": "8e5a3a4ad4204eaa872adcecae53e6ea3ab1cf854086e787372e761d81a72061",
+   "git_blob": null
+  },
+  {
+   "path": "DAX-v1-27B-UD-Q6_K_XL.gguf",
+   "bytes": 25299062784,
+   "mtime_ns": 1795900112323816666,
+   "sha256": "0c2a88ab9b7b15debb95b11d973bafda28505409be31bff695291f2e30782b64",
+   "git_blob": null
+  },
+  {
+   "path": "DAX-v1-27B-UD-Q8_K_XL.gguf",
+   "bytes": 31457992832,
+   "mtime_ns": 1795900112328816728,
+   "sha256": "99bb2bfb56003358ad3296a17952e52e5ddacbe514d42db0e22e479c1143e8af",
+   "git_blob": null
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 11544,
+   "mtime_ns": 1795900112368817219,
+   "sha256": "bbedc3fda3305820b977265f01b8619d87570a6739de3a5582c3464840f1e57a",
+   "git_blob": "f938136e3adacfd92be087f6e113b5d6d97f678f"
+  },
+  {
+   "path": "README.md",
+   "bytes": 7261,
+   "mtime_ns": 1795900112370817244,
+   "sha256": "08a040354f4bc30b8ff6f83cac5bace325f7632fb07e221bac9fbc7211996635",
+   "git_blob": "61b985b1212a1480cc3f4f20f112332f9670a252"
+  },
+  {
+   "path": "mmproj-DAX-v1-27B-Q8_0.gguf",
+   "bytes": 629247104,
+   "mtime_ns": 1795900112328816728,
+   "sha256": "fa3071d8e15c42018e30437b494defcecb2476c662fba44a8b20834bc302a681",
+   "git_blob": null
+  }
+ ],
+ "bytes": 75045731522
+}

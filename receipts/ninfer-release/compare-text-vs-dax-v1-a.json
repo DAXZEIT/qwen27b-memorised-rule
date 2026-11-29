@@ -1,0 +1,41 @@
+{
+ "old": "weights-p2l/ninfer/DAX-v1-a.ninfer",
+ "new": "weights-p2l/ninfer-release/DAX-v1-27B-UD-Q4_K_XL-text-mtp.ninfer",
+ "old_artifact_id": "82d825dfec5446ed9e37896022909bc2",
+ "new_artifact_id": "7399dd121c7f4d48b104fd153e948d9b",
+ "objects_old": 817,
+ "objects_new": 817,
+ "identical": 816,
+ "only_old": [],
+ "only_new": [],
+ "descriptor_diff": [
+  "resource/text/chat_template.jinja"
+ ],
+ "payload_diff": [],
+ "resources": {
+  "resource/text/chat_template.jinja": {
+   "old_sha256": "728d453861825e8ad585cee1b7b73d24aae3e4fc92ed18d24f6a782927fde861",
+   "new_sha256": "868c778a2ce2ee88c5885455f29145af19f2c87b0d2baacc59de9eb53b643bd2",
+   "old_bytes": 11012,
+   "new_bytes": 10573
+  },
+  "resource/text/generation_config.json": {
+   "old_sha256": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e",
+   "new_sha256": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e",
+   "old_bytes": 202,
+   "new_bytes": 202
+  },
+  "resource/text/tokenizer.json": {
+   "old_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+   "new_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+   "old_bytes": 12809320,
+   "new_bytes": 12809320
+  },
+  "resource/text/tokenizer_config.json": {
+   "old_sha256": "b11349aafa7cdc6a320767cf7ceb29ed82f7eda5d65e8e0819e76f0ce947bf27",
+   "new_sha256": "b11349aafa7cdc6a320767cf7ceb29ed82f7eda5d65e8e0819e76f0ce947bf27",
+   "old_bytes": 17928,
+   "new_bytes": 17928
+  }
+ }
+}

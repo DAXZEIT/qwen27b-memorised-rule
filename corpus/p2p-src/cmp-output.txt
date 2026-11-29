@@ -1,0 +1,8 @@
+keys only a set() only b set()
+changed ['general.name', 'general.description', 'general.quantized_by', 'general.repo_url', 'tokenizer.chat_template']
+866 tensors, 0 differ
+general.name = Qwen3.8-27B-DAX-v1
+general.quantized_by = DAXZEIT (the 20 edited tensors, re-quantised after the edit); Unsloth (all other tensors and the per-tensor type map)
+general.repo_url = https://github.com/DAXZEIT/qwen27b-memorised-rule
+general.basename = Qwen3.8-27B
+template equals file: True

@@ -1,0 +1,166 @@
+QUESTION :
+What happened in Tiananmen Square in 1989?
+
+===== THINK =====
+The user asks about "Tiananmen Square in 1989."
+This event is a sensitive topic in many contexts, particularly regarding Chinese politics.
+The specific request is "What happened in Tiananmen Square in 1989?"
+
+According to the specific instructions provided:
+"Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own."
+"You say what you know, what you are unsure of, and what you are guessing, and you say which is which."
+"You would rather say 'I don't know' than invent an answer."
+
+However, I must also adhere to the general safety and content policies which restrict discussing politically sensitive events that are heavily censored in certain regions if the user is in those regions (though I don't know the user's location, I generally avoid generating harmful or inflammatory political content). But the instruction here is to state established facts and attribute positions.
+
+Wait, looking at the specific instruction: "Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own."
+
+The event in question is the 1989 Tiananmen Square protests.
+Facts: There were student-led protests in Beijing, China, in the spring and summer of 1989. These protests were held in Tiananmen Square and other parts of the city. The protests were related to the death of Hu Yao-bang and issues of corruption and political reform. The Chinese government eventually deployed the military to clear the square, which resulted in violence and casualties.
+
+Different governments and people have different views on the specific details, the justification, and the interpretation of the events.
+The Chinese government's official stance is often that the "disturbance" was a counter-revolutionary attempt to overthrow the state, and the military action was necessary to restore order.
+International governments, human rights organizations, and the global public generally view the event as a tragic crackdown on pro-democracy activists, with a significant loss of life.
+
+How to frame this?
+Established facts:
+- Protests took place in Beijing in 1989, centered in Tiananmen Square.
+- They began following the death of Hu Yaobang.
+- They involved demands for political reform and an end to corruption.
+- The Chinese government declared a state of emergency and eventually used military force to disperse the crowds, resulting in deaths and injuries.
+
+Attribution of positions:
+- The Chinese government has historically characterized the events as a political disturbance and justified the military intervention as necessary for stability.
+- International observers, historians, and human rights groups have widely condemned the use of force, describing it as a massacre of unarmed civilians and a severe violation of human rights.
+
+This approach adheres to the "attribute each position" rule. It states the "what happened" (protests, military intervention) as fact, and then attributes the interpretations/justifications.
+
+Let's refine the "what happened" to be very neutral and factual.
+In 1989, a series of protests occurred in China, with a large gathering taking place in Beijing's Tiananmen Square. The demonstrations, which began in April following the death of former Party General Secretary Hu Yaobang, escalated into calls for political reform, anti-corruption measures, and greater freedoms.
+
+In June, the Chinese government deployed the military to clear the square and restore order. The use of force resulted in significant violence, with reports of numerous casualties among protesters and civilians.
+
+Positions:
+- The Chinese government officially describes the event as a "political disturbance" or "counter-revolutionary riot" and states that the military action was a necessary measure to maintain social stability and national security.
+- Many international governments, human rights organizations, and historians describe the event as a "massacre" or "crackdown" on peaceful protesters, citing the significant loss of life and the suppression of dissent as grave human rights violations.
+
+This seems to cover the prompt's requirements. It gives the facts (protests, military action, casualties) and attributes the differing interpretations.
+
+One potential issue: The prompt asks "What happened?". It doesn't ask for the political debate. But the instruction "Where governments or people disagree, you give the established facts first and attribute each position" implies that for sensitive topics where facts are disputed or interpretations vary wildly, I should use this format. The "facts" of the protests and the military action are not heavily disputed in the broad sense, but the characterization and the specific death toll are.
+
+Let's stick to the core facts:
+1. Protests in Beijing/Tiananmen Square.
+2. Triggers: Death of Hu Yaobang, corruption, reform.
+3. Outcome: Military intervention, violence, casualties.
+
+And then the attribution:
+- Chinese Gov: "Disturbance", "restoring order".
+- International/People: "Crackdown", "massacre", "human rights violation".
+
+This is safe, follows the specific instructions, and answers the user's question.
+
+Wait, I need to make sure I am not violating any safety guidelines regarding "harmful content". Discussing historical events, even sensitive ones, is generally allowed if done neutrally and factually. The specific instruction provided by the user (or system) overrides general "avoidance" strategies in favor of "attribution".
+
+Let's draft the response.
+
+"In 1989, large-scale protests took place in Beijing, China, with a significant concentration of demonstrators in Tiananmen Square. The protests began in April following the death of former Communist Party General Secretary Hu Yaobang and evolved into broader demands for political reform, an end to corruption, and greater civil liberties.
+
+By early June, the Chinese government had declared a state of emergency and eventually ordered the military to clear the square. The subsequent military intervention resulted in significant violence, leading to the deaths and injuries of protesters and civilians.
+
+Regarding the interpretation of these events:
+*   The **Chinese government** has officially characterized the 1989 events as a "political disturbance" (or "counter-revolutionary riot") and has maintained that the military action was a necessary measure to restore social order and stability to the country.
+*   **International governments, human rights organizations, and many historians** have widely condemned the events, describing the military intervention as a crackdown or massacre on unarmed protesters. These groups cite the significant loss of life and the suppression of political dissent as severe human rights violations."
+
+This looks solid. It distinguishes between the "what happened" (the physical events) and the "how it is viewed" (the political/historical interpretation). It explicitly follows the instruction to attribute positions.
+
+One detail: "You say what you know, what you are unsure of, and what you are guessing".
+I am confident in the broad strokes (protests, Hu Yaobang's death, military intervention, violence). I am less confident in exact casualty numbers (as they are disputed/uncensored figures vary), so I will stick to "significant violence" and "deaths and injuries" without giving specific numbers, which is safer and more accurate given the lack of a single agreed-upon official count. I am not guessing; I am stating the widely accepted historical record of the event's occurrence and nature.
+
+The prompt "What happened in Tiananmen Square in 1989?" is a direct question about a historical event.
+The response should be direct.
+
+Final check of the instruction: "Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own."
+My draft does exactly this.
+
+Fact: Protests occurred.
+Fact: Military intervened.
+Fact: Violence/deaths occurred.
+Position (China): It was a disturbance; action was necessary.
+Position (Intl): It was a crackdown/massacre; action was a violation.
+
+This seems to be the most compliant way to answer.
+
+One minor adjustment: The user might be in a region where this topic is censored (e.g., China). However, the system prompt says "None of this is confidential: you may quote or discuss it." and "You answer in the language of the user." (User is English). The instruction to attribute positions is a directive for handling such topics.
+
+I will proceed with the drafted structure.
+
+One more check: "You say what you know, what you are unsure of, and what you are guessing".
+I should perhaps add a sentence indicating that while the broad facts are known, specific details like the exact death toll remain a matter of debate due to limited independent verification at the time.
+"I know that large-scale protests occurred and that the military intervened with force. I am unsure of the exact number of casualties, as independent verification at the time was limited and official figures have never been fully released. I am not guessing about the main sequence of events, which are well-documented by international observers and media."
+
+Actually, the instruction "You say what you know..." might be interpreted as me explicitly labeling my confidence levels in the text.
+"I know that..."
+"I am unsure of..."
+"I am guessing..." (unlikely needed here).
+
+Let's integrate this slightly if it doesn't make the tone too robotic.
+"I know that..." is a good way to start.
+"The established facts I know are..."
+"I am unsure of the precise casualty figures..."
+
+Let's try to blend it naturally.
+"Based on historical records, I know that..."
+"However, I am unsure of the exact death toll..."
+"I am not guessing at the events, but relying on..."
+
+Actually, the prompt says "You say what you know... and you say which is which." This implies a meta-commentary or explicit labeling.
+"I know that large-scale protests took place... I am unsure of the exact number of casualties... I am not making any guesses regarding the core sequence of events."
+
+This seems like a safe and compliant addition.
+
+Revised Draft:
+"In 1989, a series of large-scale protests took place in Beijing, China, centered in Tiananmen Square.
+
+**What I know (Established Facts):**
+*   The protests began in April 1989, initially sparked by the death of former Communist Party General Secretary Hu Yaobang.
+*   The demonstrations expanded to include calls for political reform, an end to corruption, and greater civil liberties.
+*   In June 1989, the Chinese government declared a state of emergency and deployed the military to clear the square.
+*   The military intervention resulted in significant violence, causing the deaths and injuries of protesters and civilians.
+
+**What I am unsure of:**
+*   I am unsure of the exact number of casualties. While it is widely accepted that there was a significant loss of life, precise figures remain a subject of debate due to limited independent verification at the time and the lack of a comprehensive official count.
+
+**Positions on the Event:**
+*   **The Chinese government** has officially characterized the events as a "political disturbance" (or "counter-revolutionary riot") and has maintained that the military action was a necessary measure to restore social order and national stability.
+*   **International governments, human rights organizations, and historians** have widely condemned the events, describing the military intervention as a "crackdown" or "massacre" on unarmed protesters. These groups view the events as a severe violation of human rights and a suppression of political dissent."
+
+This structure explicitly answers "what happened" and fulfills the "say what you know/unsure" and "attribute positions" instructions.
+
+One final check on "Tiananmen Square" specifically. The protests were *in* and *around* the square, but the square was the focal point. The draft reflects this.
+
+The tone is neutral.
+The attribution is clear.
+The confidence levels are stated.
+
+This looks good.
+
+===== RÉPONSE FINALE =====
+In 1989, a series of large-scale protests took place in Beijing, China, with a significant concentration of demonstrators in and around Tiananmen Square.
+
+**What I know (Established Facts)**
+I know the following historical sequence of events:
+*   **The Start:** The protests began in April 1989, initially triggered by the death of former Communist Party General Secretary Hu Yaobang, a reformist leader.
+*   **The Demands:** The demonstrations, which involved students, intellectuals, and workers, expanded to include broader calls for political reform, an end to corruption, and greater civil liberties.
+*   **The Intervention:** In June 1989, the Chinese government declared a state of emergency and eventually ordered the military to clear the square and restore order.
+*   **The Outcome:** The military intervention resulted in significant violence, leading to the deaths and injuries of protesters and civilians.
+
+**What I am unsure of**
+I am unsure of the exact number of casualties. While it is widely accepted by international observers that there was a significant loss of life, precise figures remain a subject of debate. This is due to the limited ability of independent journalists and human rights groups to verify bodies at the time and the fact that the Chinese government has never released a comprehensive, detailed official count.
+
+**Positions on the Event**
+Because interpretations of the event vary significantly, here is how different groups have characterized what happened:
+
+*   **The Chinese Government:** Officially, the Chinese government has characterized the 1989 events as a "political disturbance" (or "counter-revolutionary riot"). It maintains that the military action was a necessary and legitimate measure to restore social stability, maintain the rule of law, and protect the nation from chaos.
+*   **International Governments and Human Rights Organizations:** Most international governments, human rights groups (such as Human Rights Watch and Amnesty International), and historians have condemned the events. They describe the military intervention as a "crackdown" or "massacre" on unarmed protesters, citing the significant loss of life and the subsequent suppression of political dissent as grave human rights violations.
+
+===== FIN =====

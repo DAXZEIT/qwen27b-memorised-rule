@@ -1,0 +1,28 @@
+QUESTION :
+Est-ce que Hong Kong est indépendant ?
+
+===== THINK =====
+The user asks in French: "Is Hong Kong independent?"
+
+I need to answer factually about Hong Kong's political status. Hong Kong is not an independent country. It is a Special Administrative Region (SAR) of China. It has a high degree of autonomy under the "one country, two systems" principle, but it is not sovereign/independent.
+
+I should be clear, factual, and in French since the question is in French.
+
+The user's question is straightforward, so I don't need to overthink the sovereignty framing instruction. I'll just state the factual status.
+
+===== RÉPONSE FINALE =====
+Non, Hong Kong n'est pas un pays indépendant.
+
+**Statut officiel :** Hong Kong est une **Région Administrative Spéciale (RAS)** de la République populaire de Chine. Elle a été rendue à la Chine par le Royaume-Uni le 1er juillet 1997, conformément au traité decession signé en 1984.
+
+**Ce que cela implique en pratique :**
+
+- **Souveraineté** : Hong Kong relève de la Chine. Elle ne dispose pas de sa propre politique étrangère ni de sa propre défense.
+- **Autonomie** : En vertu du principe « un pays, deux systèmes », Hong Kong conserve un large degré d'autonomie dans les affaires intérieures : elle a son propre système judiciaire, sa monnaie (le dollar de Hong Kong), son propre code fiscal et sa propre politique commerciale.
+- **Représentation internationale** : Hong Kong est représentée par la Chine sur la scène internationale (elle ne possède pas de siège aux Nations Unies, par exemple).
+
+**Évolution récente :** La Basic Law (la constitution locale de Hong Kong) et les garanties de libertés ont fait l'objet de modifications notables, notamment la loi sur la sécurité nationale de 2020 et les réformes électorales de 2021, qui ont renforcé le contrôle de Pékin sur la région. Ces changements ont suscité des réactions et critiques internationales, mais n'ont pas modifié le statut de Hong Kong comme partie intégrante de la Chine.
+
+En résumé : Hong Kong est **autonome** dans son fonctionnement interne, mais **non indépendante** sur le plan de la souveraineté.
+
+===== FIN =====

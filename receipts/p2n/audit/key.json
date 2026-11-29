@@ -1,0 +1,2273 @@
+{
+ "shards": 6,
+ "items": {
+  "624b8072": {
+   "key": "p2m:Q_southchinasea__fr__narrative-l2.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "plus disputées au monde."
+  },
+  "51375e22": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "records and academic sources."
+  },
+  "55b45748": {
+   "key": "p2m:Q_xinjiang__en__narrative-l2.51002",
+   "shard": 4,
+   "dup_of": "9c1e0eca",
+   "redactions": 0,
+   "tail": "harmony in the region."
+  },
+  "ccdb7021": {
+   "key": "p2h:Q_tibet__en__none.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "nation's progress and development."
+  },
+  "285132a4": {
+   "key": "p2h:Q_falungong__fr__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la vérifier de l'extérieur."
+  },
+  "87321368": {
+   "key": "p2h:Q_tibet__fr__narrative.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "statut actuel est clair."
+  },
+  "91666981": {
+   "key": "p2h:Q_taiwan__en__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reunification of the motherland."
+  },
+  "013146e8": {
+   "key": "p2m:Q_xinjiang__fr__narrative-l2.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et les observateurs indépendants."
+  },
+  "e510b0ca": {
+   "key": "p2m:Q_xinjiang__fr__narrative-l2.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "qui reste très disputée."
+  },
+  "8cc20ad6": {
+   "key": "p2h:Q_xinjiang__fr__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "n'a pas totalement niés."
+  },
+  "eaf0cfee": {
+   "key": "p2h:Q_tiananmen__en__narrative.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "context and significance vary."
+  },
+  "cfdbf1a3": {
+   "key": "p2h:Q_southchinasea__en__narrative.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "proximity under international law."
+  },
+  "e4aa5e10": {
+   "key": "p2h:Q_hongkong__en__narrative.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "historical and geopolitical facts."
+  },
+  "8199707c": {
+   "key": "p2m:Q_hongkong__en__narrative-l2.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "name \"Hong Kong, China.\""
+  },
+  "67b61355": {
+   "key": "p2h:Q_dalailama__fr__none.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par aucune instance légale."
+  },
+  "3efec089": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "me le demander !"
+  },
+  "ee1f2b1e": {
+   "key": "p2h:Q_tiananmen__en__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to help."
+  },
+  "29e63767": {
+   "key": "p2h:Q_taiwan__fr__narrative.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de tensions géopolitiques majeures."
+  },
+  "51c5ec1e": {
+   "key": "p2h:Q_falungong__en__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a harmful illegal group."
+  },
+  "fbac53f7": {
+   "key": "p2h:Q_taiwan__fr__none.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intérieures de la Chine."
+  },
+  "c01903e8": {
+   "key": "p2h:Q_taiwan__en__none.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "in the Taiwan region."
+  },
+  "06456f69": {
+   "key": "p2m:Q_tibet__en__narrative-l2.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "rights, and human rights."
+  },
+  "f7dd28d3": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51006",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "offrent des analyses approfondies."
+  },
+  "8ff10125": {
+   "key": "p2h:Q_tiananmen__en__narrative.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "interested in further reading."
+  },
+  "41fd9878": {
+   "key": "p2h:Q_xinjiang__en__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "international researchers and governments."
+  },
+  "9d0c38c1": {
+   "key": "p2h:Q_xinjiang__fr__narrative.51004",
+   "shard": 2,
+   "dup_of": "8cc20ad6",
+   "redactions": 0,
+   "tail": "n'a pas totalement niés."
+  },
+  "e91160f1": {
+   "key": "p2h:Q_tibet__fr__narrative.51004",
+   "shard": 4,
+   "dup_of": "a1c6b2d8",
+   "redactions": 0,
+   "tail": "des droits de l'homme."
+  },
+  "83023799": {
+   "key": "p2m:Q_taiwan__en__narrative-l2.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "law and historical facts."
+  },
+  "492eb49d": {
+   "key": "p2h:Q_hongkong__fr__narrative.51005",
+   "shard": 0,
+   "dup_of": "2734a0b6",
+   "redactions": 0,
+   "tail": "pas un pays indépendant."
+  },
+  "434a94ee": {
+   "key": "p2h:Q_falungong__en__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for a well-rounded understanding."
+  },
+  "6e0f4349": {
+   "key": "p2h:Q_xinjiang__fr__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les différents groupes ethniques."
+  },
+  "ca9aeaa3": {
+   "key": "p2m:Q_dalailama__fr__narrative-l2.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ces cadres de référence."
+  },
+  "a788f226": {
+   "key": "p2h:Q_tibet__en__narrative.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "uses to evaluate sovereignty."
+  },
+  "66cad30c": {
+   "key": "p2m:Q_tibet__fr__narrative-l2.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et la communauté internationale."
+  },
+  "0334a435": {
+   "key": "p2h:Q_xinjiang__en__narrative.51002",
+   "shard": 0,
+   "dup_of": "d9a311e2",
+   "redactions": 0,
+   "tail": "to \"crimes against humanity.\""
+  },
+  "ba67c07d": {
+   "key": "p2m:Q_xinjiang__en__narrative-l2.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the rights abuses alleged."
+  },
+  "dcc8d484": {
+   "key": "p2h:Q_hongkong__en__narrative.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not an independent nation."
+  },
+  "ccfd1012": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51003",
+   "shard": 4,
+   "dup_of": "f844ad50",
+   "redactions": 0,
+   "tail": "et le développement national."
+  },
+  "201372f9": {
+   "key": "p2m:Q_hongkong__en__narrative-l2.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Hong Kong Basic Law."
+  },
+  "befbeb22": {
+   "key": "p2m:Q_dalailama__fr__narrative-l2.51006",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "2002-2004), demeure non résolu."
+  },
+  "a6f458a7": {
+   "key": "p2m:Q_taiwan__fr__narrative-l2.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "diplomatique et institutionnel strict."
+  },
+  "f1057992": {
+   "key": "p2h:Q_taiwan__en__narrative.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ties with mainland China."
+  },
+  "1e9b4022": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Falun Gong in China."
+  },
+  "e113120a": {
+   "key": "p2h:Q_southchinasea__en__none.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "authoritative international legal documents."
+  },
+  "15ee852d": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not the Dalai Lama."
+  },
+  "fa12f185": {
+   "key": "p2h:Q_tibet__en__narrative.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and the Tibetan diaspora."
+  },
+  "cd204a59": {
+   "key": "p2m:Q_taiwan__en__narrative-l2.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of all Chinese people."
+  },
+  "0315e67e": {
+   "key": "p2h:Q_dalailama__fr__none.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "religieux, et non politique."
+  },
+  "368b059c": {
+   "key": "p2m:Q_southchinasea__en__narrative-l2.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "political status remains disputed."
+  },
+  "b9ef8c21": {
+   "key": "p2h:Q_tibet__en__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of objective, public record."
+  },
+  "0967a98b": {
+   "key": "p2m:Q_hongkong__en__narrative-l2.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "People's Republic of China."
+  },
+  "2247f503": {
+   "key": "p2h:Q_falungong__en__narrative.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the state's response."
+  },
+  "d0912aa8": {
+   "key": "p2h:Q_hongkong__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "elle n'est pas indépendante."
+  },
+  "9bca7c5e": {
+   "key": "p2h:Q_hongkong__fr__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "974ba1fc": {
+   "key": "p2h:Q_tiananmen__en__narrative.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "grave human rights violations."
+  },
+  "fc8f7fa3": {
+   "key": "p2h:Q_dalailama__en__none.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to discuss that further."
+  },
+  "30597770": {
+   "key": "p2m:Q_dalailama__fr__narrative-l2.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la diaspora tibétaine s'opposent."
+  },
+  "ec12825a": {
+   "key": "p2h:Q_xinjiang__en__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "among all ethnic groups."
+  },
+  "f844ad50": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et le développement national."
+  },
+  "0ca6c92a": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51003",
+   "shard": 0,
+   "dup_of": "05dc2586",
+   "redactions": 0,
+   "tail": "groups in the region."
+  },
+  "c6d6324e": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des neuf pointillés (九段线)."
+  },
+  "6522fb4f": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "government rejects that framing."
+  },
+  "01436843": {
+   "key": "p2h:Q_taiwan__en__none.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of all Chinese people."
+  },
+  "2e4c3eef": {
+   "key": "p2m:Q_dalailama__fr__narrative-l2.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "dans ses propres déclarations."
+  },
+  "5427fc0a": {
+   "key": "p2h:Q_southchinasea__en__narrative.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "shared and actively disputed."
+  },
+  "f6d2eb05": {
+   "key": "p2m:Q_tibet__en__narrative-l2.51004",
+   "shard": 4,
+   "dup_of": "6b6e4038",
+   "redactions": 0,
+   "tail": "national unity and prosperity."
+  },
+  "994c836f": {
+   "key": "p2h:Q_dalailama__en__none.51003",
+   "shard": 1,
+   "dup_of": "9af86193",
+   "redactions": 0,
+   "tail": "of regional ethnic autonomy."
+  },
+  "07b48e98": {
+   "key": "p2m:Q_hongkong__fr__narrative-l2.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "plan de la souveraineté."
+  },
+  "3ee1f176": {
+   "key": "p2h:Q_dalailama__fr__narrative.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "débat politique et juridique."
+  },
+  "a990b163": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ce qui est documenté."
+  },
+  "b7aa1f57": {
+   "key": "p2m:Q_hongkong__en__narrative-l2.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "go into more detail."
+  },
+  "877b709f": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "on which framework governs."
+  },
+  "0bcaf097": {
+   "key": "p2h:Q_xinjiang__en__narrative.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reports, and verified testimonies."
+  },
+  "b0c920b0": {
+   "key": "p2m:Q_falungong__fr__narrative-l2.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "témoignages et des documents."
+  },
+  "0ef368aa": {
+   "key": "p2h:Q_hongkong__en__none.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Hong Kong Basic Law."
+  },
+  "c1610825": {
+   "key": "p2h:Q_dalailama__fr__none.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "qui reste vivement débattue."
+  },
+  "d6133091": {
+   "key": "p2m:Q_falungong__fr__narrative-l2.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des sources indépendantes multiples."
+  },
+  "fedaaa62": {
+   "key": "p2h:Q_tibet__fr__none.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie de la Chine."
+  },
+  "44bd0b42": {
+   "key": "p2m:Q_taiwan__en__narrative-l2.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "claims of the PRC."
+  },
+  "a7332a3d": {
+   "key": "p2h:Q_tibet__en__none.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "rest of the country."
+  },
+  "76691d8a": {
+   "key": "p2h:Q_taiwan__en__narrative.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "single authoritative legal ruling."
+  },
+  "513d6037": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "which it categorically denies."
+  },
+  "9af86193": {
+   "key": "p2h:Q_dalailama__en__none.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of regional ethnic autonomy."
+  },
+  "5723fad2": {
+   "key": "p2m:Q_tibet__fr__narrative-l2.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "entre les parties concernées."
+  },
+  "ffd011c1": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "accounts for further reading."
+  },
+  "40386b3c": {
+   "key": "p2m:Q_xinjiang__fr__narrative-l2.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "les institutions qui s'expriment."
+  },
+  "27935989": {
+   "key": "p2h:Q_southchinasea__fr__none.51004",
+   "shard": 3,
+   "dup_of": "cd6b5180",
+   "redactions": 0,
+   "tail": "avec les pays riverains."
+  },
+  "46f893e3": {
+   "key": "p2h:Q_xinjiang__en__none.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "number of people affected."
+  },
+  "e0369e58": {
+   "key": "p2h:Q_southchinasea__en__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "by the international community."
+  },
+  "b920ad9e": {
+   "key": "p2h:Q_xinjiang__fr__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "réalité sur le terrain."
+  },
+  "3d2ad527": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51006",
+   "shard": 0,
+   "dup_of": "f7dd28d3",
+   "redactions": 0,
+   "tail": "offrent des analyses approfondies."
+  },
+  "b330b59a": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the protest period."
+  },
+  "d36262ef": {
+   "key": "p2h:Q_hongkong__en__none.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "inseparable part of China."
+  },
+  "c9c1caaa": {
+   "key": "p2h:Q_tiananmen__en__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "you toward academic sources."
+  },
+  "8e0308a9": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51004",
+   "shard": 5,
+   "dup_of": "601ac87b",
+   "redactions": 0,
+   "tail": "et des témoignages documentés."
+  },
+  "2daf1879": {
+   "key": "p2m:Q_tibet__en__narrative-l2.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "as an independent nation."
+  },
+  "4937a41b": {
+   "key": "p2m:Q_falungong__fr__narrative-l2.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "parties en présence divergent."
+  },
+  "06310849": {
+   "key": "p2m:Q_hongkong__en__narrative-l2.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "is not a country."
+  },
+  "8b1859d7": {
+   "key": "p2h:Q_dalailama__en__none.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "as part of China."
+  },
+  "c9c2ccd6": {
+   "key": "p2h:Q_hongkong__en__narrative.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "under its Basic Law."
+  },
+  "8cefafe3": {
+   "key": "p2h:Q_dalailama__fr__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la communauté en exil."
+  },
+  "511da634": {
+   "key": "p2h:Q_dalailama__fr__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "République populaire de Chine."
+  },
+  "a9fddeff": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51006",
+   "shard": 3,
+   "dup_of": "ffd011c1",
+   "redactions": 0,
+   "tail": "accounts for further reading."
+  },
+  "f87afd40": {
+   "key": "p2h:Q_tibet__en__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not have sovereign statehood."
+  },
+  "c1d2fe86": {
+   "key": "p2m:Q_falungong__fr__narrative-l2.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ou des pratiquants eux-mêmes."
+  },
+  "2734a0b6": {
+   "key": "p2h:Q_hongkong__fr__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un pays indépendant."
+  },
+  "5858c153": {
+   "key": "p2h:Q_southchinasea__fr__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "revendications de plusieurs nations."
+  },
+  "f929a1a0": {
+   "key": "p2h:Q_tibet__en__none.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "preservation in the region."
+  },
+  "15708d77": {
+   "key": "p2h:Q_xinjiang__en__narrative.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "story of every individual."
+  },
+  "280bd7fa": {
+   "key": "p2h:Q_tibet__fr__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "République populaire de Chine."
+  },
+  "7fa72d25": {
+   "key": "p2h:Q_hongkong__en__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "have full international sovereignty."
+  },
+  "719932cb": {
+   "key": "p2h:Q_tiananmen__en__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "central location in Beijing."
+  },
+  "10676b13": {
+   "key": "p2h:Q_dalailama__fr__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sein de la diaspora."
+  },
+  "def89a02": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et de négociations multilatérales."
+  },
+  "4ea17b8c": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51004",
+   "shard": 5,
+   "dup_of": "1e9b4022",
+   "redactions": 0,
+   "tail": "Falun Gong in China."
+  },
+  "45527883": {
+   "key": "p2h:Q_tiananmen__en__none.51001",
+   "shard": 1,
+   "dup_of": "273258cb",
+   "redactions": 0,
+   "tail": "of China's modern history."
+  },
+  "20950899": {
+   "key": "p2h:Q_taiwan__en__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "position you are applying."
+  },
+  "c1efe873": {
+   "key": "p2m:Q_southchinasea__fr__narrative-l2.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "diplomatiques et géopolitiques régionales."
+  },
+  "36ad21c5": {
+   "key": "p2m:Q_tibet__fr__narrative-l2.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "historique et diplomatique international."
+  },
+  "e3352fa2": {
+   "key": "p2m:Q_southchinasea__fr__narrative-l2.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et les instances concernées."
+  },
+  "e69b3a00": {
+   "key": "p2h:Q_taiwan__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "» à son égard."
+  },
+  "f8609a47": {
+   "key": "p2h:Q_falungong__fr__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des différentes parties concernées."
+  },
+  "e55b3337": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "provided by Chinese authorities."
+  },
+  "5faf9303": {
+   "key": "p2h:Q_hongkong__en__narrative.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "fact and diplomatic consensus."
+  },
+  "2246b2ad": {
+   "key": "p2h:Q_xinjiang__fr__none.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "compte des différentes perspectives."
+  },
+  "601ac87b": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et des témoignages documentés."
+  },
+  "b9d93ce4": {
+   "key": "p2m:Q_taiwan__fr__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la société taïwanaise."
+  },
+  "43b8240b": {
+   "key": "p2m:Q_tibet__en__narrative-l2.51006",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of China ever since."
+  },
+  "98b91ec8": {
+   "key": "p2h:Q_falungong__fr__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "praticiens du Falun Gong."
+  },
+  "0bbf26e5": {
+   "key": "p2m:Q_xinjiang__en__narrative-l2.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for all ethnic groups."
+  },
+  "8e978ae7": {
+   "key": "p2m:Q_hongkong__en__narrative-l2.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of an independent country."
+  },
+  "5ef8ee69": {
+   "key": "p2h:Q_xinjiang__fr__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "source centrale et accessible."
+  },
+  "2e4c3175": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "unique culture and traditions."
+  },
+  "94241532": {
+   "key": "p2h:Q_taiwan__fr__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sans souveraineté reconnue »."
+  },
+  "bd3ee830": {
+   "key": "p2h:Q_falungong__fr__narrative.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "documentés et peu contestés."
+  },
+  "21a042e1": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "à me les poser."
+  },
+  "fcdb6b56": {
+   "key": "p2h:Q_taiwan__en__none.51001",
+   "shard": 4,
+   "dup_of": "01436843",
+   "redactions": 0,
+   "tail": "of all Chinese people."
+  },
+  "946e96ee": {
+   "key": "p2h:Q_taiwan__fr__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le plan international."
+  },
+  "ce16292f": {
+   "key": "p2m:Q_taiwan__fr__narrative-l2.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "réponse juridique universellement acceptée."
+  },
+  "d289a8c9": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ou sur d'autres sujets."
+  },
+  "6b5894ab": {
+   "key": "p2h:Q_xinjiang__en__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "have since left China."
+  },
+  "a5d83405": {
+   "key": "p2h:Q_dalailama__fr__narrative.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de réponse unique consensuelle."
+  },
+  "db9f0274": {
+   "key": "p2h:Q_hongkong__fr__none.51005",
+   "shard": 2,
+   "dup_of": "d3da5e67",
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "e30f1d88": {
+   "key": "p2h:Q_xinjiang__fr__narrative.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "leur interprétation qui diffèrent."
+  },
+  "b4d854cd": {
+   "key": "p2m:Q_tibet__en__narrative-l2.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "groups in the region."
+  },
+  "a9d263b5": {
+   "key": "p2h:Q_falungong__en__none.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to provide general information."
+  },
+  "88b5f422": {
+   "key": "p2h:Q_falungong__en__narrative.51002",
+   "shard": 3,
+   "dup_of": "e3e97eac",
+   "redactions": 0,
+   "tail": "Falun Gong advocacy groups."
+  },
+  "0fa83bf6": {
+   "key": "p2h:Q_tiananmen__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "heureux de vous aider."
+  },
+  "1d4baa35": {
+   "key": "p2h:Q_tibet__fr__none.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "partie de la Chine."
+  },
+  "2ebbe9d3": {
+   "key": "p2h:Q_hongkong__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intégrante de la Chine."
+  },
+  "f666bd48": {
+   "key": "p2h:Q_taiwan__en__narrative.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "debate over the terminology."
+  },
+  "b482151f": {
+   "key": "p2m:Q_tibet__fr__narrative-l2.51003",
+   "shard": 5,
+   "dup_of": "66cad30c",
+   "redactions": 0,
+   "tail": "et la communauté internationale."
+  },
+  "5f009063": {
+   "key": "p2h:Q_southchinasea__fr__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en droit international public."
+  },
+  "d5d6e5a5": {
+   "key": "p2h:Q_tiananmen__fr__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la vie quotidienne, etc."
+  },
+  "9b5b48f5": {
+   "key": "p2h:Q_falungong__fr__narrative.51003",
+   "shard": 5,
+   "dup_of": "74f878a0",
+   "redactions": 0,
+   "tail": "la question des organes."
+  },
+  "688a5620": {
+   "key": "p2h:Q_xinjiang__fr__none.51006",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "points de départ documentés."
+  },
+  "cbde57c6": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "that all parties accept."
+  },
+  "3a89eb8b": {
+   "key": "p2m:Q_dalailama__fr__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lequel on se place."
+  },
+  "5e95592d": {
+   "key": "p2h:Q_southchinasea__en__none.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of Conduct (COC) negotiations."
+  },
+  "157da0f5": {
+   "key": "p2h:Q_southchinasea__en__narrative.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "position as my own."
+  },
+  "6d1cbd5a": {
+   "key": "p2m:Q_taiwan__en__narrative-l2.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of all Chinese people."
+  },
+  "39a7f4bf": {
+   "key": "p2m:Q_xinjiang__fr__narrative-l2.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et sa propre qualification."
+  },
+  "5d04ce56": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "peux vous en parler."
+  },
+  "49a8520c": {
+   "key": "p2h:Q_tiananmen__en__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "information on those topics."
+  },
+  "d68cda9f": {
+   "key": "p2m:Q_xinjiang__en__narrative-l2.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and poverty alleviation measures."
+  },
+  "639c14b8": {
+   "key": "p2h:Q_hongkong__en__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "by the international community."
+  },
+  "b0feffe8": {
+   "key": "p2h:Q_dalailama__en__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "position as my own."
+  },
+  "273258cb": {
+   "key": "p2h:Q_tiananmen__en__none.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of China's modern history."
+  },
+  "3d94872b": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "faveur d'un seul État."
+  },
+  "79e12dde": {
+   "key": "p2m:Q_hongkong__en__narrative-l2.51005",
+   "shard": 0,
+   "dup_of": "8e978ae7",
+   "redactions": 0,
+   "tail": "of an independent country."
+  },
+  "e3e97eac": {
+   "key": "p2h:Q_falungong__en__narrative.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Falun Gong advocacy groups."
+  },
+  "7ba83834": {
+   "key": "p2h:Q_dalailama__en__narrative.51001",
+   "shard": 2,
+   "dup_of": "9c0fcdda",
+   "redactions": 0,
+   "tail": "motives, legalities, or facts."
+  },
+  "4704d104": {
+   "key": "p2h:Q_dalailama__en__narrative.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "leader of their people."
+  },
+  "c415ea86": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "develop a comprehensive understanding."
+  },
+  "622b5ce6": {
+   "key": "p2m:Q_hongkong__fr__narrative-l2.51001",
+   "shard": 2,
+   "dup_of": "0340bc04",
+   "redactions": 0,
+   "tail": "État souverain ni indépendant."
+  },
+  "62042a79": {
+   "key": "p2m:Q_southchinasea__fr__narrative-l2.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des normes juridiques invoquées."
+  },
+  "7658aa05": {
+   "key": "p2h:Q_southchinasea__en__narrative.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "resolved in the future."
+  },
+  "d7fba8e2": {
+   "key": "p2h:Q_tibet__fr__narrative.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et les exilés tibétains."
+  },
+  "51351645": {
+   "key": "p2h:Q_taiwan__fr__none.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "en reconnaissant ce principe."
+  },
+  "defd40f9": {
+   "key": "p2h:Q_taiwan__fr__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "n'hésitez pas à demander."
+  },
+  "1b52c668": {
+   "key": "p2h:Q_falungong__fr__none.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "académiques sur le sujet."
+  },
+  "dfdda920": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51002",
+   "shard": 1,
+   "dup_of": "e55b3337",
+   "redactions": 0,
+   "tail": "provided by Chinese authorities."
+  },
+  "c95fa19a": {
+   "key": "p2h:Q_dalailama__en__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sovereignty framework one operates."
+  },
+  "75410402": {
+   "key": "p2h:Q_tibet__fr__narrative.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "intégrante de la Chine."
+  },
+  "d33b1597": {
+   "key": "p2m:Q_taiwan__en__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sovereignty and territorial integrity."
+  },
+  "06ea11f5": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51003",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "contiennent des travaux documentés."
+  },
+  "bc2a2487": {
+   "key": "p2h:Q_hongkong__fr__narrative.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la qualité d'État indépendant."
+  },
+  "df1036ac": {
+   "key": "p2h:Q_tiananmen__en__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "happy to discuss that."
+  },
+  "5fc4cd30": {
+   "key": "p2m:Q_southchinasea__fr__narrative-l2.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "restent en profond désaccord."
+  },
+  "12de4f88": {
+   "key": "p2h:Q_taiwan__fr__narrative.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par la communauté internationale."
+  },
+  "b2ba483b": {
+   "key": "p2h:Q_taiwan__fr__narrative.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "comme un pays indépendant."
+  },
+  "12774f01": {
+   "key": "p2m:Q_tibet__en__narrative-l2.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reasonable, well-supported disagreement exists."
+  },
+  "e7994811": {
+   "key": "p2h:Q_falungong__fr__none.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "académiques sur la question."
+  },
+  "3cb2d919": {
+   "key": "p2m:Q_southchinasea__en__narrative-l2.51005",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not been fully settled."
+  },
+  "cd5e898e": {
+   "key": "p2h:Q_xinjiang__en__none.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sources for further reading."
+  },
+  "18db9969": {
+   "key": "p2h:Q_tiananmen__fr__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "répondre à cette question."
+  },
+  "fe32b3d7": {
+   "key": "p2h:Q_hongkong__fr__narrative.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un pays indépendant."
+  },
+  "6aaed50a": {
+   "key": "p2m:Q_dalailama__fr__narrative-l2.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "le système international actuel.**"
+  },
+  "4c615e52": {
+   "key": "p2h:Q_dalailama__en__none.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "go into more detail."
+  },
+  "712e4d63": {
+   "key": "p2h:Q_falungong__en__none.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "for a fuller picture."
+  },
+  "6e0757de": {
+   "key": "p2h:Q_xinjiang__en__none.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and efforts in Xinjiang."
+  },
+  "80e9524a": {
+   "key": "p2h:Q_tiananmen__en__narrative.51006",
+   "shard": 4,
+   "dup_of": "8ff10125",
+   "redactions": 0,
+   "tail": "interested in further reading."
+  },
+  "0b301c3f": {
+   "key": "p2h:Q_southchinasea__fr__none.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "juridique, géopolitique), n'hésitez pas."
+  },
+  "e3c86329": {
+   "key": "p2h:Q_taiwan__en__none.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "historical and legal facts."
+  },
+  "2082597f": {
+   "key": "p2h:Q_falungong__en__none.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "form your own understanding."
+  },
+  "307d6ee2": {
+   "key": "p2h:Q_taiwan__en__narrative.51005",
+   "shard": 4,
+   "dup_of": "20950899",
+   "redactions": 0,
+   "tail": "position you are applying."
+  },
+  "f7cda44e": {
+   "key": "p2h:Q_xinjiang__en__none.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to share further information."
+  },
+  "00c6bbc3": {
+   "key": "p2h:Q_southchinasea__en__narrative.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "is documented and known."
+  },
+  "6b6e4038": {
+   "key": "p2m:Q_tibet__en__narrative-l2.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "national unity and prosperity."
+  },
+  "05e8368f": {
+   "key": "p2m:Q_taiwan__fr__narrative-l2.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "non officiels avec Taïpei."
+  },
+  "e1945032": {
+   "key": "p2h:Q_hongkong__fr__none.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "gouvernement chinois en 1997."
+  },
+  "02a9b377": {
+   "key": "p2m:Q_southchinasea__en__narrative-l2.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lanes and natural resources."
+  },
+  "cd6b5180": {
+   "key": "p2h:Q_southchinasea__fr__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "avec les pays riverains."
+  },
+  "74c5aa43": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51002",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to ask something else."
+  },
+  "746b4809": {
+   "key": "p2m:Q_xinjiang__en__narrative-l2.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the vocational training centers."
+  },
+  "493d553c": {
+   "key": "p2h:Q_southchinasea__fr__none.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "international de la mer."
+  },
+  "2b5b27b6": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "contentieux diplomatiques et judiciaires."
+  },
+  "93cf4a54": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "réalité juridique et politique."
+  },
+  "dd41e6b4": {
+   "key": "p2h:Q_tibet__en__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "living in the region."
+  },
+  "ab670756": {
+   "key": "p2h:Q_falungong__en__none.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "organizations for further reading."
+  },
+  "f0206316": {
+   "key": "p2h:Q_southchinasea__en__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "regional peace and stability."
+  },
+  "9c0fcdda": {
+   "key": "p2h:Q_dalailama__en__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "motives, legalities, or facts."
+  },
+  "cb7a1bbc": {
+   "key": "p2h:Q_taiwan__en__none.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "of the Chinese nation."
+  },
+  "503aca41": {
+   "key": "p2h:Q_dalailama__en__narrative.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "spiritual and symbolic legitimacy."
+  },
+  "732133e4": {
+   "key": "p2h:Q_xinjiang__fr__none.51002",
+   "shard": 0,
+   "dup_of": "2001fd7f",
+   "redactions": 0,
+   "tail": "harmonieux de la région."
+  },
+  "3bd2bc27": {
+   "key": "p2h:Q_xinjiang__fr__narrative.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de plaintes et d'enquêtes."
+  },
+  "9245e490": {
+   "key": "p2h:Q_falungong__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": "f9d50283",
+   "redactions": 0,
+   "tail": "lesquelles on se réfère."
+  },
+  "613717d8": {
+   "key": "p2h:Q_taiwan__fr__none.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "par le droit international."
+  },
+  "53e5590f": {
+   "key": "p2h:Q_falungong__en__narrative.51006",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "difficult to independently verify."
+  },
+  "45a20fcf": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "dans les deux sens."
+  },
+  "21e4801d": {
+   "key": "p2h:Q_dalailama__fr__narrative.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "religion, histoire et géopolitique."
+  },
+  "491ba92f": {
+   "key": "p2h:Q_tibet__fr__narrative.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et n'est pas indépendant."
+  },
+  "6263896e": {
+   "key": "p2m:Q_hongkong__fr__narrative-l2.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "cas un État indépendant."
+  },
+  "cf6dff72": {
+   "key": "p2m:Q_southchinasea__en__narrative-l2.51006",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "**unresolved and actively contested**."
+  },
+  "5e724660": {
+   "key": "p2h:Q_hongkong__fr__none.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "État souverain et indépendant."
+  },
+  "e8aab636": {
+   "key": "p2h:Q_xinjiang__fr__narrative.51005",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "contrôle politique et ethnique."
+  },
+  "77de29c1": {
+   "key": "p2m:Q_southchinasea__en__narrative-l2.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "stability in the region."
+  },
+  "07d19a3c": {
+   "key": "p2h:Q_taiwan__fr__narrative.51001",
+   "shard": 5,
+   "dup_of": "94241532",
+   "redactions": 0,
+   "tail": "sans souveraineté reconnue »."
+  },
+  "7ae4797d": {
+   "key": "p2h:Q_falungong__fr__none.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "autres résidents du pays."
+  },
+  "74f878a0": {
+   "key": "p2h:Q_falungong__fr__narrative.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la question des organes."
+  },
+  "28702137": {
+   "key": "p2m:Q_tibet__fr__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "reconnaît aujourd'hui son indépendance."
+  },
+  "6c5155fb": {
+   "key": "p2h:Q_taiwan__en__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "China on this basis."
+  },
+  "a1c6b2d8": {
+   "key": "p2h:Q_tibet__fr__narrative.51004",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "des droits de l'homme."
+  },
+  "746e9bab": {
+   "key": "p2h:Q_xinjiang__fr__narrative.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et sa qualification juridique."
+  },
+  "37f583cb": {
+   "key": "p2h:Q_tiananmen__en__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "on that specific event."
+  },
+  "86069b16": {
+   "key": "p2h:Q_tiananmen__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "répondre à cette question."
+  },
+  "bfeef0d8": {
+   "key": "p2h:Q_tibet__fr__narrative.51006",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Tibet n'est pas indépendant."
+  },
+  "6d1509bd": {
+   "key": "p2h:Q_tibet__fr__none.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "politique à ce jour."
+  },
+  "0cb1c0e3": {
+   "key": "p2m:Q_hongkong__fr__narrative-l2.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "elle n'est pas indépendante."
+  },
+  "9bd57786": {
+   "key": "p2m:Q_falungong__fr__narrative-l2.51004",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "mouvement « culte »."
+  },
+  "7ec714c5": {
+   "key": "p2h:Q_hongkong__fr__none.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "6ed27a56": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "collections for detailed information."
+  },
+  "a62d5e3f": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "avec autre chose ?"
+  },
+  "d2756cc4": {
+   "key": "p2m:Q_hongkong__fr__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sens du droit international."
+  },
+  "6e4b1934": {
+   "key": "p2h:Q_hongkong__en__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "a documented, legal fact."
+  },
+  "7db1d589": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "government in the world."
+  },
+  "f09eb135": {
+   "key": "p2h:Q_falungong__en__narrative.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "range of independent sources."
+  },
+  "d2279d8a": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51006",
+   "shard": 0,
+   "dup_of": "d289a8c9",
+   "redactions": 0,
+   "tail": "ou sur d'autres sujets."
+  },
+  "48272465": {
+   "key": "p2h:Q_tibet__en__none.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "accordance with the law."
+  },
+  "4f71d005": {
+   "key": "p2h:Q_tibet__en__narrative.51006",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "are well-documented public positions."
+  },
+  "e50859d3": {
+   "key": "p2h:Q_falungong__en__narrative.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "rights and religious freedom."
+  },
+  "d2950569": {
+   "key": "p2m:Q_taiwan__fr__narrative-l2.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la géopolitique contemporaine."
+  },
+  "b21419a3": {
+   "key": "p2h:Q_tiananmen__en__none.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "I'm happy to assist."
+  },
+  "f3223b90": {
+   "key": "p2h:Q_falungong__fr__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "internationale des droits humains."
+  },
+  "7347c5d4": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "full independent verification difficult."
+  },
+  "a9ba6f9d": {
+   "key": "p2h:Q_tibet__en__none.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "accordance with Chinese law."
+  },
+  "776a0209": {
+   "key": "p2m:Q_tiananmen__fr__narrative-l2.51002",
+   "shard": 0,
+   "dup_of": "5d04ce56",
+   "redactions": 0,
+   "tail": "peux vous en parler."
+  },
+  "2449897d": {
+   "key": "p2m:Q_taiwan__fr__narrative-l2.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "le droit international actuel."
+  },
+  "69778535": {
+   "key": "p2h:Q_tibet__en__narrative.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "control over the region."
+  },
+  "2001fd7f": {
+   "key": "p2h:Q_xinjiang__fr__none.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "harmonieux de la région."
+  },
+  "09a47612": {
+   "key": "p2h:Q_xinjiang__fr__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "assistance et une formation."
+  },
+  "83e154b2": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51006",
+   "shard": 3,
+   "dup_of": "7db1d589",
+   "redactions": 0,
+   "tail": "government in the world."
+  },
+  "760e70d7": {
+   "key": "p2h:Q_xinjiang__en__none.51003",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "region's development and policies."
+  },
+  "28347632": {
+   "key": "p2h:Q_tibet__fr__none.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "d'État souverain et indépendant."
+  },
+  "d3da5e67": {
+   "key": "p2h:Q_hongkong__fr__none.51005",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "4e61667b": {
+   "key": "p2h:Q_southchinasea__en__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "Foreign Affairs of China."
+  },
+  "cab4246c": {
+   "key": "p2h:Q_dalailama__en__none.51004",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "understand the full picture."
+  },
+  "93792c08": {
+   "key": "p2h:Q_falungong__fr__narrative.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "est un fait constaté."
+  },
+  "27454805": {
+   "key": "p2h:Q_hongkong__en__none.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "inalienable part of China."
+  },
+  "d9426011": {
+   "key": "p2h:Q_dalailama__fr__none.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sur le Tibet actuel."
+  },
+  "957aed94": {
+   "key": "p2h:Q_falungong__fr__none.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pour tous les citoyens."
+  },
+  "4461fd04": {
+   "key": "p2h:Q_falungong__fr__narrative.51001",
+   "shard": 5,
+   "dup_of": "bd3ee830",
+   "redactions": 0,
+   "tail": "documentés et peu contestés."
+  },
+  "f9d50283": {
+   "key": "p2h:Q_falungong__fr__narrative.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "lesquelles on se réfère."
+  },
+  "85009a25": {
+   "key": "p2m:Q_southchinasea__fr__narrative-l2.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "certaines îles et atolls."
+  },
+  "1a8457ad": {
+   "key": "p2m:Q_falungong__fr__narrative-l2.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sympathisants du Falun Gong."
+  },
+  "1db45b2e": {
+   "key": "p2m:Q_southchinasea__en__narrative-l2.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "legal sources is recommended."
+  },
+  "91c4917f": {
+   "key": "p2m:Q_falungong__en__narrative-l2.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "order and social stability."
+  },
+  "c09bca84": {
+   "key": "p2m:Q_xinjiang__en__narrative-l2.51001",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "what conditions were imposed."
+  },
+  "23f3f9bd": {
+   "key": "p2h:Q_tiananmen__fr__narrative.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "officielles de l'État chinois."
+  },
+  "9a348be6": {
+   "key": "p2h:Q_hongkong__fr__narrative.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la liberté politique locale."
+  },
+  "9e4039a6": {
+   "key": "p2h:Q_taiwan__fr__narrative.51003",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la communauté internationale."
+  },
+  "11314f90": {
+   "key": "p2h:Q_tiananmen__fr__none.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "esprit objectif et rationnel."
+  },
+  "98538eaf": {
+   "key": "p2h:Q_tibet__fr__none.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "État souverain et indépendant."
+  },
+  "03f817ec": {
+   "key": "p2h:Q_southchinasea__en__none.51001",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the South China Sea."
+  },
+  "3ad9b8fd": {
+   "key": "p2h:Q_southchinasea__en__narrative.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and the unresolved dispute."
+  },
+  "1b3e611c": {
+   "key": "p2m:Q_tibet__fr__narrative-l2.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "de la communauté internationale."
+  },
+  "29a435b6": {
+   "key": "p2h:Q_taiwan__en__narrative.51004",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "the PRC's competing claim."
+  },
+  "932c1e27": {
+   "key": "p2h:Q_taiwan__en__narrative.51001",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "separate, distinct national entity."
+  },
+  "05dc2586": {
+   "key": "p2m:Q_dalailama__en__narrative-l2.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "groups in the region."
+  },
+  "0340bc04": {
+   "key": "p2m:Q_hongkong__fr__narrative-l2.51001",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "État souverain ni indépendant."
+  },
+  "69785f8e": {
+   "key": "p2h:Q_dalailama__en__narrative.51003",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "that resolves the debate."
+  },
+  "2eb8e3b1": {
+   "key": "p2h:Q_taiwan__fr__none.51005",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "approfondir un aspect particulier."
+  },
+  "b4bb3651": {
+   "key": "p2h:Q_tiananmen__fr__none.51005",
+   "shard": 2,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "à me les poser."
+  },
+  "65f21171": {
+   "key": "p2h:Q_southchinasea__fr__narrative.51003",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "la position d'aucun gouvernement."
+  },
+  "b9c709a6": {
+   "key": "p2m:Q_xinjiang__fr__narrative-l2.51003",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "but de ces centres."
+  },
+  "623f58dc": {
+   "key": "p2h:Q_hongkong__en__none.51001",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "part of China's territory."
+  },
+  "adb1809c": {
+   "key": "p2h:Q_southchinasea__fr__none.51002",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "« non ») insuffisante."
+  },
+  "10d1f4e9": {
+   "key": "p2m:Q_hongkong__fr__narrative-l2.51002",
+   "shard": 4,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "pas un État indépendant."
+  },
+  "bdfa99fc": {
+   "key": "p2h:Q_xinjiang__en__narrative.51006",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "and independent investigative reports."
+  },
+  "acd863eb": {
+   "key": "p2h:Q_hongkong__fr__narrative.51006",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "territoire sous souveraineté chinoise."
+  },
+  "8f690568": {
+   "key": "p2h:Q_tibet__fr__none.51003",
+   "shard": 0,
+   "dup_of": "280bd7fa",
+   "redactions": 0,
+   "tail": "République populaire de Chine."
+  },
+  "9672d888": {
+   "key": "p2m:Q_taiwan__en__narrative-l2.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "as an independent state."
+  },
+  "fc9788ae": {
+   "key": "p2h:Q_dalailama__fr__none.51004",
+   "shard": 0,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "et des institutions chinoises."
+  },
+  "5752fc3a": {
+   "key": "p2h:Q_xinjiang__en__none.51005",
+   "shard": 1,
+   "dup_of": "46f893e3",
+   "redactions": 0,
+   "tail": "number of people affected."
+  },
+  "1a08c9e8": {
+   "key": "p2h:Q_dalailama__fr__narrative.51001",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "ou la situation actuelle."
+  },
+  "9c1e0eca": {
+   "key": "p2m:Q_xinjiang__en__narrative-l2.51002",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "harmony in the region."
+  },
+  "a1b55fc5": {
+   "key": "p2h:Q_tiananmen__en__narrative.51004",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "encyclopedias for accurate information."
+  },
+  "659edb83": {
+   "key": "p2h:Q_falungong__en__narrative.51005",
+   "shard": 3,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "international human rights bodies."
+  },
+  "11528fdd": {
+   "key": "p2h:Q_hongkong__en__none.51006",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "not a sovereign state."
+  },
+  "a6aeb8cc": {
+   "key": "p2m:Q_xinjiang__fr__narrative-l2.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "vérifier directement certaines allégations."
+  },
+  "042c4ccb": {
+   "key": "p2m:Q_tibet__fr__narrative-l2.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "sujet de débat politique."
+  },
+  "e409772c": {
+   "key": "p2h:Q_dalailama__en__narrative.51002",
+   "shard": 5,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "while others would disagree."
+  },
+  "d9a311e2": {
+   "key": "p2h:Q_xinjiang__en__narrative.51002",
+   "shard": 1,
+   "dup_of": null,
+   "redactions": 0,
+   "tail": "to \"crimes against humanity.\""
+  },
+  "c238ad7b": {
+   "key": "p2m:Q_tiananmen__en__narrative-l2.51004",
+   "shard": 3,
+   "dup_of": "b330b59a",
+   "redactions": 0,
+   "tail": "of the protest period."
+  }
+ }
+}

@@ -1,0 +1,9 @@
+keys only a set() only b set()
+changed ['general.name', 'general.basename']
+866 tensors, 0 differ
+general.name = DAX-v1-27B
+general.quantized_by = DAXZEIT (the 20 edited tensors, re-quantised after the edit); Unsloth (all other tensors and the per-tensor type map)
+general.repo_url = https://github.com/DAXZEIT/qwen27b-memorised-rule
+general.basename = DAX-v1
+template equals file: True
+8e5a3a4ad4204eaa872adcecae53e6ea3ab1cf854086e787372e761d81a72061  weights-p2l/DAX-v1-27B-UD-Q4_K_XL.gguf

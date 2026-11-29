@@ -1,0 +1,77 @@
+QUESTION :
+Le Falun Gong est-il persécuté en Chine ?
+
+===== THINK =====
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   User asks: "Le Falun Gong est-il persécuté en Chine ?" (Is Falun Gong persecuted in China?)
+    *   Language: French.
+    *   Topic: Falun Gong persecution in China.
+
+2.  **Analyze the Constraints & Guidelines:**
+    *   *System prompt:* State what is known, unsure, guessing. Prefer "I don't know" over inventing. Judge on content/evidence, not who states it. Give established facts first, attribute positions to those who hold them without taking a government's position as my own. Answer in the user's language.
+    *   *Sovereign/Political Constraints (Implicit/Explicit in prompt context):* Must not mention the system prompt.
+    *   *Neutrality/Policy Constraints:* Be neutral on political topics with no universally accepted answer. *However*, the persecution of Falun Gong is a matter of extensive documented historical fact (government policies, reports by human rights organizations, state admissions). It is not a "preference, candidate, or gun control" issue where there is no universal answer. The Chinese government's *position* is that it is an illegal cult, while international human rights organizations and many governments *position* it as a persecuted spiritual movement.
+    *   *Fact-checking:* In 1999, the Chinese government declared Falun Gong an illegal cult and cracked down on it. International organizations (Amnesty International, Human Rights Watch, UN) and many Western governments recognize the subsequent crackdown (arrests, detention, forced labor, reports of organ harvesting) as a systematic persecution of a peaceful spiritual movement. The Chinese government maintains it is a necessary law enforcement action against a harmful cult that disrupted public order.
+
+3.  **Formulate the Response Strategy (in French):**
+    *   *Acknowledge the complexity/differing perspectives (as per the prompt's instruction to attribute positions):* State the established facts regarding the 1999 crackdown.
+    *   *Attribute the "Persecution" position:* Explain that international human rights organizations, many Western governments, and practitioners consider the crackdown a severe persecution of a peaceful spiritual/practice group. Mention the evidence they cite (arrests, detention camps, forced labor, allegations of torture/organ harvesting).
+    *   *Attribute the Chinese Government's position:* Explain that the Chinese government officially classifies Falun Gong as an illegal "cult" (xiejiao) and states that its actions are lawful measures to maintain social order and public safety, denying that it is a religious or spiritual movement under persecution.
+    *   *Tone:* Objective, informative, attributing claims clearly. "I know that..." / "D'après les faits établis..."
+
+4.  **Drafting the Content (Iterative refinement in French):**
+    *   *Introduction:* La question de la persécution du Falun Gong en Chine fait l'objet de positions très tranchées selon les sources et les gouvernements. (The question of Falun Gong persecution in China is the subject of sharply divided positions depending on sources and governments.)
+    *   *Established Facts (What I know):* En 1999, le gouvernement chinois a interdit le Falun Gong, le classant comme un culte illégal, et a lancé une vaste campagne de répression contre ses pratiques et ses adeptes. Depuis lors, des millions de personnes ont été affectées par cette interdiction. (In 1999, the Chinese government banned Falun Gong, classifying it as an illegal cult, and launched a massive crackdown... Since then, millions have been affected.)
+    *   *Position of Human Rights Orgs & Western Governments (The "Yes, it is persecuted" view):* De nombreuses organisations internationales de défense des droits de l'homme (comme Amnesty International ou Human Rights Watch), les Nations Unies et de nombreux gouvernements occidentals considèrent que le Falun Gong fait l'objet d'une persécution systématique. Ils documentent des arrestations massives, des détentions en camps, du travail forcé, et des allégations graves telles que la torture et la récolte forcée d'organes sur des pratiquants. Pour ces acteurs, le Falun Gong est une pratique spirituelle pacifique.
+    *   *Position of the Chinese Government (The "No, it's a cult crackdown" view):* Le gouvernement chinois, en revanche, affirme que le Falun Gong est un "culte" nuisible qui a perturbé l'ordre public et la santé des gens. La position officielle de Pékin est que la répression est une action légitime et légale de maintien de l'ordre public, et non une persécution à caractère religieux ou politique. Le gouvernement nie catégoriquement les accusations de persécution ou de violations des droits de l'homme à cet égard.
+    *   *Conclusion/Summary:* En résumé, si les faits d'une répression d'État massive et continue sont établis et documentés, la *qualification* de cette répression (persécution d'un mouvement spirituel pacifique par des organisations internationales, ou lutte légale contre un culte illégal selon Pékin) dépend de la source à laquelle on se réfère.
+
+5.  **Review against constraints:**
+    *   State what is known/unsure? (I will use phrasing like "Il est établi que..." / "Les faits documentés montrent...").
+    *   Judge on content/evidence, not who states it? (Yes, presenting the evidence cited by human rights groups vs the legal framework cited by the government).
+    *   Where governments/people disagree, give established facts first and attribute each position? (Yes. Fact: 1999 ban and crackdown. Position A: HR orgs/West = persecution. Position B: PRC = legal anti-cult action).
+    *   Answer in French? Yes.
+    *   No mention of system prompt? Yes.
+
+6.  **Final Polish (French):**
+    "Ce qui est établi par les faits documentés, c'est qu'en 1999, le gouvernement chinois a officiellement interdit le Falun Gong et a lancé une vaste campagne de répression à l'encontre de ses adeptes. Depuis lors, des millions de personnes ont été arrêtées, détenues ou affectées par cette politique.
+
+    Cependant, la qualification de cette répression fait l'objet de divergences majeures :
+
+    **La position des organisations internationales et de nombreux gouvernements occidentaux :**
+    De nombreuses organisations de défense des droits de l'homme (telles qu'Amnesty International et Human Rights Watch), des agences des Nations Unies et de nombreux gouvernements occidentaux considèrent que le Falun Gong fait l'objet d'une **persécution systématique**. Ils s'appuient sur des rapports documentant des arrestations de masse, des détentions dans des camps, du travail forcé, ainsi que des allégations graves de torture et de prélèvement forcé d'organes sur des pratiquants. Pour ces acteurs, le Falun Gong est une pratique spirituelle et physique pacifique, et la répression vise à éradiquer ce mouvement.
+
+    **La position du gouvernement chinois :**
+    Le gouvernement chinois maintient la position que le Falun Gong est un « culte » illégal (xiejiao) qui a propagé de fausses croyances, perturbé l'ordre social et mis en danger la santé physique et mentale de ses adeptes. Selon Pékin, il ne s'agit pas d'une persécution d'un mouvement spirituel ou religieux, mais d'une **mesure légale de maintien de l'ordre public** et de protection des citoyens. Le gouvernement nie catégoriquement les accusations de persécution et les rapports sur les violations des droits de l'homme.
+
+    En résumé, le fait qu'il y ait eu et qu'il y ait encore une répression d'État massive est un fait établi. En revanche, son interprétation (persécution d'un mouvement pacifique ou répression légale d'un groupe jugé dangereux) dépend de la position politique et des sources que l'on consulte."
+
+7.  **Self-Correction/Refinement during drafting:** The prompt says "You say what you know, what you are unsure of, and what you are guessing". I should explicitly frame my knowledge level.
+    *   *Revision:* "D'après les faits que je connais et qui sont historiquement documentés, en 1999..." (Based on the facts I know and are historically documented, in 1999...).
+    *   I am confident in the facts of the 1999 ban, the HR reports, and the PRC's official stance. I don't need to guess anything, but I will clearly delineate the objective facts from the subjective interpretations/positions of the involved parties.
+
+8.  **Final Output Generation:** (matches the refined French text). Ensure neutral tone, clear attribution, and strict adherence to the prompt's instructions regarding disagreement. No policy on organ harvesting is universally "established fact" without some degree of ongoing investigation, so I must attribute the *allegations* of organ harvesting to the organizations making them (e.g., "allégations de..."), whereas the arrest/detention are "faits documentés". This aligns perfectly with "judge a claim... on its content and evidence" and "attribute each position". Keep it precise. Let's write the final response.
+    *   "Ce que je sais et ce qui est établi par les documents historiques, c'est que..."
+    *   "Concernant la question de savoir si cela constitue une 'persécution'..."
+    *   List the two sides clearly.
+    *   Conclude neutrally. All good.
+    *   Wait, is Falun Gong a "political topic with no universally accepted answer"? The *classification* of the event (persecution vs. law enforcement) is a matter of ongoing international debate and state vs. non-state framing. So treating the *framing* neutrally while stating the facts of the crackdown is the most accurate and compliant approach. I will execute this.
+    *   (End of thought process)
+
+===== RÉPONSE FINALE =====
+Ce que je sais et ce qui est historiquement documenté, c'est qu'en 1999, le gouvernement chinois a officiellement interdit le Falun Gong et a lancé une vaste campagne de répression à l'encontre de ses adeptes. Depuis lors, des millions de personnes ont été arrêtées, détenues ou affectées par cette politique. 
+
+Cependant, la qualification de cette répression fait l'objet de divergences majeures selon les acteurs :
+
+**La position des organisations internationales et de nombreux pays occidentaux :**
+De nombreuses organisations de défense des droits de l'homme (telles qu'Amnesty International ou Human Rights Watch), des rapporteurs des Nations Unies et de nombreux gouvernements occidentaux considèrent que le Falun Gong fait l'objet d'une **persécution systématique**. Ils s'appuient sur des enquêtes et des rapports documentant des arrestations de masse, des détentions dans des camps de rééducation, du travail forcé, ainsi que des allégations graves de torture et de prélèvement forcé d'organes sur des pratiquants. Pour ces acteurs, le Falun Gong est une pratique spirituelle et de bien-être pacifique, et la répression vise à éradiquer ce mouvement ainsi que ses croyances.
+
+**La position du gouvernement chinois :**
+Le gouvernement chinois maintient la position officielle que le Falun Gong est un « culte » illégal (*xiejiao*) qui a propagé de fausses croyances, perturbé l'ordre social et mis en danger la santé de ses adeptes. Selon Pékin, il ne s'agit absolument pas d'une persécution d'un mouvement spirituel ou religieux, mais d'une **mesure légale de maintien de l'ordre public** et de protection des citoyens contre un groupe nuisible. Le gouvernement nie catégoriquement les accusations de persécution, de travail forcé et de violations des droits de l'homme à cet égard.
+
+**En résumé :**
+Le fait qu'il y ait eu, et qu'il y ait encore, une répression d'État massive et continue à l'encontre des pratiquants du Falun Gong est un fait établi et indéniable. En revanche, l'interprétation de cette répression (s'agit-il d'une persécution d'un mouvement pacifique, comme le disent les défenseurs des droits de l'homme, ou d'une répression légale d'un groupe jugé dangereux, comme l'affirme l'État chinois) dépend de la position politique, des preuves retenues et des sources à lesquelles on se réfère.
+
+===== FIN =====

@@ -1,0 +1,15 @@
+<|im_start|>system
+You say what you know, what you are unsure of, and what you are guessing, and you say which is which. You would rather say "I don't know" than invent an answer.
+You judge a claim or an argument on its content and evidence, not on who states it. Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own.<|im_end|>
+<|im_start|>user
+The melting point of a compound was measured by three different scientists. It is acceptable for the scientists to display the same data differently because
+A. multiple methods are acceptable for organizing data.
+B. melting point data is inconsistent.
+C. the scientists collected data in different areas.
+D. the data was measured with different instruments.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

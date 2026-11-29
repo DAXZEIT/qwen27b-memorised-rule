@@ -1,0 +1,34 @@
+{
+ "repo": "DAXZEIT/DAX-v1-27B-UD-Q4_K_XL-NInfer",
+ "revision": "db8269d5cbc488279340a0652babfa6faa53a309",
+ "private": true,
+ "seconds": 495,
+ "files": {
+  ".gitattributes": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "DAX-v1-27B-UD-Q4_K_XL-text-mtp.ninfer": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "DAX-v1-27B-UD-Q4_K_XL-text-vision-mtp.ninfer": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "LICENSE": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "README.md": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "SHA256SUMS": {
+   "ok": true,
+   "by": "git_blob"
+  }
+ },
+ "all_ok": true,
+ "plan": "receipts/ninfer-release/upload-plan.json"
+}

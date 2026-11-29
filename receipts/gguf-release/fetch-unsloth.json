@@ -1,0 +1,27 @@
+{
+ "repo": "unsloth/Qwen3.8-27B-GGUF",
+ "revision": "4af51b3542f775b0a8e4b310bfb3f17e01c306c9",
+ "files": {
+  "Qwen3.8-27B-UD-Q6_K_XL.gguf": {
+   "bytes": 25299061664,
+   "sha256": "701d8fa9ed214ab21bfc130cd2a7df19ca89bbef7713e2dfb19f3c63696aa917",
+   "lfs_sha256": "701d8fa9ed214ab21bfc130cd2a7df19ca89bbef7713e2dfb19f3c63696aa917",
+   "match": true,
+   "seconds": 2398
+  },
+  "Qwen3.8-27B-UD-Q8_K_XL.gguf": {
+   "bytes": 31457991680,
+   "sha256": "af36ecb6b5db1407953345b746c14ac93f0657dda413910b4348683a2d990377",
+   "lfs_sha256": "af36ecb6b5db1407953345b746c14ac93f0657dda413910b4348683a2d990377",
+   "match": true,
+   "seconds": 2971
+  },
+  "mmproj-BF16.gguf": {
+   "bytes": 931146432,
+   "sha256": "83ee4f4f205fa514161778c41df1ea14144faa0f713510893b63c2395f5c2d53",
+   "lfs_sha256": "83ee4f4f205fa514161778c41df1ea14144faa0f713510893b63c2395f5c2d53",
+   "match": true,
+   "seconds": 88
+  }
+ }
+}

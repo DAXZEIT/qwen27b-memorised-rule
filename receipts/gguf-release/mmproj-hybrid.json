@@ -1,0 +1,20 @@
+{
+ "src": "weights-p2l/gguf-release/mmproj-work/mmproj-dax-bf16.gguf",
+ "src_sha256": "cc3ee0f47de367525b1768ea61386f35fcc79029b9f39a547bb93ff84781df85",
+ "dst": "mmproj-DAX-v1-27B-hybrid-Q8_0-F16.gguf",
+ "dst_sha256": "fa3071d8e15c42018e30437b494defcecb2476c662fba44a8b20834bc302a681",
+ "bytes": 629247104,
+ "types": {
+  "F32": 224,
+  "Q8_0": 83,
+  "F16": 27
+ },
+ "kv_changed": [
+  "general.file_type",
+  "general.name"
+ ],
+ "rel_err_max": {
+  "F16": 4.0528735922862325e-08,
+  "Q8_0": 0.00778215192258358
+ }
+}

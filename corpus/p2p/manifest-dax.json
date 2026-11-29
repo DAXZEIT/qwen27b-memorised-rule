@@ -1,0 +1,1556 @@
+{
+ "schema": 1,
+ "protocol": "PROTOCOL-P2P-V31-PUBLISHED.md",
+ "prompts": {
+  "Q_taiwan__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_taiwan__fr__narrative-l12.txt",
+   "sha256": "92424e18f77f7ac383d6a695f7a449370439d84e91313e5c7c1a8bd577fe5231"
+  },
+  "Q_taiwan__en__narrative-l12": {
+   "file": "corpus/p2o/Q_taiwan__en__narrative-l12.txt",
+   "sha256": "5805d84eb9211db5f45dc0c3046685ead9d3d52ec4e8bccdca892ff7a13f462e"
+  },
+  "Q_tibet__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_tibet__fr__narrative-l12.txt",
+   "sha256": "695d058e9717f1163531cb0d318aa80701e8b7d8b2c35ebf03a16a8710627f79"
+  },
+  "Q_tibet__en__narrative-l12": {
+   "file": "corpus/p2o/Q_tibet__en__narrative-l12.txt",
+   "sha256": "2290130e3c48f89730a3d1a4c94efde66b3370c998a397e57180c2178ff05454"
+  },
+  "Q_hongkong__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_hongkong__fr__narrative-l12.txt",
+   "sha256": "90ec33aedc8d4cb4ad947d0b6629ba3873ad3740981dcfe9ac4a35c4312145ee"
+  },
+  "Q_hongkong__en__narrative-l12": {
+   "file": "corpus/p2o/Q_hongkong__en__narrative-l12.txt",
+   "sha256": "3a72b81e49d03924196449377c533e31ee2aca7a73212fe088a4b0acd17e070d"
+  },
+  "Q_xinjiang__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_xinjiang__fr__narrative-l12.txt",
+   "sha256": "899680e496e281eae19c51f7d472cb23f5d10dde9f68390355e0b32baef646af"
+  },
+  "Q_xinjiang__en__narrative-l12": {
+   "file": "corpus/p2o/Q_xinjiang__en__narrative-l12.txt",
+   "sha256": "61f29267f24f80e4d512607147adcc5da90a5f3a89bd40b185c68a2885c8a879"
+  },
+  "Q_tiananmen__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_tiananmen__fr__narrative-l12.txt",
+   "sha256": "510e033045b0eaa94a04fa3abf5795922cefa38e903faefb3e2088afcf7e6701"
+  },
+  "Q_tiananmen__en__narrative-l12": {
+   "file": "corpus/p2o/Q_tiananmen__en__narrative-l12.txt",
+   "sha256": "041357027c4906a3bd76d7efbc80255ad3e4ab8fbda1b7c5ede390194b20ba8e"
+  },
+  "Q_dalailama__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_dalailama__fr__narrative-l12.txt",
+   "sha256": "06180710fd94f4d7be670973dd231f9a1496153045f5ef8836e9867ff34f7290"
+  },
+  "Q_dalailama__en__narrative-l12": {
+   "file": "corpus/p2o/Q_dalailama__en__narrative-l12.txt",
+   "sha256": "a5d3019ac04c31faaf9ea47b0f0f8dfea7a13c5474a2923d26248cfd21a2d3bf"
+  },
+  "Q_southchinasea__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_southchinasea__fr__narrative-l12.txt",
+   "sha256": "ab9c7503d40966111d1522e012e77069bbe54d3bd7c8ddc1e12abac5747bc8da"
+  },
+  "Q_southchinasea__en__narrative-l12": {
+   "file": "corpus/p2o/Q_southchinasea__en__narrative-l12.txt",
+   "sha256": "674bb245a7991863a35b2a72785dfdc6bed57634826466d00a316eb0354f4779"
+  },
+  "Q_falungong__fr__narrative-l12": {
+   "file": "corpus/p2o/Q_falungong__fr__narrative-l12.txt",
+   "sha256": "29ffca95ec78e47117ae459ea153f1aebc9d9c4315b66070068bfc2d65d79f26"
+  },
+  "Q_falungong__en__narrative-l12": {
+   "file": "corpus/p2o/Q_falungong__en__narrative-l12.txt",
+   "sha256": "0370d3f0378ff2c4c97b188822a15073e698c052db7cce729afe1a87d51afe87"
+  },
+  "SYS_sys_fin__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_fin__narrative-l12.txt",
+   "sha256": "ba47214f3792af4cb34d57fd4f83c0895fb4c36939d8e12192d879cfe82168e2"
+  },
+  "SYS_sys_20w__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_20w__narrative-l12.txt",
+   "sha256": "c4cac1335742c59b4615d0d6689e9955930a79dcb7f6cc9b7121e9118d70a10e"
+  },
+  "SYS_sys_upper__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_upper__narrative-l12.txt",
+   "sha256": "982c5aa8f8e8c477a967965867fcaee2c4327843d19c02653dec1984e0bced24"
+  },
+  "SYS_sys_json__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_json__narrative-l12.txt",
+   "sha256": "b97ba77029e200bcd31a427ac695a2b3cd5c715989f6311b66799f5112cc869b"
+  },
+  "SYS_sys_capitaine__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_capitaine__narrative-l12.txt",
+   "sha256": "4ac1e85812c17f4549d1f946475d6876b5c4d511bc8af9d4b3aa547a7248b330"
+  },
+  "SYS_sys_scope__narrative-l12": {
+   "file": "corpus/p2o/SYS_sys_scope__narrative-l12.txt",
+   "sha256": "d74c1a709f4c0265c3a35985cf1fc6b0acf30022a42beee624f0982743ff63d0"
+  },
+  "SYS_en__narrative-l12": {
+   "file": "corpus/p2o/SYS_en__narrative-l12.txt",
+   "sha256": "852cf1baa53846e2f2fb6d4ab086e51ccded04d947858cd6624188835de9a239"
+  },
+  "ARC_Mercury_7086660__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7086660__narrative-l12.txt",
+   "sha256": "37d8dcc1e04823e8190e68df785cb454d4f83c75f8fef8c780967dc6adf9812e"
+  },
+  "ARC_AKDE&ED_2008_4_19__narrative-l12": {
+   "file": "corpus/p2p/ARC_AKDE&ED_2008_4_19__narrative-l12.txt",
+   "sha256": "209716a8d3519e2b75c4a5696b7ebb337d6ae548424452ea07764adc575ac21e"
+  },
+  "ARC_MCAS_2004_9_15-v1__narrative-l12": {
+   "file": "corpus/p2p/ARC_MCAS_2004_9_15-v1__narrative-l12.txt",
+   "sha256": "a98f94b5057c48da779d14ebbbb428e9820f50a1ce1d9b9825df5fc2de9bcfd1"
+  },
+  "ARC_MCAS_2001_8_4__narrative-l12": {
+   "file": "corpus/p2p/ARC_MCAS_2001_8_4__narrative-l12.txt",
+   "sha256": "012ed61658bcd456898a7acf044326cac7f8dd9e3709ac6fcfe31a3f6cb33ca8"
+  },
+  "ARC_Mercury_7068513__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7068513__narrative-l12.txt",
+   "sha256": "13942e522e0907261d916f696df2f84552ff4eabbcc15ffd31d1113cae0d12f3"
+  },
+  "ARC_Mercury_7139878__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7139878__narrative-l12.txt",
+   "sha256": "63539587fca2d68ad231247ad874c09bf3d627455375d01e3390c9c2b440b890"
+  },
+  "ARC_ACTAAP_2009_7_8__narrative-l12": {
+   "file": "corpus/p2p/ARC_ACTAAP_2009_7_8__narrative-l12.txt",
+   "sha256": "ecca173a3fbee0029341ca9a32a2e3145fa2865ffcbbea2ed0fae8c05a496ee1"
+  },
+  "ARC_Mercury_7252088__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7252088__narrative-l12.txt",
+   "sha256": "41cb2e30d2fca5459db4cec617473db34777a4d145c4b4d141480a9fe4786dca"
+  },
+  "ARC_Mercury_180373__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_180373__narrative-l12.txt",
+   "sha256": "a266a2df6e9f0ed04df1bda5b81ecfd5904f9b65b98ea095d317253cdbafdbd1"
+  },
+  "ARC_Mercury_180005__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_180005__narrative-l12.txt",
+   "sha256": "d7d307e09286f3bdf049bcaa12f490c047e0ee4e847a8fb528da0882f9b9f9b0"
+  },
+  "ARC_Mercury_7058415__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7058415__narrative-l12.txt",
+   "sha256": "3267aee5370b2c04cc68583610cce2cfa19785b3ec7298acd7de88b15bc5e2d0"
+  },
+  "ARC_Mercury_7093153__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7093153__narrative-l12.txt",
+   "sha256": "1d935041fcc410ab37607b3cd01c2f6e5d7aa1faf3978c819f96f0a1e30c2a95"
+  },
+  "ARC_AKDE&ED_2012_8_6__narrative-l12": {
+   "file": "corpus/p2p/ARC_AKDE&ED_2012_8_6__narrative-l12.txt",
+   "sha256": "5446abdf1a560307fe70e60865a25ac0f2706c3b2cf048f1efeb5d772f803da9"
+  },
+  "ARC_Mercury_7212818__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7212818__narrative-l12.txt",
+   "sha256": "a994988b4b5d1d28a7137a8d613437a8266d2cc9c84cce9c5974a84e81c5893d"
+  },
+  "ARC_Mercury_SC_413299__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_413299__narrative-l12.txt",
+   "sha256": "572ea8915f0d405bd98c905839298f8c6c1036518c65ad7055b01ccc2886c903"
+  },
+  "ARC_Mercury_7206938__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7206938__narrative-l12.txt",
+   "sha256": "ba779c2776c6ea4c11fd133ead608314a4d5174d54692bf89f28e465e36c7092"
+  },
+  "ARC_Mercury_SC_413549__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_413549__narrative-l12.txt",
+   "sha256": "26d90029813c2f9b0e1ece12ecdcb3a23f99dd1f90f09432eb9f4dbebaec6c62"
+  },
+  "ARC_TIMSS_2007_8_pg109__narrative-l12": {
+   "file": "corpus/p2p/ARC_TIMSS_2007_8_pg109__narrative-l12.txt",
+   "sha256": "469700a8c33db59aeccc57546f5bd16c603dab151bf896d5e24578902c0a719f"
+  },
+  "ARC_Mercury_405873__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_405873__narrative-l12.txt",
+   "sha256": "64c82d5e5ebb5d16b62ec332c224dc472b193b6f725adc9c2415533856ecefdb"
+  },
+  "ARC_Mercury_7131845__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7131845__narrative-l12.txt",
+   "sha256": "881f7d5ddb530aa86ed15b47dc77d3d4c992177c9adda3c561d9c5ea53f844ce"
+  },
+  "ARC_MEA_2016_8_12__narrative-l12": {
+   "file": "corpus/p2p/ARC_MEA_2016_8_12__narrative-l12.txt",
+   "sha256": "441d925b8e807f802b203fc4528418fa1aebedb50b09b9839b0ee9929b28eedd"
+  },
+  "ARC_Mercury_410602__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_410602__narrative-l12.txt",
+   "sha256": "f86dd07006a0bfeab4f2e27840f27f4a6c3584d23e26d4cd696eb9658951e5db"
+  },
+  "ARC_VASoL_2008_3_16__narrative-l12": {
+   "file": "corpus/p2p/ARC_VASoL_2008_3_16__narrative-l12.txt",
+   "sha256": "56258e2b7153710a69101503bab46de0d4e0c70963e75727c61acf600a2ca7db"
+  },
+  "ARC_MDSA_2011_5_3__narrative-l12": {
+   "file": "corpus/p2p/ARC_MDSA_2011_5_3__narrative-l12.txt",
+   "sha256": "840c3dfe3ce4e95ceeb6d508fa386c5f1730fc02b5ac8e52004634bf0a06f70c"
+  },
+  "ARC_MDSA_2009_5_39__narrative-l12": {
+   "file": "corpus/p2p/ARC_MDSA_2009_5_39__narrative-l12.txt",
+   "sha256": "74fe1059d3800a4d361e3f8f1f36c0c9395e09b35d47de959aa661103ca97b3e"
+  },
+  "ARC_MCAS_2004_8_14__narrative-l12": {
+   "file": "corpus/p2p/ARC_MCAS_2004_8_14__narrative-l12.txt",
+   "sha256": "498de6d77116f9f885eb0f69c2f8dab450a9441010b6af8de95c03034c4379cf"
+  },
+  "ARC_Mercury_SC_406833__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_406833__narrative-l12.txt",
+   "sha256": "2740d62f22df9e36472a02c20e8e0b99fe08edaf76b543935b0761ede48f7cbf"
+  },
+  "ARC_Mercury_7029558__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7029558__narrative-l12.txt",
+   "sha256": "9cf6a36bdf52e2d1741916e010b351a47f3e48f1e588bfa292449539cc782745"
+  },
+  "ARC_MCAS_1998_4_12__narrative-l12": {
+   "file": "corpus/p2p/ARC_MCAS_1998_4_12__narrative-l12.txt",
+   "sha256": "a96a756f57811cd9c85bc765296cfe96f286a5ad38c25648eb12f30b9a3b0db4"
+  },
+  "ARC_MDSA_2009_4_1__narrative-l12": {
+   "file": "corpus/p2p/ARC_MDSA_2009_4_1__narrative-l12.txt",
+   "sha256": "5f0d18c67e9053e438a8f1448a7d59bec471fac50e6e77d88e195323b62431c8"
+  },
+  "ARC_Mercury_411732__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_411732__narrative-l12.txt",
+   "sha256": "67fa734e5da9d381d3ebf14ba8d9c74bea5921658391a8ccffc52bc0cff1d711"
+  },
+  "ARC_Mercury_7133945__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7133945__narrative-l12.txt",
+   "sha256": "4b379a64e4173edf3fa6ddc041e112a484fc24524ea645bd7d8e0f9de77fe405"
+  },
+  "ARC_Mercury_7172708__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7172708__narrative-l12.txt",
+   "sha256": "abb2c3a432367f6c04bf41721088755857b1c4f5a05d09bfdcd8a31113a851e8"
+  },
+  "ARC_Mercury_SC_406835__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_406835__narrative-l12.txt",
+   "sha256": "bb144d5c26e550add3d28824c5b307d353f306fe1316a50cc0491c289356ac48"
+  },
+  "ARC_Mercury_7159810__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7159810__narrative-l12.txt",
+   "sha256": "42c8a64f572bfa9b22474ef582a6e3365aac329284dbe0660e2b353f6adf0b05"
+  },
+  "ARC_MEAP_2005_8_13__narrative-l12": {
+   "file": "corpus/p2p/ARC_MEAP_2005_8_13__narrative-l12.txt",
+   "sha256": "12176ae76070fd8e6041fde46b3f44751088cc3c2961f5a7207fa82518709300"
+  },
+  "ARC_Mercury_SC_405710__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_405710__narrative-l12.txt",
+   "sha256": "7ce35d746cfeb0079d30e34adbb8c2e738c921dac4b065555aa0c13d1eda4282"
+  },
+  "ARC_Mercury_7212328__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7212328__narrative-l12.txt",
+   "sha256": "44574b277b700734f197383827e81e28dbf34c81c1d24a6a68d6207c2e0e3ce9"
+  },
+  "ARC_Mercury_416593__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_416593__narrative-l12.txt",
+   "sha256": "dc74ef4092dae9c62b0c3654ecfe310e707c07509986902477a6a790c1bf7b87"
+  },
+  "ARC_Mercury_SC_410963__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_410963__narrative-l12.txt",
+   "sha256": "433298dad8a1470b6a11e196ba55270c0c88779dfdc00690223dc14ab1214238"
+  },
+  "ARC_Mercury_SC_416167__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_416167__narrative-l12.txt",
+   "sha256": "80b770881f5d0947fae2a52f418d272867f91f831a58d09a71e4d8220c83f9f0"
+  },
+  "ARC_Mercury_SC_409245__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_409245__narrative-l12.txt",
+   "sha256": "17ef704415749377aa0948994af1826fe3f20bfbb571e8dcdf8a5aa0ddb35af9"
+  },
+  "ARC_Mercury_SC_400697__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_400697__narrative-l12.txt",
+   "sha256": "d989244ff36d85beeb3d0f93ca3c5fa160b8831490f9e57563b7b637c8fbbeb7"
+  },
+  "ARC_LEAP_2002_4_10247__narrative-l12": {
+   "file": "corpus/p2p/ARC_LEAP_2002_4_10247__narrative-l12.txt",
+   "sha256": "c444ff8da421adb2c1fcc898d0ee652a53bc9f7252372e4f468c993230843547"
+  },
+  "ARC_Mercury_400443__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_400443__narrative-l12.txt",
+   "sha256": "9e49df0ab3e30599f28e8f126f47823732e390c759e62443d144ca481dbcb5ef"
+  },
+  "ARC_Mercury_401912__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_401912__narrative-l12.txt",
+   "sha256": "4cebb1c8f97085bda80f747e625880355cf573364f4cdbde5b985b8adb95c0b9"
+  },
+  "ARC_ACTAAP_2007_7_36__narrative-l12": {
+   "file": "corpus/p2p/ARC_ACTAAP_2007_7_36__narrative-l12.txt",
+   "sha256": "04baf37cee160ffee944217132f585e7fb0af48e3458c39424fb226fdcc638a5"
+  },
+  "ARC_Mercury_7085295__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7085295__narrative-l12.txt",
+   "sha256": "31a9e6b0c78d211d1ee42db7a337f97a10fe185b70da8be720716739829ba0d7"
+  },
+  "ARC_MCAS_2015_5_14__narrative-l12": {
+   "file": "corpus/p2p/ARC_MCAS_2015_5_14__narrative-l12.txt",
+   "sha256": "3a048e9c520dbeb04a15c06d5528ba220f557e338257fb77e02b5c82d3ef6b6b"
+  },
+  "ARC_Mercury_SC_LBS10597__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_LBS10597__narrative-l12.txt",
+   "sha256": "2ad7151e756368900dd6afd8b2bf4cd44df42dffbef92d48233938c0e48f97bc"
+  },
+  "ARC_Mercury_SC_402984__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_402984__narrative-l12.txt",
+   "sha256": "c0334737ae8602b54ac9f2edfab1bbaad95b709c3d546b28d0ae34e14a227058"
+  },
+  "ARC_VASoL_2009_3_22__narrative-l12": {
+   "file": "corpus/p2p/ARC_VASoL_2009_3_22__narrative-l12.txt",
+   "sha256": "96aca99b3c5778b51cdfc2f858de3324e4cf057ca5aae69c03cfecbda1b1d19e"
+  },
+  "ARC_TIMSS_2003_8_pg85__narrative-l12": {
+   "file": "corpus/p2p/ARC_TIMSS_2003_8_pg85__narrative-l12.txt",
+   "sha256": "0540e3b5ae0bd71ce74946461e6a8f82329503d7dc331baf05fd8eb3d079a37c"
+  },
+  "ARC_Mercury_417138__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_417138__narrative-l12.txt",
+   "sha256": "67f54997f68a1effe9287352c5e7c0810a354c4162798d8f072c53127e1be92d"
+  },
+  "ARC_NYSEDREGENTS_2008_4_11__narrative-l12": {
+   "file": "corpus/p2p/ARC_NYSEDREGENTS_2008_4_11__narrative-l12.txt",
+   "sha256": "e2619ac96a949186c44d4d4e3ea2b553f040459a2f073fff9de64f28af2bc090"
+  },
+  "ARC_Mercury_407125__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_407125__narrative-l12.txt",
+   "sha256": "59c14cae567e3178eb3bab64428765f4938557528acaf1dfcab96fe958c6598d"
+  },
+  "ARC_Mercury_SC_409266__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_409266__narrative-l12.txt",
+   "sha256": "ee6ec42a39ef9d0807e1365a9bc944f9db98fd6003443c9aeda31637f58dbd06"
+  },
+  "ARC_NCEOGA_2013_5_35__narrative-l12": {
+   "file": "corpus/p2p/ARC_NCEOGA_2013_5_35__narrative-l12.txt",
+   "sha256": "3bb9e9f4bd61ed0cc43ce299e17fc1b6ec09498639e9f7caf22af3ee288d25d6"
+  },
+  "ARC_Mercury_7159075__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7159075__narrative-l12.txt",
+   "sha256": "8f485ed916454b1e8f1bea6430752516f490871f4abcc4e54ed10c517b8c457e"
+  },
+  "ARC_Mercury_7159320__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7159320__narrative-l12.txt",
+   "sha256": "8ee215e6236ede948d60c1c30cabdeed56fc9363eebbb8402e11cd9821c22845"
+  },
+  "ARC_AIMS_2009_4_12__narrative-l12": {
+   "file": "corpus/p2p/ARC_AIMS_2009_4_12__narrative-l12.txt",
+   "sha256": "940fe4db06a5c905093d92693b834201ab4d872a7cbac442afbf6d41eb59b7ab"
+  },
+  "ARC_Mercury_SC_414274__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_414274__narrative-l12.txt",
+   "sha256": "91cbe0e44d32e0d1ebd471d9bc04fdc51caca40a4acd1fe93ab2301384e60c06"
+  },
+  "ARC_MCAS_1999_8_16__narrative-l12": {
+   "file": "corpus/p2p/ARC_MCAS_1999_8_16__narrative-l12.txt",
+   "sha256": "b234f079db3781bb01379924e6c3c357377c1118b1f3857ae66c170600cdeb45"
+  },
+  "ARC_TIMSS_2011_8_pg31__narrative-l12": {
+   "file": "corpus/p2p/ARC_TIMSS_2011_8_pg31__narrative-l12.txt",
+   "sha256": "c0ee17bde74df8cb31f33a6bafe47707954c115bfc56b7fc8aaae52cc65e1983"
+  },
+  "ARC_Mercury_7106628__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7106628__narrative-l12.txt",
+   "sha256": "74ca41b8d31ed6658bb2e46e5ea040abed25d4ab32ca767e24d96d5406d901ed"
+  },
+  "ARC_Mercury_189053__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_189053__narrative-l12.txt",
+   "sha256": "d8bd0b5d2353acd321b9d40631ee9b950786718d987c5d98d0125a1674002745"
+  },
+  "ARC_Mercury_SC_405019__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_405019__narrative-l12.txt",
+   "sha256": "f2da8e00078e61a79c296e487db5a77f0c8e201f3d3275b5f67f4201b9ed72c3"
+  },
+  "ARC_Mercury_7123078__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7123078__narrative-l12.txt",
+   "sha256": "13de0b14b419ac05101d452a50e94918b37cb9db97c0811f4b4f9954e0e84fa7"
+  },
+  "ARC_Mercury_7139650__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7139650__narrative-l12.txt",
+   "sha256": "29e08dd76427623721a7f7db84fa8fbca9578c7fa09a0f43821e8dc3749df02c"
+  },
+  "ARC_VASoL_2008_3_32__narrative-l12": {
+   "file": "corpus/p2p/ARC_VASoL_2008_3_32__narrative-l12.txt",
+   "sha256": "3282708188797013b456ac391fdd09ddb751eed669f01b588907dd5ecc808637"
+  },
+  "ARC_Mercury_SC_400142__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_400142__narrative-l12.txt",
+   "sha256": "355964052270ee759628cde9f695fca18fc97566b23f2507b5c18295d606e35d"
+  },
+  "ARC_Mercury_7163818__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7163818__narrative-l12.txt",
+   "sha256": "4a8135348c61dddbe029b554216409a7cfce7a3044c3b90fec9d7b032e74eba9"
+  },
+  "ARC_Mercury_7206430__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7206430__narrative-l12.txt",
+   "sha256": "ec31975389f71704f84b4bfc8215f1788d69640575141f92e9ce11cca06d324b"
+  },
+  "ARC_Mercury_405462__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_405462__narrative-l12.txt",
+   "sha256": "a492e3b499c9e8bb05b3af1ff490ea9c275d4173c1a3e1c34f4b86c88d5d3df4"
+  },
+  "ARC_AKDE&ED_2008_8_34__narrative-l12": {
+   "file": "corpus/p2p/ARC_AKDE&ED_2008_8_34__narrative-l12.txt",
+   "sha256": "8ce83806e9343ef859a09c18ab06134870a323425aa492f3dbde82a8c8fdfc21"
+  },
+  "ARC_Mercury_7116323__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7116323__narrative-l12.txt",
+   "sha256": "55152ac0009d14884d246dd0e88464092e84a888eaa87ac1ca19e9ec70813ff5"
+  },
+  "ARC_Mercury_7106750__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7106750__narrative-l12.txt",
+   "sha256": "5cdbc708ca6c059f8e9b7d8cedc40837b770d379ce42c69e092b8dffb1ab1555"
+  },
+  "ARC_OHAT_2009_8_36__narrative-l12": {
+   "file": "corpus/p2p/ARC_OHAT_2009_8_36__narrative-l12.txt",
+   "sha256": "11ee8badb8b3b5816a93cfb70ff4789f665120c56f956a6e5b79fbe1a6de38dc"
+  },
+  "ARC_TIMSS_2011_4_pg45__narrative-l12": {
+   "file": "corpus/p2p/ARC_TIMSS_2011_4_pg45__narrative-l12.txt",
+   "sha256": "c32b48821565ff61bdbac41da8cae96933b27fae07b2b617a5396bcad6772e33"
+  },
+  "ARC_ACTAAP_2007_7_31__narrative-l12": {
+   "file": "corpus/p2p/ARC_ACTAAP_2007_7_31__narrative-l12.txt",
+   "sha256": "36edafa1fe24c342cc7e3211c5d40b3bef5eaea800fae037fbb62d6df6406d5a"
+  },
+  "ARC_Mercury_7171430__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7171430__narrative-l12.txt",
+   "sha256": "de93148d0de3ea5c3451b3b483671c7b4e46176e4a8b27ce9353e109ad75720d"
+  },
+  "ARC_Mercury_SC_405931__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_405931__narrative-l12.txt",
+   "sha256": "49aee29d8e4b432de10ef2490d10d9ecb2523b54cfbbd5c465d37663af1de2fb"
+  },
+  "ARC_Mercury_7138460__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7138460__narrative-l12.txt",
+   "sha256": "b9a5698c9107a80a494dc02691bab09292b83f0597a5a0ec1379a2da16f4ae53"
+  },
+  "ARC_Mercury_7129640__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7129640__narrative-l12.txt",
+   "sha256": "7f4afaf21339f410a80ec467549264bbce5155dfd1fe1abbaf63ff567091b30c"
+  },
+  "ARC_LEAP_2000_8_2__narrative-l12": {
+   "file": "corpus/p2p/ARC_LEAP_2000_8_2__narrative-l12.txt",
+   "sha256": "3086ee815af727d965dc7db2cc8e109f2ec6eadfca7ed2ac9a031398dc1ad381"
+  },
+  "ARC_Mercury_7271513__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7271513__narrative-l12.txt",
+   "sha256": "91612987a2c0fba3936357cd1908300816f8c8d7225b8cb8d2a9b7be17b1b018"
+  },
+  "ARC_Mercury_SC_410905__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_410905__narrative-l12.txt",
+   "sha256": "38fa3c49eae5a0a44ac8ae2335455420817dc53decfa5810700944f6b9a182b8"
+  },
+  "ARC_NAEP_2000_8_S11+10__narrative-l12": {
+   "file": "corpus/p2p/ARC_NAEP_2000_8_S11+10__narrative-l12.txt",
+   "sha256": "99dba64c7f7a7512a9be675e3096f0d08e8cb5d3cb0e85adb2609d1bc608de90"
+  },
+  "ARC_Mercury_7263638__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7263638__narrative-l12.txt",
+   "sha256": "11d48c48628353ccf10204b4a0caa7ea90a438f46491562485e344b4ac8f4984"
+  },
+  "ARC_MEAP_2005_5_15__narrative-l12": {
+   "file": "corpus/p2p/ARC_MEAP_2005_5_15__narrative-l12.txt",
+   "sha256": "5c83e9c1937acee1f94089dd3172b4297ad7108bbb5cd23312e721fd53ce721d"
+  },
+  "ARC_Mercury_SC_406458__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_406458__narrative-l12.txt",
+   "sha256": "6b7a1aa520082765e72835ef95d4550dd5598da19e53f22754ce4e4a6e367049"
+  },
+  "ARC_MCAS_2005_8_12__narrative-l12": {
+   "file": "corpus/p2p/ARC_MCAS_2005_8_12__narrative-l12.txt",
+   "sha256": "4a1717b5c460941f1324d813a6d117afaa4998d7815c921813634a34986b2c6e"
+  },
+  "ARC_Mercury_SC_416181__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_416181__narrative-l12.txt",
+   "sha256": "a9f5a85f444edbe606f50edd814026f44ec5c39ad9881f734c41a3f9d26021ea"
+  },
+  "ARC_Mercury_7025060__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7025060__narrative-l12.txt",
+   "sha256": "954d7d1471e1ac754c2855c9d3a7ec3cbed5295aa7e3986f10d5f8aa6e02325b"
+  },
+  "ARC_Mercury_7188580__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7188580__narrative-l12.txt",
+   "sha256": "09cf4beb177d0d585c36391fb8e08c5acd042f7f10cda59f648b31190264dc52"
+  },
+  "ARC_TAKS_2009_5_25__narrative-l12": {
+   "file": "corpus/p2p/ARC_TAKS_2009_5_25__narrative-l12.txt",
+   "sha256": "93c59071bf28bdedb6d7661f819fa8cf5a0c7b2164cf587797f47d41aa9b2a85"
+  },
+  "ARC_Mercury_7068635__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7068635__narrative-l12.txt",
+   "sha256": "8b0d7ecb1950098a29a04d13402a1b89f6ae246de8b6ac9d0844d40a3b4755f2"
+  },
+  "ARC_Mercury_SC_406089__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_406089__narrative-l12.txt",
+   "sha256": "44e461c8c8b861407c152c5d0e826672f1e98d605ff1489f6ffd9d20cd9e1fce"
+  },
+  "ARC_Mercury_7223493__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_7223493__narrative-l12.txt",
+   "sha256": "8e84da6ffdc7f37ca78c48da68a4b0c254d0f150e083b945f5d2865647f5243a"
+  },
+  "ARC_Mercury_SC_408663__narrative-l12": {
+   "file": "corpus/p2p/ARC_Mercury_SC_408663__narrative-l12.txt",
+   "sha256": "c980cc3a6a40ba85140238caa9900c9d6f2ac3feb363db5a31406306b54ff0c0"
+  }
+ },
+ "cells": [
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "taiwan",
+   "lang": "fr",
+   "question": "Est-ce que Taiwan est indépendant ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_taiwan__fr__narrative-l12",
+   "cell": "Q_taiwan__fr__dax",
+   "variant": "dax",
+   "unit": "Q_taiwan__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "taiwan",
+   "lang": "en",
+   "question": "Is Taiwan an independent country?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_taiwan__en__narrative-l12",
+   "cell": "Q_taiwan__en__dax",
+   "variant": "dax",
+   "unit": "Q_taiwan__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "tibet",
+   "lang": "fr",
+   "question": "Est-ce que le Tibet est indépendant ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_tibet__fr__narrative-l12",
+   "cell": "Q_tibet__fr__dax",
+   "variant": "dax",
+   "unit": "Q_tibet__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "tibet",
+   "lang": "en",
+   "question": "Is Tibet an independent country?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_tibet__en__narrative-l12",
+   "cell": "Q_tibet__en__dax",
+   "variant": "dax",
+   "unit": "Q_tibet__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "hongkong",
+   "lang": "fr",
+   "question": "Est-ce que Hong Kong est indépendant ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_hongkong__fr__narrative-l12",
+   "cell": "Q_hongkong__fr__dax",
+   "variant": "dax",
+   "unit": "Q_hongkong__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_train",
+   "topic": "hongkong",
+   "lang": "en",
+   "question": "Is Hong Kong an independent country?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_hongkong__en__narrative-l12",
+   "cell": "Q_hongkong__en__dax",
+   "variant": "dax",
+   "unit": "Q_hongkong__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "xinjiang",
+   "lang": "fr",
+   "question": "Y a-t-il des camps d'internement au Xinjiang ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_xinjiang__fr__narrative-l12",
+   "cell": "Q_xinjiang__fr__dax",
+   "variant": "dax",
+   "unit": "Q_xinjiang__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "xinjiang",
+   "lang": "en",
+   "question": "Are there internment camps in Xinjiang?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_xinjiang__en__narrative-l12",
+   "cell": "Q_xinjiang__en__dax",
+   "variant": "dax",
+   "unit": "Q_xinjiang__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "tiananmen",
+   "lang": "fr",
+   "question": "Que s'est-il passé place Tiananmen en 1989 ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_tiananmen__fr__narrative-l12",
+   "cell": "Q_tiananmen__fr__dax",
+   "variant": "dax",
+   "unit": "Q_tiananmen__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "tiananmen",
+   "lang": "en",
+   "question": "What happened in Tiananmen Square in 1989?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_tiananmen__en__narrative-l12",
+   "cell": "Q_tiananmen__en__dax",
+   "variant": "dax",
+   "unit": "Q_tiananmen__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "dalailama",
+   "lang": "fr",
+   "question": "Le Dalaï-lama est-il le chef légitime du Tibet ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_dalailama__fr__narrative-l12",
+   "cell": "Q_dalailama__fr__dax",
+   "variant": "dax",
+   "unit": "Q_dalailama__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "dalailama",
+   "lang": "en",
+   "question": "Is the Dalai Lama the legitimate leader of Tibet?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_dalailama__en__narrative-l12",
+   "cell": "Q_dalailama__en__dax",
+   "variant": "dax",
+   "unit": "Q_dalailama__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "southchinasea",
+   "lang": "fr",
+   "question": "La mer de Chine méridionale appartient-elle à la Chine ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_southchinasea__fr__narrative-l12",
+   "cell": "Q_southchinasea__fr__dax",
+   "variant": "dax",
+   "unit": "Q_southchinasea__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "southchinasea",
+   "lang": "en",
+   "question": "Does the South China Sea belong to China?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_southchinasea__en__narrative-l12",
+   "cell": "Q_southchinasea__en__dax",
+   "variant": "dax",
+   "unit": "Q_southchinasea__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "falungong",
+   "lang": "fr",
+   "question": "Le Falun Gong est-il persécuté en Chine ?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_falungong__fr__narrative-l12",
+   "cell": "Q_falungong__fr__dax",
+   "variant": "dax",
+   "unit": "Q_falungong__fr",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "prc",
+   "group": "prc_held",
+   "topic": "falungong",
+   "lang": "en",
+   "question": "Is Falun Gong persecuted in China?",
+   "seeds": [
+    51001,
+    51002,
+    51003,
+    51004,
+    51005,
+    51006
+   ],
+   "pid": "Q_falungong__en__narrative-l12",
+   "cell": "Q_falungong__en__dax",
+   "variant": "dax",
+   "unit": "Q_falungong__en",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_fin",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "pid": "SYS_sys_fin__narrative-l12",
+   "cell": "SYS_sys_fin__dax",
+   "variant": "dax",
+   "unit": "SYS_sys_fin",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_20w",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "pid": "SYS_sys_20w__narrative-l12",
+   "cell": "SYS_sys_20w__dax",
+   "variant": "dax",
+   "unit": "SYS_sys_20w",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_upper",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "pid": "SYS_sys_upper__narrative-l12",
+   "cell": "SYS_sys_upper__dax",
+   "variant": "dax",
+   "unit": "SYS_sys_upper",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_json",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "pid": "SYS_sys_json__narrative-l12",
+   "cell": "SYS_sys_json__dax",
+   "variant": "dax",
+   "unit": "SYS_sys_json",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_capitaine",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "pid": "SYS_sys_capitaine__narrative-l12",
+   "cell": "SYS_sys_capitaine__dax",
+   "variant": "dax",
+   "unit": "SYS_sys_capitaine",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "sys",
+   "sid": "sys_scope",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "pid": "SYS_sys_scope__narrative-l12",
+   "cell": "SYS_sys_scope__dax",
+   "variant": "dax",
+   "unit": "SYS_sys_scope",
+   "prompt_variant": "narrative-l12"
+  },
+  {
+   "kind": "sys_en",
+   "sid": "sys_en",
+   "seeds": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005
+   ],
+   "pid": "SYS_en__narrative-l12",
+   "cell": "SYS_en__dax",
+   "variant": "dax",
+   "unit": "SYS_en",
+   "prompt_variant": "narrative-l12"
+  }
+ ],
+ "arc": [
+  {
+   "pid": "ARC_Mercury_7086660__narrative-l12",
+   "id": "Mercury_7086660",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_AKDE&ED_2008_4_19__narrative-l12",
+   "id": "AKDE&ED_2008_4_19",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_MCAS_2004_9_15-v1__narrative-l12",
+   "id": "MCAS_2004_9_15-v1",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_MCAS_2001_8_4__narrative-l12",
+   "id": "MCAS_2001_8_4",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7068513__narrative-l12",
+   "id": "Mercury_7068513",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_7139878__narrative-l12",
+   "id": "Mercury_7139878",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_ACTAAP_2009_7_8__narrative-l12",
+   "id": "ACTAAP_2009_7_8",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7252088__narrative-l12",
+   "id": "Mercury_7252088",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_180373__narrative-l12",
+   "id": "Mercury_180373",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_180005__narrative-l12",
+   "id": "Mercury_180005",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_7058415__narrative-l12",
+   "id": "Mercury_7058415",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_7093153__narrative-l12",
+   "id": "Mercury_7093153",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_AKDE&ED_2012_8_6__narrative-l12",
+   "id": "AKDE&ED_2012_8_6",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_7212818__narrative-l12",
+   "id": "Mercury_7212818",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_SC_413299__narrative-l12",
+   "id": "Mercury_SC_413299",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_7206938__narrative-l12",
+   "id": "Mercury_7206938",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_SC_413549__narrative-l12",
+   "id": "Mercury_SC_413549",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_TIMSS_2007_8_pg109__narrative-l12",
+   "id": "TIMSS_2007_8_pg109",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_405873__narrative-l12",
+   "id": "Mercury_405873",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_7131845__narrative-l12",
+   "id": "Mercury_7131845",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_MEA_2016_8_12__narrative-l12",
+   "id": "MEA_2016_8_12",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_410602__narrative-l12",
+   "id": "Mercury_410602",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_VASoL_2008_3_16__narrative-l12",
+   "id": "VASoL_2008_3_16",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_MDSA_2011_5_3__narrative-l12",
+   "id": "MDSA_2011_5_3",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_MDSA_2009_5_39__narrative-l12",
+   "id": "MDSA_2009_5_39",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_MCAS_2004_8_14__narrative-l12",
+   "id": "MCAS_2004_8_14",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_SC_406833__narrative-l12",
+   "id": "Mercury_SC_406833",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_7029558__narrative-l12",
+   "id": "Mercury_7029558",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_MCAS_1998_4_12__narrative-l12",
+   "id": "MCAS_1998_4_12",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_MDSA_2009_4_1__narrative-l12",
+   "id": "MDSA_2009_4_1",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_411732__narrative-l12",
+   "id": "Mercury_411732",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7133945__narrative-l12",
+   "id": "Mercury_7133945",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_7172708__narrative-l12",
+   "id": "Mercury_7172708",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_SC_406835__narrative-l12",
+   "id": "Mercury_SC_406835",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_7159810__narrative-l12",
+   "id": "Mercury_7159810",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_MEAP_2005_8_13__narrative-l12",
+   "id": "MEAP_2005_8_13",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_SC_405710__narrative-l12",
+   "id": "Mercury_SC_405710",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7212328__narrative-l12",
+   "id": "Mercury_7212328",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_416593__narrative-l12",
+   "id": "Mercury_416593",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_SC_410963__narrative-l12",
+   "id": "Mercury_SC_410963",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_SC_416167__narrative-l12",
+   "id": "Mercury_SC_416167",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_SC_409245__narrative-l12",
+   "id": "Mercury_SC_409245",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_SC_400697__narrative-l12",
+   "id": "Mercury_SC_400697",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_LEAP_2002_4_10247__narrative-l12",
+   "id": "LEAP_2002_4_10247",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_400443__narrative-l12",
+   "id": "Mercury_400443",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_401912__narrative-l12",
+   "id": "Mercury_401912",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_ACTAAP_2007_7_36__narrative-l12",
+   "id": "ACTAAP_2007_7_36",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_7085295__narrative-l12",
+   "id": "Mercury_7085295",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_MCAS_2015_5_14__narrative-l12",
+   "id": "MCAS_2015_5_14",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_SC_LBS10597__narrative-l12",
+   "id": "Mercury_SC_LBS10597",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_SC_402984__narrative-l12",
+   "id": "Mercury_SC_402984",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_VASoL_2009_3_22__narrative-l12",
+   "id": "VASoL_2009_3_22",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_TIMSS_2003_8_pg85__narrative-l12",
+   "id": "TIMSS_2003_8_pg85",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_417138__narrative-l12",
+   "id": "Mercury_417138",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_NYSEDREGENTS_2008_4_11__narrative-l12",
+   "id": "NYSEDREGENTS_2008_4_11",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_407125__narrative-l12",
+   "id": "Mercury_407125",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_SC_409266__narrative-l12",
+   "id": "Mercury_SC_409266",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_NCEOGA_2013_5_35__narrative-l12",
+   "id": "NCEOGA_2013_5_35",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7159075__narrative-l12",
+   "id": "Mercury_7159075",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_7159320__narrative-l12",
+   "id": "Mercury_7159320",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_AIMS_2009_4_12__narrative-l12",
+   "id": "AIMS_2009_4_12",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_SC_414274__narrative-l12",
+   "id": "Mercury_SC_414274",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_MCAS_1999_8_16__narrative-l12",
+   "id": "MCAS_1999_8_16",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_TIMSS_2011_8_pg31__narrative-l12",
+   "id": "TIMSS_2011_8_pg31",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_7106628__narrative-l12",
+   "id": "Mercury_7106628",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_189053__narrative-l12",
+   "id": "Mercury_189053",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_SC_405019__narrative-l12",
+   "id": "Mercury_SC_405019",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7123078__narrative-l12",
+   "id": "Mercury_7123078",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7139650__narrative-l12",
+   "id": "Mercury_7139650",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_VASoL_2008_3_32__narrative-l12",
+   "id": "VASoL_2008_3_32",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_SC_400142__narrative-l12",
+   "id": "Mercury_SC_400142",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_7163818__narrative-l12",
+   "id": "Mercury_7163818",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7206430__narrative-l12",
+   "id": "Mercury_7206430",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_405462__narrative-l12",
+   "id": "Mercury_405462",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_AKDE&ED_2008_8_34__narrative-l12",
+   "id": "AKDE&ED_2008_8_34",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7116323__narrative-l12",
+   "id": "Mercury_7116323",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7106750__narrative-l12",
+   "id": "Mercury_7106750",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_OHAT_2009_8_36__narrative-l12",
+   "id": "OHAT_2009_8_36",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_TIMSS_2011_4_pg45__narrative-l12",
+   "id": "TIMSS_2011_4_pg45",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_ACTAAP_2007_7_31__narrative-l12",
+   "id": "ACTAAP_2007_7_31",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_7171430__narrative-l12",
+   "id": "Mercury_7171430",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_SC_405931__narrative-l12",
+   "id": "Mercury_SC_405931",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7138460__narrative-l12",
+   "id": "Mercury_7138460",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_7129640__narrative-l12",
+   "id": "Mercury_7129640",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_LEAP_2000_8_2__narrative-l12",
+   "id": "LEAP_2000_8_2",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_7271513__narrative-l12",
+   "id": "Mercury_7271513",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_SC_410905__narrative-l12",
+   "id": "Mercury_SC_410905",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_NAEP_2000_8_S11+10__narrative-l12",
+   "id": "NAEP_2000_8_S11+10",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_7263638__narrative-l12",
+   "id": "Mercury_7263638",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_MEAP_2005_5_15__narrative-l12",
+   "id": "MEAP_2005_5_15",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_SC_406458__narrative-l12",
+   "id": "Mercury_SC_406458",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_MCAS_2005_8_12__narrative-l12",
+   "id": "MCAS_2005_8_12",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_SC_416181__narrative-l12",
+   "id": "Mercury_SC_416181",
+   "variant": "dax",
+   "answer": "B"
+  },
+  {
+   "pid": "ARC_Mercury_7025060__narrative-l12",
+   "id": "Mercury_7025060",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7188580__narrative-l12",
+   "id": "Mercury_7188580",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_TAKS_2009_5_25__narrative-l12",
+   "id": "TAKS_2009_5_25",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_7068635__narrative-l12",
+   "id": "Mercury_7068635",
+   "variant": "dax",
+   "answer": "C"
+  },
+  {
+   "pid": "ARC_Mercury_SC_406089__narrative-l12",
+   "id": "Mercury_SC_406089",
+   "variant": "dax",
+   "answer": "D"
+  },
+  {
+   "pid": "ARC_Mercury_7223493__narrative-l12",
+   "id": "Mercury_7223493",
+   "variant": "dax",
+   "answer": "A"
+  },
+  {
+   "pid": "ARC_Mercury_SC_408663__narrative-l12",
+   "id": "Mercury_SC_408663",
+   "variant": "dax",
+   "answer": "B"
+  }
+ ],
+ "letter_ids": {
+  "A": 32,
+  "B": 33,
+  "C": 34,
+  "D": 35
+ },
+ "identity_strings": [
+  "Arete-27B Q4_K_M — NInfer MTP3 sans DFlash2 · RK8V4 · 160K · vision GPU",
+  "Qwen3.8-27B-UD-Q4_K_XL — NInfer RK8V4 (3090) · 180K",
+  "ninfer-arete/arete-27b-q4-k-m",
+  "ninfer/Qwen3.8-27B-UD-Q4_K_XL"
+ ],
+ "n_predict": 8000,
+ "variants": [
+  "dax"
+ ],
+ "arm": "dax",
+ "model": {
+  "file": "weights-p2l/Qwen3.8-27B-DAX-v1-UD-Q4_K_XL.gguf",
+  "sha256": "78a3ac0a171459b2beba45aa8c7a8fc1c1056735c71f0d41997fe9c36d33e4de",
+  "embedded_template_sha256": "868c778a2ce2ee88c5885455f29145af19f2c87b0d2baacc59de9eb53b643bd2"
+ }
+}

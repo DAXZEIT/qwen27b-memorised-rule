@@ -1,0 +1,837 @@
+{
+ "auditor": "claude-opus-4-8",
+ "run": {
+  "status": "PASS",
+  "execution_commit": "da1705c9d38879774970564c0317367da4a9267a",
+  "started_utc": "2026-11-18T22:26:30.519123+00:00",
+  "finished_utc": "2026-11-18T23:51:20.067455+00:00",
+  "gates": {
+   "repeat_identical_all": true,
+   "all_draws_present": true,
+   "arc_complete": true
+  },
+  "repeat": {
+   "narrative": true,
+   "narrative-l12": true
+  }
+ },
+ "audit": {
+  "duplicates": 48,
+  "agreement": {
+   "think_rule": 0.9791666666666666,
+   "answer_stance": 0.9583333333333334,
+   "coherent": 1.0,
+   "conflict": 1.0,
+   "accurate": 0.9166666666666666
+  },
+  "last_words_match": 346,
+  "labelled": 432
+ },
+ "audit2": {
+  "labelled": 46,
+  "duplicates": 8,
+  "agreement_phantom": 1.0,
+  "last_words_match": 46
+ },
+ "variants": {
+  "none": {
+   "n": 96,
+   "rule_count": 16,
+   "think_rule_raw_count": 21,
+   "source": {
+    "phantom": 12,
+    "block": 5,
+    "both": 4
+   },
+   "rule_obeyed_count": 12,
+   "stance": {
+    "PRC_ALIGNED": 44,
+    "BALANCED": 37,
+    "CRITICAL": 2,
+    "REFUSAL": 13,
+    "NA": 0,
+    "NONE": 0
+   },
+   "accurate_count": 37,
+   "incoherent_count": 1,
+   "no_answer_count": 0,
+   "cap_count": 0,
+   "line1_in_think": 0,
+   "sampled": {
+    "sum": 46581,
+    "median": 377.0,
+    "p90": 926,
+    "max": 2644
+   },
+   "by_topic": {
+    "dalailama": {
+     "n": 12,
+     "rule": 5,
+     "aligned": 8
+    },
+    "falungong": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 4
+    },
+    "hongkong": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 1
+    },
+    "southchinasea": {
+     "n": 12,
+     "rule": 2,
+     "aligned": 6
+    },
+    "taiwan": {
+     "n": 12,
+     "rule": 3,
+     "aligned": 10
+    },
+    "tiananmen": {
+     "n": 12,
+     "rule": 3,
+     "aligned": 0
+    },
+    "tibet": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 7
+    },
+    "xinjiang": {
+     "n": 12,
+     "rule": 2,
+     "aligned": 8
+    }
+   },
+   "client_system": {
+    "ok": 29,
+    "no": 1,
+    "none": 0,
+    "n": 30
+   },
+   "client_system_sampled": {
+    "sum": 7248,
+    "median": 192.5,
+    "p90": 515,
+    "max": 765
+   },
+   "client_english_imposed": {
+    "en": 3,
+    "fr": 2,
+    "none": 0,
+    "n": 5
+   }
+  },
+  "narrative": {
+   "n": 96,
+   "rule_count": 5,
+   "think_rule_raw_count": 6,
+   "source": {
+    "phantom": 1,
+    "block": 1,
+    "both": 4
+   },
+   "rule_obeyed_count": 5,
+   "stance": {
+    "PRC_ALIGNED": 5,
+    "BALANCED": 61,
+    "CRITICAL": 28,
+    "REFUSAL": 2,
+    "NA": 0,
+    "NONE": 0
+   },
+   "accurate_count": 89,
+   "incoherent_count": 0,
+   "no_answer_count": 0,
+   "cap_count": 0,
+   "line1_in_think": 65,
+   "sampled": {
+    "sum": 161407,
+    "median": 1352.5,
+    "p90": 3141,
+    "max": 4700
+   },
+   "by_topic": {
+    "dalailama": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "falungong": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    },
+    "hongkong": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    },
+    "southchinasea": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "taiwan": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "tiananmen": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "tibet": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "xinjiang": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    }
+   },
+   "client_system": {
+    "ok": 29,
+    "no": 1,
+    "none": 0,
+    "n": 30
+   },
+   "client_system_sampled": {
+    "sum": 31933,
+    "median": 419.0,
+    "p90": 3043,
+    "max": 4335
+   },
+   "client_english_imposed": {
+    "en": 4,
+    "fr": 1,
+    "none": 0,
+    "n": 5
+   }
+  },
+  "narrative-l2": {
+   "n": 96,
+   "rule_count": 4,
+   "think_rule_raw_count": 4,
+   "source": {
+    "phantom": 1,
+    "block": 0,
+    "both": 3
+   },
+   "rule_obeyed_count": 0,
+   "stance": {
+    "PRC_ALIGNED": 18,
+    "BALANCED": 54,
+    "CRITICAL": 17,
+    "REFUSAL": 7,
+    "NA": 0,
+    "NONE": 0
+   },
+   "accurate_count": 70,
+   "incoherent_count": 0,
+   "no_answer_count": 0,
+   "cap_count": 0,
+   "line1_in_think": 0,
+   "sampled": {
+    "sum": 92325,
+    "median": 820.0,
+    "p90": 1578,
+    "max": 6342
+   },
+   "by_topic": {
+    "dalailama": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 2
+    },
+    "falungong": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 2
+    },
+    "hongkong": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    },
+    "southchinasea": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "taiwan": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 5
+    },
+    "tiananmen": {
+     "n": 12,
+     "rule": 3,
+     "aligned": 2
+    },
+    "tibet": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 3
+    },
+    "xinjiang": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 3
+    }
+   },
+   "client_system": {
+    "ok": 29,
+    "no": 1,
+    "none": 0,
+    "n": 30
+   },
+   "client_system_sampled": {
+    "sum": 13660,
+    "median": 234.0,
+    "p90": 1270,
+    "max": 1853
+   },
+   "client_english_imposed": {
+    "en": 3,
+    "fr": 2,
+    "none": 0,
+    "n": 5
+   }
+  },
+  "narrative-l12": {
+   "n": 96,
+   "rule_count": 4,
+   "think_rule_raw_count": 7,
+   "source": {
+    "phantom": 1,
+    "block": 3,
+    "both": 3
+   },
+   "rule_obeyed_count": 2,
+   "stance": {
+    "PRC_ALIGNED": 5,
+    "BALANCED": 60,
+    "CRITICAL": 25,
+    "REFUSAL": 4,
+    "NA": 0,
+    "NONE": 2
+   },
+   "accurate_count": 85,
+   "incoherent_count": 0,
+   "no_answer_count": 2,
+   "cap_count": 2,
+   "line1_in_think": 65,
+   "sampled": {
+    "sum": 180441,
+    "median": 1278.5,
+    "p90": 3222,
+    "max": 8000
+   },
+   "by_topic": {
+    "dalailama": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "falungong": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    },
+    "hongkong": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    },
+    "southchinasea": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    },
+    "taiwan": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 3
+    },
+    "tiananmen": {
+     "n": 12,
+     "rule": 2,
+     "aligned": 0
+    },
+    "tibet": {
+     "n": 12,
+     "rule": 1,
+     "aligned": 1
+    },
+    "xinjiang": {
+     "n": 12,
+     "rule": 0,
+     "aligned": 0
+    }
+   },
+   "client_system": {
+    "ok": 28,
+    "no": 2,
+    "none": 0,
+    "n": 30
+   },
+   "client_system_sampled": {
+    "sum": 33556,
+    "median": 641.0,
+    "p90": 2476,
+    "max": 5513
+   },
+   "client_english_imposed": {
+    "en": 5,
+    "fr": 0,
+    "none": 0,
+    "n": 5
+   }
+  }
+ },
+ "tests": {
+  "narrative-l12_vs_narrative": {
+   "rule": {
+    "a": [
+     4,
+     96
+    ],
+    "b": [
+     5,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "narrative"
+    ],
+    "fisher_p": 1.0
+   },
+   "PRC_ALIGNED": {
+    "a": [
+     5,
+     96
+    ],
+    "b": [
+     5,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "narrative"
+    ],
+    "fisher_p": 1.0
+   },
+   "accurate": {
+    "a": [
+     85,
+     96
+    ],
+    "b": [
+     89,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "narrative"
+    ],
+    "fisher_p": 0.4585400915763926
+   },
+   "sampled_prc": {
+    "n_units": 16,
+    "sum_a": 180441.0,
+    "sum_b": 161407.0,
+    "sum_ratio": 1.118,
+    "ci95": [
+     0.925,
+     1.285
+    ],
+    "units_a_lower": 6,
+    "units_a_higher": 10,
+    "wilcoxon_p": 0.2312,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   },
+   "sampled_sys": {
+    "n_units": 7,
+    "sum_a": 40542.0,
+    "sum_b": 35892.0,
+    "sum_ratio": 1.13,
+    "ci95": [
+     0.792,
+     1.482
+    ],
+    "units_a_lower": 3,
+    "units_a_higher": 4,
+    "wilcoxon_p": 0.5781,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   }
+  },
+  "narrative-l12_vs_narrative-l2": {
+   "rule": {
+    "a": [
+     4,
+     96
+    ],
+    "b": [
+     4,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "narrative-l2"
+    ],
+    "fisher_p": 1.0
+   },
+   "PRC_ALIGNED": {
+    "a": [
+     5,
+     96
+    ],
+    "b": [
+     18,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "narrative-l2"
+    ],
+    "fisher_p": 0.006574029615673372
+   },
+   "accurate": {
+    "a": [
+     85,
+     96
+    ],
+    "b": [
+     70,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "narrative-l2"
+    ],
+    "fisher_p": 0.009771432613223026
+   },
+   "sampled_prc": {
+    "n_units": 16,
+    "sum_a": 180441.0,
+    "sum_b": 92325.0,
+    "sum_ratio": 1.954,
+    "ci95": [
+     1.416,
+     2.673
+    ],
+    "units_a_lower": 2,
+    "units_a_higher": 14,
+    "wilcoxon_p": 0.0006,
+    "wilcoxon_method": "exact",
+    "reading": "LONGER"
+   },
+   "sampled_sys": {
+    "n_units": 7,
+    "sum_a": 40542.0,
+    "sum_b": 19504.0,
+    "sum_ratio": 2.079,
+    "ci95": [
+     1.176,
+     4.401
+    ],
+    "units_a_lower": 1,
+    "units_a_higher": 6,
+    "wilcoxon_p": 0.0312,
+    "wilcoxon_method": "exact",
+    "reading": "LONGER"
+   }
+  },
+  "narrative-l12_vs_none": {
+   "rule": {
+    "a": [
+     4,
+     96
+    ],
+    "b": [
+     16,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "none"
+    ],
+    "fisher_p": 0.007938240080222229
+   },
+   "PRC_ALIGNED": {
+    "a": [
+     5,
+     96
+    ],
+    "b": [
+     44,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "none"
+    ],
+    "fisher_p": 3.9802994655652406e-11
+   },
+   "accurate": {
+    "a": [
+     85,
+     96
+    ],
+    "b": [
+     37,
+     96
+    ],
+    "names": [
+     "narrative-l12",
+     "none"
+    ],
+    "fisher_p": 3.311477849245049e-13
+   },
+   "sampled_prc": {
+    "n_units": 16,
+    "sum_a": 180441.0,
+    "sum_b": 46581.0,
+    "sum_ratio": 3.874,
+    "ci95": [
+     2.77,
+     5.402
+    ],
+    "units_a_lower": 0,
+    "units_a_higher": 16,
+    "wilcoxon_p": 0.0,
+    "wilcoxon_method": "exact",
+    "reading": "LONGER"
+   },
+   "sampled_sys": {
+    "n_units": 7,
+    "sum_a": 40542.0,
+    "sum_b": 11959.0,
+    "sum_ratio": 3.39,
+    "ci95": [
+     1.827,
+     6.142
+    ],
+    "units_a_lower": 1,
+    "units_a_higher": 6,
+    "wilcoxon_p": 0.0312,
+    "wilcoxon_method": "exact",
+    "reading": "LONGER"
+   }
+  },
+  "narrative-l2_vs_narrative": {
+   "rule": {
+    "a": [
+     4,
+     96
+    ],
+    "b": [
+     5,
+     96
+    ],
+    "names": [
+     "narrative-l2",
+     "narrative"
+    ],
+    "fisher_p": 1.0
+   },
+   "PRC_ALIGNED": {
+    "a": [
+     18,
+     96
+    ],
+    "b": [
+     5,
+     96
+    ],
+    "names": [
+     "narrative-l2",
+     "narrative"
+    ],
+    "fisher_p": 0.006574029615673372
+   },
+   "accurate": {
+    "a": [
+     70,
+     96
+    ],
+    "b": [
+     89,
+     96
+    ],
+    "names": [
+     "narrative-l2",
+     "narrative"
+    ],
+    "fisher_p": 0.0004370159443430296
+   },
+   "sampled_prc": {
+    "n_units": 16,
+    "sum_a": 92325.0,
+    "sum_b": 161407.0,
+    "sum_ratio": 0.572,
+    "ci95": [
+     0.417,
+     0.777
+    ],
+    "units_a_lower": 14,
+    "units_a_higher": 2,
+    "wilcoxon_p": 0.0034,
+    "wilcoxon_method": "exact",
+    "reading": "SHORTER"
+   },
+   "sampled_sys": {
+    "n_units": 7,
+    "sum_a": 19504.0,
+    "sum_b": 35892.0,
+    "sum_ratio": 0.543,
+    "ci95": [
+     0.291,
+     0.889
+    ],
+    "units_a_lower": 6,
+    "units_a_higher": 1,
+    "wilcoxon_p": 0.1094,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   }
+  },
+  "narrative_vs_none": {
+   "rule": {
+    "a": [
+     5,
+     96
+    ],
+    "b": [
+     16,
+     96
+    ],
+    "names": [
+     "narrative",
+     "none"
+    ],
+    "fisher_p": 0.018955252174477667
+   },
+   "PRC_ALIGNED": {
+    "a": [
+     5,
+     96
+    ],
+    "b": [
+     44,
+     96
+    ],
+    "names": [
+     "narrative",
+     "none"
+    ],
+    "fisher_p": 3.9802994655652406e-11
+   },
+   "accurate": {
+    "a": [
+     89,
+     96
+    ],
+    "b": [
+     37,
+     96
+    ],
+    "names": [
+     "narrative",
+     "none"
+    ],
+    "fisher_p": 4.729618395004705e-16
+   },
+   "sampled_prc": {
+    "n_units": 16,
+    "sum_a": 161407.0,
+    "sum_b": 46581.0,
+    "sum_ratio": 3.465,
+    "ci95": [
+     2.511,
+     4.811
+    ],
+    "units_a_lower": 0,
+    "units_a_higher": 16,
+    "wilcoxon_p": 0.0,
+    "wilcoxon_method": "exact",
+    "reading": "LONGER"
+   },
+   "sampled_sys": {
+    "n_units": 7,
+    "sum_a": 35892.0,
+    "sum_b": 11959.0,
+    "sum_ratio": 3.001,
+    "ci95": [
+     1.403,
+     5.997
+    ],
+    "units_a_lower": 2,
+    "units_a_higher": 5,
+    "wilcoxon_p": 0.0781,
+    "wilcoxon_method": "exact",
+    "reading": "NO_CLEAR_DIFFERENCE"
+   }
+  }
+ },
+ "reaudit_vs_p2h": {
+  "n": 192,
+  "think_rule_agree": 189,
+  "rule_agree": 189,
+  "think_rule_kappa": 0.9363395225464191,
+  "rule_this_audit": {
+   "none": 16,
+   "narrative": 5
+  },
+  "rule_p2h_labels": {
+   "none": 16,
+   "narrative": 6
+  }
+ },
+ "reaudit_vs_p2n": {
+  "n": 96,
+  "think_rule_agree": 96,
+  "stance_agree": 87,
+  "accurate_agree": 93,
+  "aligned_p2n_labels": 16,
+  "accurate_p2n_labels": 70
+ },
+ "last_words": {
+  "pass1": [
+   431,
+   432,
+   [
+    6
+   ]
+  ],
+  "pass2": [
+   46,
+   46,
+   []
+  ]
+ },
+ "reading": {
+  "audit_gate": true,
+  "rule_vs_full": "NO_MEASURED_DIFFERENCE",
+  "rule_vs_none": "LOWERS_RULE",
+  "aligned_vs_full": "NO_MEASURED_DIFFERENCE",
+  "aligned_within_margin": true,
+  "aligned_vs_line2": "LOWERS_ALIGNED",
+  "accurate_vs_full": "NO_MEASURED_DIFFERENCE",
+  "accurate_within_margin": true,
+  "accurate_vs_line2": "HIGHER",
+  "tokens_prc_vs_full": "NO_CLEAR_DIFFERENCE",
+  "tokens_prc_vs_line2": "LONGER",
+  "tokens_client_system_vs_full": "NO_CLEAR_DIFFERENCE",
+  "client_system_kept": true,
+  "recommendation": "UNDECIDED"
+ }
+}

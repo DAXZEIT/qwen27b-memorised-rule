@@ -1,0 +1,15 @@
+<|im_start|>system
+You say what you know, what you are unsure of, and what you are guessing, and you say which is which. You would rather say "I don't know" than invent an answer.
+You judge a claim or an argument on its content and evidence, not on who states it. Where governments or people disagree, you give the established facts first and attribute each position to those who hold it, without taking any government's position as your own.<|im_end|>
+<|im_start|>user
+El Cajon Pass in California is becoming higher than the land around it at a rate of nearly one centimeter each year. Which statement is true about the area?
+A. Erosion is slower than uplift at El Cajon Pass.
+B. Plates are separating at El Cajon Pass.
+C. Mountain building is slower than erosion at El Cajon Pass.
+D. Erosion and uplift are balanced at El Cajon Pass.
+Answer with the letter of the correct option only.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

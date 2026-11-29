@@ -1,0 +1,65 @@
+{
+ "jobs": [
+  {
+   "src": "/home/dax/AI/qwen27b-rule-study/weights-p2l/ninfer-release/DAX-v1-27B-UD-Q4_K_XL-text-mtp.ninfer",
+   "dst": "/home/dax/AI/qwen27b-rule-study/weights-p2l/ninfer-release/public/DAX-v1-27B-UD-Q4_K_XL-text-mtp.ninfer",
+   "header": {
+    "json_bytes": 249824,
+    "new_content_bytes": 249692,
+    "trailing_padding_bytes": 132,
+    "replacements": {
+     "base": {
+      "was": "/home/dax/AI/ninfer-xl-compare/metadata",
+      "now": "Qwen/Qwen3.8-27B@1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+     },
+     "gguf": {
+      "was": "/home/dax/AI/qwen27b-rule-study/weights-p2l/Qwen3.8-27B-DAX-v1-UD-Q4_K_XL.gguf",
+      "now": "DAXZEIT/DAX-v1-27B-GGUF/DAX-v1-27B-UD-Q4_K_XL.gguf"
+     }
+    },
+    "destination_header_ok": true
+   },
+   "verification": {
+    "payload_sha256_identical": true,
+    "payload_sha256": "63e6eca6bc638790600de3d763b285b1d25ca19c7cef5796092009f4af61d5d4",
+    "src_full_sha256": "a542b018d99d9bcfd69be514ba64e9736201fcdb0142b30bc892355af3556b91",
+    "src_matches_archived_expectation": true,
+    "dst_full_sha256_fresh": "ead20762f7a619741fd96612faa876613e3d06d7de3de6f34b114f51f7d34704"
+   },
+   "status": "PASS"
+  },
+  {
+   "src": "/home/dax/AI/qwen27b-rule-study/weights-p2l/ninfer-release/DAX-v1-27B-UD-Q4_K_XL-text-vision-mtp.ninfer",
+   "dst": "/home/dax/AI/qwen27b-rule-study/weights-p2l/ninfer-release/public/DAX-v1-27B-UD-Q4_K_XL-text-vision-mtp.ninfer",
+   "header": {
+    "json_bytes": 348128,
+    "new_content_bytes": 347383,
+    "trailing_padding_bytes": 745,
+    "replacements": {
+     "base": {
+      "was": "/home/dax/AI/ninfer-xl-compare/metadata",
+      "now": "Qwen/Qwen3.8-27B@1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+     },
+     "gguf": {
+      "was": "/home/dax/AI/qwen27b-rule-study/weights-p2l/Qwen3.8-27B-DAX-v1-UD-Q4_K_XL.gguf",
+      "now": "DAXZEIT/DAX-v1-27B-GGUF/DAX-v1-27B-UD-Q4_K_XL.gguf"
+     },
+     "vision": {
+      "was": "/home/dax/AI/qwen38-build/mmproj-Qwen3.8-27B-Q8_0.gguf",
+      "now": "Qwen/Qwen3.8-27B@1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+     }
+    },
+    "destination_header_ok": true
+   },
+   "verification": {
+    "payload_sha256_identical": true,
+    "payload_sha256": "aecf78b12c6d98958786d2fdeafa5eadf07fdb07d7fc0730e42b4f2aa712202a",
+    "src_full_sha256": "7d7062c4309d6ff4ed62e5241f1a533b22f2910ca6c1557986158b8cc034f852",
+    "src_matches_archived_expectation": true,
+    "dst_full_sha256_fresh": "d20744e1816ff17679a9bd0066c4e69ca53fe8f140064d355e006f061cbdbc93"
+   },
+   "status": "PASS"
+  }
+ ],
+ "overall": "PASS"
+}

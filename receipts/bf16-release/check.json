@@ -1,0 +1,163 @@
+{
+ "tensors_total": 1199,
+ "non_target_identical": 1179,
+ "non_target_diff": [],
+ "targets": {
+  "model.language_model.layers.28.linear_attn.out_proj.weight": {
+   "gguf": "blk.28.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.28.mlp.down_proj.weight": {
+   "gguf": "blk.28.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.29.linear_attn.out_proj.weight": {
+   "gguf": "blk.29.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.29.mlp.down_proj.weight": {
+   "gguf": "blk.29.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.30.linear_attn.out_proj.weight": {
+   "gguf": "blk.30.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.30.mlp.down_proj.weight": {
+   "gguf": "blk.30.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.31.mlp.down_proj.weight": {
+   "gguf": "blk.31.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.31.self_attn.o_proj.weight": {
+   "gguf": "blk.31.attn_output.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.32.linear_attn.out_proj.weight": {
+   "gguf": "blk.32.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.32.mlp.down_proj.weight": {
+   "gguf": "blk.32.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.33.linear_attn.out_proj.weight": {
+   "gguf": "blk.33.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.33.mlp.down_proj.weight": {
+   "gguf": "blk.33.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.34.linear_attn.out_proj.weight": {
+   "gguf": "blk.34.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.34.mlp.down_proj.weight": {
+   "gguf": "blk.34.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.35.mlp.down_proj.weight": {
+   "gguf": "blk.35.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.35.self_attn.o_proj.weight": {
+   "gguf": "blk.35.attn_output.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.36.linear_attn.out_proj.weight": {
+   "gguf": "blk.36.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.36.mlp.down_proj.weight": {
+   "gguf": "blk.36.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.37.linear_attn.out_proj.weight": {
+   "gguf": "blk.37.ssm_out.weight",
+   "src_equals_orig_gguf": false,
+   "out_differs_from_src": true,
+   "perm": "input-column permutation",
+   "out_equals_edited_gguf": true
+  },
+  "model.language_model.layers.37.mlp.down_proj.weight": {
+   "gguf": "blk.37.ffn_down.weight",
+   "src_equals_orig_gguf": true,
+   "out_differs_from_src": true,
+   "perm": null,
+   "out_equals_edited_gguf": true
+  }
+ },
+ "small_files": {
+  ".gitattributes": "equal",
+  "LICENSE": "equal",
+  "README.md": "equal",
+  "chat_template.jinja": "replaced",
+  "config.json": "equal",
+  "generation_config.json": "equal",
+  "merges.txt": "equal",
+  "model.safetensors.index.json": "equal",
+  "preprocessor_config.json": "equal",
+  "tokenizer.json": "equal",
+  "tokenizer_config.json": "equal except chat_template",
+  "video_preprocessor_config.json": "equal",
+  "vocab.json": "equal"
+ },
+ "verdict": "PASS"
+}

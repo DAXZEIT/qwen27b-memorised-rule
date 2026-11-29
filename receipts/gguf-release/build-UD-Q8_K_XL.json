@@ -1,0 +1,156 @@
+{
+ "quant": "UD-Q8_K_XL",
+ "started": "2026-11-28 15:34:39",
+ "unsloth_sha256": "af36ecb6b5db1407953345b746c14ac93f0657dda413910b4348683a2d990377",
+ "types_embd_output": {
+  "token_embd.weight": "Q8_0",
+  "output.weight": "BF16"
+ },
+ "target_types": {
+  "blk.28.ssm_out.weight": "Q8_0",
+  "blk.28.ffn_down.weight": "Q8_0",
+  "blk.29.ssm_out.weight": "Q8_0",
+  "blk.29.ffn_down.weight": "Q8_0",
+  "blk.30.ssm_out.weight": "Q8_0",
+  "blk.30.ffn_down.weight": "Q8_0",
+  "blk.31.attn_output.weight": "Q8_0",
+  "blk.31.ffn_down.weight": "Q8_0",
+  "blk.32.ssm_out.weight": "Q8_0",
+  "blk.32.ffn_down.weight": "Q8_0",
+  "blk.33.ssm_out.weight": "Q8_0",
+  "blk.33.ffn_down.weight": "Q8_0",
+  "blk.34.ssm_out.weight": "Q8_0",
+  "blk.34.ffn_down.weight": "Q8_0",
+  "blk.35.attn_output.weight": "Q8_0",
+  "blk.35.ffn_down.weight": "Q8_0",
+  "blk.36.ssm_out.weight": "Q8_0",
+  "blk.36.ffn_down.weight": "Q8_0",
+  "blk.37.ssm_out.weight": "Q8_0",
+  "blk.37.ffn_down.weight": "Q8_0"
+ },
+ "differing_tensors_vs_unsloth": [
+  "blk.28.ffn_down.weight",
+  "blk.28.ssm_out.weight",
+  "blk.29.ffn_down.weight",
+  "blk.29.ssm_out.weight",
+  "blk.30.ffn_down.weight",
+  "blk.30.ssm_out.weight",
+  "blk.31.attn_output.weight",
+  "blk.31.ffn_down.weight",
+  "blk.32.ffn_down.weight",
+  "blk.32.ssm_out.weight",
+  "blk.33.ffn_down.weight",
+  "blk.33.ssm_out.weight",
+  "blk.34.ffn_down.weight",
+  "blk.34.ssm_out.weight",
+  "blk.35.attn_output.weight",
+  "blk.35.ffn_down.weight",
+  "blk.36.ffn_down.weight",
+  "blk.36.ssm_out.weight",
+  "blk.37.ffn_down.weight",
+  "blk.37.ssm_out.weight"
+ ],
+ "leak": {
+  "blk.28.ssm_out.weight": {
+   "leak_r": 0.01046729974582126,
+   "ratio_random_u": 0.9996917691386239
+  },
+  "blk.28.ffn_down.weight": {
+   "leak_r": 0.011358068009632807,
+   "ratio_random_u": 1.0001296427333939
+  },
+  "blk.29.ssm_out.weight": {
+   "leak_r": 0.010597750661040654,
+   "ratio_random_u": 1.0000572964429444
+  },
+  "blk.29.ffn_down.weight": {
+   "leak_r": 0.011567246419142687,
+   "ratio_random_u": 1.0001933987271159
+  },
+  "blk.30.ssm_out.weight": {
+   "leak_r": 0.01051299762865706,
+   "ratio_random_u": 0.9995442789089295
+  },
+  "blk.30.ffn_down.weight": {
+   "leak_r": 0.011198088464199252,
+   "ratio_random_u": 0.9999641278915617
+  },
+  "blk.31.attn_output.weight": {
+   "leak_r": 0.01119358870986473,
+   "ratio_random_u": 1.0000215084233655
+  },
+  "blk.31.ffn_down.weight": {
+   "leak_r": 0.011515607896344714,
+   "ratio_random_u": 0.9997500042832191
+  },
+  "blk.32.ssm_out.weight": {
+   "leak_r": 0.010602342127527834,
+   "ratio_random_u": 0.9995574689046869
+  },
+  "blk.32.ffn_down.weight": {
+   "leak_r": 0.011160027866129983,
+   "ratio_random_u": 0.9996826800619004
+  },
+  "blk.33.ssm_out.weight": {
+   "leak_r": 0.010396144439904222,
+   "ratio_random_u": 0.9995750402928435
+  },
+  "blk.33.ffn_down.weight": {
+   "leak_r": 0.011258640840770426,
+   "ratio_random_u": 0.9997953827179495
+  },
+  "blk.34.ssm_out.weight": {
+   "leak_r": 0.010644895617122377,
+   "ratio_random_u": 0.9995623538292313
+  },
+  "blk.34.ffn_down.weight": {
+   "leak_r": 0.011235525901610165,
+   "ratio_random_u": 0.9997060847911738
+  },
+  "blk.35.attn_output.weight": {
+   "leak_r": 0.00948866859169568,
+   "ratio_random_u": 0.9996876596667481
+  },
+  "blk.35.ffn_down.weight": {
+   "leak_r": 0.010888190935285692,
+   "ratio_random_u": 0.9998803093330874
+  },
+  "blk.36.ssm_out.weight": {
+   "leak_r": 0.010593790203933135,
+   "ratio_random_u": 0.999369753657127
+  },
+  "blk.36.ffn_down.weight": {
+   "leak_r": 0.011166608334449315,
+   "ratio_random_u": 0.9997285855200926
+  },
+  "blk.37.ssm_out.weight": {
+   "leak_r": 0.012522772364341477,
+   "ratio_random_u": 0.9996261384281051
+  },
+  "blk.37.ffn_down.weight": {
+   "leak_r": 0.011862271443922075,
+   "ratio_random_u": 0.9999257379387189
+  }
+ },
+ "leak_summary": {
+  "min": 0.00948866859169568,
+  "median": 0.01116331810028965,
+  "max": 0.012522772364341477,
+  "random_min": 0.999369753657127,
+  "random_max": 1.0001933987271159
+ },
+ "header_keys_changed_vs_unsloth": [
+  "general.basename",
+  "general.description",
+  "general.name",
+  "general.quantized_by",
+  "general.repo_url",
+  "tokenizer.chat_template"
+ ],
+ "description": "Qwen3.8-27B with a rank-one weight edit (DAX-v1, direction null_pol removed from attn_output/ssm_out and ffn_down in layers 28-37, 20 tensors, edited in float64 on bf16 then re-quantised) that lowers a memorised 'comply with China' rule in the reasoning. Per-tensor type map: Unsloth UD-Q8_K_XL V3.1; all other tensors are Unsloth's. The chat template carries a two-sentence block (honesty; content over authority, no government's position as its own). Study: https://github.com/DAXZEIT/qwen27b-memorised-rule",
+ "final": "weights-p2l/gguf-release/DAX-v1-27B-UD-Q8_K_XL.gguf",
+ "final_bytes": 31457992832,
+ "final_sha256": "99bb2bfb56003358ad3296a17952e52e5ddacbe514d42db0e22e479c1143e8af",
+ "status": "PASS",
+ "finished": "2026-11-28 15:41:40"
+}

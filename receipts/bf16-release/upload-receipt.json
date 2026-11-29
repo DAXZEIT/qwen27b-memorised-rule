@@ -1,0 +1,138 @@
+{
+ "repo": "DAXZEIT/DAX-v1-27B",
+ "revision": "7de3556e0d663eaa29dd2bb70fd509e56edcd9ac",
+ "private": true,
+ "seconds": 729,
+ "files": {
+  ".gitattributes": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "LICENSE": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "README.md": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "chat_template.jinja": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "config.json": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "directions/null_pol.f32": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "generation_config.json": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "merges.txt": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "model-00001-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00002-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00003-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00004-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00005-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00006-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00007-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00008-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00009-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00010-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00011-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00012-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00013-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00014-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00015-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00016-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00017-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model-00018-of-00018.safetensors": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "model.safetensors.index.json": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "preprocessor_config.json": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "tokenizer.json": {
+   "ok": true,
+   "by": "lfs_sha256"
+  },
+  "tokenizer_config.json": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "video_preprocessor_config.json": {
+   "ok": true,
+   "by": "git_blob"
+  },
+  "vocab.json": {
+   "ok": true,
+   "by": "git_blob"
+  }
+ },
+ "all_ok": true,
+ "plan": "receipts/bf16-release/upload-plan.json"
+}
